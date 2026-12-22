@@ -1,0 +1,2083 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF6F0">
+<title>Dứt Luôn</title>
+
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<link rel="shortcut icon" href="img/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { cream: '#FAF6F0', brick: '#C84B31', ink: '#3A2A22', sand: '#F1E7DA', leaf: '#2D6A4F' },
+  fontFamily: { sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'] }
+} } };
+</script>
+<style>
+:root{--brick:#C84B31;--ink:#3A2A22;--muted:#8B7466}
+html,body{margin:0;min-height:100%}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;background:#EADFD0;color:var(--ink);-webkit-tap-highlight-color:transparent}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #E9A08F;outline-offset:2px}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:none}
+#searchBox{border:1.5px solid #EADFD2;border-radius:18px;transition:border-color .18s ease,box-shadow .18s ease}
+#searchBox:focus-within,#searchBox.active{border-color:#C84B31;box-shadow:0 0 0 3.5px rgba(233,160,143,.52)}
+#searchInput:focus,#searchInput:focus-visible,#bMax:focus,#bMax:focus-visible{outline:none;box-shadow:none}
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration{display:none;-webkit-appearance:none;appearance:none}
+#bBox{border:1.5px solid transparent;border-radius:22px;transition:border-color .18s ease,box-shadow .18s ease}
+#bBox:focus-within,#bBox.active{border-color:#C84B31;box-shadow:0 0 0 3.5px rgba(233,160,143,.45)}
+#searchResults{scrollbar-width:thin;scrollbar-color:#D8C6B4 transparent}
+#searchResults::-webkit-scrollbar{width:6px}
+#searchResults::-webkit-scrollbar-track{background:transparent;margin:8px 0}
+#searchResults::-webkit-scrollbar-thumb{background:#D8C6B4;border-radius:999px}
+#searchResults::-webkit-scrollbar-button{display:none;height:0;width:0}
+mark.hl{background:#FBE3DB;color:#B03A21;border-radius:4px;padding:0 1px;font-weight:800}
+.card{background:#FFFCF8;border-radius:22px;box-shadow:0 8px 22px -10px rgba(120,70,40,.22)}
+.no-sb{scrollbar-width:none}.no-sb::-webkit-scrollbar{display:none}
+.emo{display:inline-flex;align-items:center;justify-content:center;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;line-height:1;filter:drop-shadow(0 3px 5px rgba(70,38,20,.18));user-select:none}
+.chip{width:86px;flex:none;display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 6px;border-radius:20px;background:transparent;color:#4E3C32;border:1.5px solid transparent;font-size:11.5px;font-weight:600;line-height:1.25;text-align:center;transition:all .22s cubic-bezier(.2,.8,.2,1)}
+.chip .ic-wrap{position:relative;width:58px;height:58px;border-radius:19px;background:linear-gradient(160deg,#FFFFFF 0%,#FBF2E6 100%);border:1.5px solid #E5D4C1;display:flex;align-items:center;justify-content:center;transition:all .22s cubic-bezier(.2,.8,.2,1);box-shadow:0 7px 14px -6px rgba(95,55,30,.24),inset 0 2px 0 rgba(255,255,255,.92),inset 0 -2px 0 rgba(210,190,170,.32)}
+.chip:hover .ic-wrap{border-color:#DDA998;transform:translateY(-2px)}
+.chip:active .ic-wrap{transform:scale(.93)}
+.chip.on{background:#FFF3EC;color:var(--brick);border-color:#EFA991;font-weight:700;box-shadow:0 10px 22px -12px rgba(200,75,49,.42)}
+.chip.on .ic-wrap{background:linear-gradient(145deg,#FFF9F5 0%,#FFE3D4 100%);border:2px solid #C84B31;transform:translateY(-2px) scale(1.03);box-shadow:0 8px 18px -5px rgba(200,75,49,.42),inset 0 2px 0 rgba(255,255,255,.85)}
+.chip.on .ic-wrap::after{content:"✓";position:absolute;top:-5px;right:-5px;width:18px;height:18px;border-radius:999px;background:#C84B31;color:#fff;font-size:10.5px;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #FFF3EC;box-shadow:0 2px 6px rgba(200,75,49,.45)}
+.r-pill{padding:6px 11px;border-radius:999px;font-size:12px;font-weight:700;background:#F1E7DA;color:#6D5B51;border:1.5px solid transparent;transition:all .18s}
+.r-pill.on{background:#FBE3DB;color:var(--brick);border-color:#E9A08F}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:999px;font-weight:700;font-size:13.5px;padding:11px 16px;border:0;transition:transform .15s,box-shadow .2s,background .2s}
+.btn:active{transform:scale(.96)}
+.btn-p{background:var(--brick);color:#fff;box-shadow:0 10px 20px -10px rgba(200,75,49,.85)}
+.btn-s{background:#fff;color:var(--brick);border:1.5px solid #E9C9BE}
+.btn-sm{padding:6px 10px;font-size:11.5px;border-radius:10px;font-weight:600;display:inline-flex;align-items:center;gap:4px}
+.seg{position:relative;display:grid;grid-template-columns:repeat(3,1fr);background:#F1E7DA;border-radius:999px;padding:4px}
+.seg button{position:relative;z-index:1;background:none;border:0;padding:10px 0;font-weight:700;font-size:14px;color:var(--muted);transition:color .25s}
+.seg button.on{color:#fff}
+#tInd{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/3);border-radius:999px;background:var(--brick);transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.ov{position:fixed;inset:0;z-index:50;pointer-events:none}
+.ov .bd{position:absolute;inset:0;background:rgba(40,22,14,.5);opacity:0;transition:opacity .3s}
+.ov.open{pointer-events:auto}.ov.open .bd{opacity:1}
+.sheet{transform:translateY(105%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.ov.open .sheet{transform:none}
+.flip{perspective:1300px}
+.flip-in{display:grid;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,.2,.2,1)}
+.flip-in.flipped{transform:rotateY(180deg)}
+.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:26px;overflow:hidden}
+.face.back{transform:rotateY(180deg)}
+.front{background:linear-gradient(160deg,#D9593C,#B4401F);color:#fff;min-height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center}
+.reel-icon{width:86px;height:86px;border-radius:26px;background:rgba(255,255,255,.22);border:1.5px solid rgba(255,255,255,.35);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;animation:wob .3s linear infinite;box-shadow:0 10px 24px -8px rgba(80,20,5,.38)}
+@keyframes wob{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.reel-name{font-size:23px;font-weight:800;line-height:1.25;min-height:58px;display:flex;align-items:center;justify-content:center}
+.tag{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:5px 11px;font-size:12px;font-weight:600;background:#F6EBDD;color:var(--ink)}
+.tag.b{background:#FBE3DB;color:#A53A22}
+.tag.g{background:#E6F2EC;color:#2D6A4F}
+.hero{background:linear-gradient(135deg,#D9633F 0%,#C84B31 55%,#A83B22 100%);border-radius:26px;color:#fff;position:relative;overflow:hidden}
+.toast{position:fixed;left:50%;bottom:104px;transform:translate(-50%,20px);background:#3A2A22;color:#fff;padding:10px 16px;border-radius:14px;font-size:13px;max-width:88vw;opacity:0;pointer-events:none;transition:.3s;z-index:80;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.dl-field{display:flex;flex-direction:column;gap:4px}
+.dl-field label{font-size:12px;font-weight:700;color:#6D5B51}
+.dl-input{width:100%;padding:10px 12px;border-radius:14px;border:1.5px solid #E5D4C1;background:#FFFCF8;color:#3A2A22;font-size:14px;font-family:inherit;transition:border-color .18s,box-shadow .18s}
+.dl-input:focus{border-color:#C84B31;box-shadow:0 0 0 3px rgba(233,160,143,.38)}
+.add-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#F1E7DA;border-radius:999px;padding:4px}
+.add-tab{border:0;border-radius:999px;padding:9px 10px;font-size:13px;font-weight:700;color:#8B7466;background:transparent;transition:all .2s}
+.add-tab.active{background:#C84B31;color:#fff;box-shadow:0 6px 14px -6px rgba(200,75,49,.65)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div id="app" class="relative mx-auto min-h-screen max-w-[430px] bg-cream pb-32 sm:my-4 sm:min-h-[calc(100vh-2rem)] sm:rounded-[36px] sm:shadow-2xl">
+
+  <!-- Thanh trên (Chạm 5 lần vào logo / "Dứt Luôn" để mở nạp file data.json ẩn) -->
+  <header class="flex items-center justify-between px-5 pt-6">
+    <div id="brandTap" class="cursor-pointer select-none" title="Chạm 5 lần để cập nhật dữ liệu">
+      <img src="img/logongang.png" alt="Dứt Luôn" class="h-10 max-w-[190px] object-contain" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden')">
+      <div class="hidden text-[24px] font-extrabold leading-none tracking-tight text-brick">Dứt Luôn</div>
+      <div id="brandSub" class="mt-1 text-[12px] font-medium text-[#8B7466]">Hôm nay ăn gì?</div>
+    </div>
+    <div class="flex items-center gap-2">
+      <button id="btnAddOpen" class="flex h-11 w-11 items-center justify-center rounded-full bg-[#FFFCF8] text-brick shadow transition active:scale-95" aria-label="Thêm món hoặc quán mới" title="Thêm món / quán mới"></button>
+      <button id="btnSound" class="flex h-11 w-11 items-center justify-center rounded-full bg-[#FFFCF8] text-brick shadow" aria-label="Bật/tắt âm thanh"></button>
+    </div>
+  </header>
+
+  <!-- Vị trí & bán kính giao hàng -->
+  <button id="btnLoc" class="card mx-5 mt-4 flex w-[calc(100%-2.5rem)] items-center gap-3 px-4 py-3 text-left" aria-label="Chọn vị trí">
+    <span class="flex h-9 w-9 flex-none items-center justify-center rounded-full bg-[#FBE3DB] text-brick" id="icLoc"></span>
+    <span class="min-w-0 flex-1">
+      <span class="block text-[11px] font-medium text-[#8B7466]">Bạn đang ở</span>
+      <span id="locName" class="block truncate text-[14.5px] font-bold">Đang nhận diện khu vực…</span>
+      <span id="locSub" class="block truncate text-[11.5px] font-semibold text-leaf">Bán kính ≤ 5 km (khu vực lân cận)</span>
+    </span>
+    <span class="text-brick" id="icChev"></span>
+  </button>
+
+  <!-- Thanh tìm kiếm nhanh món hoặc quán (khớp từ chữ cái đầu tiên) -->
+  <div class="mx-5 mt-3" id="searchWrap">
+    <div class="card flex items-center gap-2.5 px-4 py-2.5" id="searchBox">
+      <span class="text-[#8B7466] flex-none" id="icSearch"></span>
+      <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="Tìm món hoặc quán (gõ từ 1 ký tự)…" class="w-full min-w-0 bg-transparent text-[14.5px] font-medium placeholder:text-[#A89689]">
+      <button id="searchClear" class="hidden h-7 w-7 flex-none items-center justify-center rounded-full bg-[#F1E7DA] text-[#6D5B51] transition hover:bg-[#E7D8C7]" aria-label="Xóa tìm kiếm"></button>
+    </div>
+    <div id="searchResults" class="mt-2 hidden max-h-[360px] overflow-y-auto rounded-[20px] border border-[#EDE2D4] bg-[#FFFCF8] p-2 shadow-xl"></div>
+  </div>
+
+  <!-- Banner -->
+  <section class="hero mx-5 mt-4 p-5">
+    <div class="pointer-events-none absolute -right-10 -top-10 h-48 w-48 rounded-full bg-white/10" aria-hidden="true"></div>
+    <div class="pointer-events-none absolute right-0 top-0 h-full w-40 select-none" id="heroArt" aria-hidden="true"></div>
+    <div class="relative z-10 max-w-[225px]">
+      <h1 class="text-[28px] font-extrabold leading-[1.09] tracking-tight">Đừng nghĩ nữa.<br>Quay một phát,<br>dứt luôn!</h1>
+      <p class="mt-3 text-[13px] leading-snug text-white/95">Chọn loại & nhu cầu, hệ thống chốt đúng 1 món cụ thể (không lặp lại) rồi chỉ quán nhận giao gần bạn nhất.</p>
+      <button id="btnHero" class="btn mt-4 bg-white text-brick shadow-lg">Quay món ngay</button>
+    </div>
+  </section>
+
+  <!-- Loại -->
+  <section class="mt-6 px-5">
+    <h2 class="mb-2 text-[17px] font-extrabold">Loại</h2>
+    <div class="seg" id="seg">
+      <span id="tInd"></span>
+      <button data-t="all" class="on">Tất cả</button>
+      <button data-t="food">Đồ ăn</button>
+      <button data-t="drink">Đồ uống</button>
+    </div>
+  </section>
+
+  <!-- Nhu cầu -->
+  <section class="mt-6">
+    <div class="flex items-baseline justify-between px-5">
+      <h2 class="text-[17px] font-extrabold">Hôm nay bạn cần gì?</h2>
+      <button id="btnClear" class="text-[12px] font-semibold text-brick">Bỏ chọn hết</button>
+    </div>
+    <p id="needHint" class="px-5 text-[12px] text-[#8B7466]">Chọn được nhiều nhu cầu cùng lúc (vuốt ngang để xem thêm)</p>
+    <div class="mx-5 mt-3 rounded-[24px] bg-[#F6EFE6] p-2">
+      <div id="needs" class="no-sb flex gap-1.5 overflow-x-auto pb-1" style="scroll-snap-type:x proximity"></div>
+    </div>
+  </section>
+
+  <!-- Ngân sách -->
+  <section class="mt-6 px-5">
+    <h2 class="mb-2 text-[17px] font-extrabold">Ngân sách</h2>
+    <div class="grid grid-cols-[auto_1fr] gap-3">
+      <button id="bFree" class="btn btn-p">Thoải mái</button>
+      <label class="card flex items-center gap-2 px-4 py-2" id="bBox">
+        <span class="text-[12px] font-semibold text-[#8B7466] whitespace-nowrap">Tối đa</span>
+        <input id="bMax" type="text" inputmode="numeric" placeholder="VD: 35.000" class="w-full min-w-0 bg-transparent py-1 text-[16px] font-bold outline-none placeholder:font-medium placeholder:text-[#C4B3A6]">
+        <span class="font-bold text-brick">đ</span>
+      </label>
+    </div>
+    <p id="bHint" class="mt-2 text-[12px] text-[#8B7466]">Không giới hạn giá. Nhập số tiền để lọc các món có giá ước tính phù hợp.</p>
+  </section>
+
+  <!-- Thanh dưới -->
+  <nav class="fixed inset-x-0 bottom-0 z-40 mx-auto max-w-[430px] px-4 pb-4">
+    <div class="card flex items-center gap-3 p-2 pl-5" style="border-radius:999px">
+      <div class="min-w-0 flex-1">
+        <div id="sumA" class="truncate text-[13px] font-bold">Chưa chọn nhu cầu</div>
+        <div id="sumB" class="truncate text-[11.5px] text-[#8B7466]">Tất cả · Thoải mái · ≤5km</div>
+      </div>
+      <button id="btnSpin" class="btn btn-p px-6 py-3.5 text-[15px]"><span id="icDice"></span>Quay món</button>
+    </div>
+  </nav>
+</div>
+
+<!-- Khung Thêm món / Thêm quán mới -->
+<div id="ovAdd" class="ov" aria-hidden="true">
+  <div class="bd" data-close="ovAdd"></div>
+  <div class="absolute inset-x-0 bottom-0 mx-auto max-w-[430px]">
+    <div class="sheet max-h-[90vh] overflow-y-auto rounded-t-[28px] bg-cream p-5 pb-8">
+      <div class="mb-3 flex items-center justify-between">
+        <h3 class="text-[18px] font-extrabold">Thêm món hoặc quán mới</h3>
+        <button data-close="ovAdd" class="flex h-9 w-9 items-center justify-center rounded-full bg-white text-ink shadow-sm" id="icX4" aria-label="Đóng"></button>
+      </div>
+
+      <div class="add-tabs mb-4">
+        <button type="button" class="add-tab active" data-addtab="dish">Thêm món mới</button>
+        <button type="button" class="add-tab" data-addtab="place">Thêm quán mới</button>
+      </div>
+
+      <!-- Tab Thêm món -->
+      <form id="addDishForm" class="space-y-3">
+        <div class="dl-field">
+          <label for="dishNameInput">Tên món *</label>
+          <input type="text" id="dishNameInput" class="dl-input" placeholder="VD: Bún riêu cua đặc biệt" required>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="dl-field">
+            <label for="dishKindInput">Loại</label>
+            <select id="dishKindInput" class="dl-input">
+              <option value="food">Đồ ăn</option>
+              <option value="drink">Đồ uống</option>
+            </select>
+          </div>
+          <div class="dl-field">
+            <label for="dishPriceInput">Giá ước tính (đ)</label>
+            <input type="number" id="dishPriceInput" class="dl-input" min="5000" step="1000" value="35000">
+          </div>
+        </div>
+        <div class="dl-field">
+          <label for="dishTagInput">Nhóm nhu cầu</label>
+          <select id="dishTagInput" class="dl-input"></select>
+        </div>
+        <div class="dl-field">
+          <label for="dishKeywordsInput">Từ khóa khớp quán (phẩy để tách)</label>
+          <input type="text" id="dishKeywordsInput" class="dl-input" placeholder="VD: bún riêu, bún (để trống = khớp tên món)">
+        </div>
+        <div class="dl-field">
+          <label for="dishDescInput">Mô tả ngắn</label>
+          <input type="text" id="dishDescInput" class="dl-input" placeholder="VD: Nước dùng đậm đà, riêu cua béo thơm.">
+        </div>
+        <button type="submit" class="btn btn-p w-full !py-3">Lưu món mới</button>
+      </form>
+
+      <!-- Tab Thêm quán -->
+      <form id="addPlaceForm" class="space-y-3" hidden>
+        <div class="dl-field">
+          <label for="placeNameInput">Tên quán *</label>
+          <input type="text" id="placeNameInput" class="dl-input" placeholder="VD: Highlands Coffee Vincom Vĩnh Long" required>
+        </div>
+        <div class="dl-field">
+          <label for="placeCatInput">Danh mục / món bán</label>
+          <input type="text" id="placeCatInput" class="dl-input" placeholder="VD: Cà phê, Trà trái cây">
+        </div>
+        <div class="dl-field">
+          <label for="placeAddressInput">Địa chỉ *</label>
+          <input type="text" id="placeAddressInput" class="dl-input" placeholder="VD: Phường Long Châu, Vĩnh Long" required>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="dl-field">
+            <label for="placePhoneInput">Số điện thoại</label>
+            <input type="text" id="placePhoneInput" class="dl-input" placeholder="Không bắt buộc">
+          </div>
+          <div class="dl-field">
+            <label for="placeRatingInput">Đánh giá (1–5)</label>
+            <input type="number" id="placeRatingInput" class="dl-input" min="1" max="5" step="0.1" value="4.5">
+          </div>
+        </div>
+        <div class="dl-field">
+          <label for="placeCoordsInput">Tọa độ (lat, lng)</label>
+          <input type="text" id="placeCoordsInput" class="dl-input" placeholder="VD: 10.2535, 105.9722">
+        </div>
+        <div class="dl-field">
+          <label for="placeImageInput">Link ảnh quán</label>
+          <input type="url" id="placeImageInput" class="dl-input" placeholder="https://...">
+        </div>
+        <div class="dl-field">
+          <label for="placeWebInput">Link Fanpage / ShopeeFood</label>
+          <input type="url" id="placeWebInput" class="dl-input" placeholder="https://...">
+        </div>
+
+        <details class="rounded-2xl bg-[#F6EFE6] p-3">
+          <summary class="cursor-pointer text-[12.5px] font-bold text-[#6D5B51]">Hoặc dán JSON quán nhanh</summary>
+          <textarea id="placeJsonInput" rows="4" class="dl-input mt-2 text-[12.5px]" placeholder='{"title":"Highlands Coffee Vincom Vĩnh Long","categoryName":"Cà phê","address":"Phường Long Châu, Vĩnh Long","phone":"","totalScore":4.5,"imageUrl":"","location":{"lat":10.2535,"lng":105.9722}}'></textarea>
+          <button type="button" id="importPlaceJsonBtn" class="btn btn-s mt-2 w-full !py-2 !text-[12.5px]">Nhập quán từ JSON</button>
+        </details>
+
+        <button type="submit" class="btn btn-p w-full !py-3">Lưu quán mới</button>
+      </form>
+
+      <div id="customListWrap" class="mt-5"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Khung nạp dữ liệu ẩn (chạm 5 lần vào "Dứt Luôn" hoặc thêm ?admin=1) -->
+<div id="ovAdmin" class="ov" aria-hidden="true">
+  <div class="bd" data-close="ovAdmin"></div>
+  <div class="absolute inset-x-0 bottom-0 mx-auto max-w-[430px]">
+    <div class="sheet rounded-t-[28px] bg-cream p-5 pb-8">
+      <div class="mb-3 flex items-center justify-between">
+        <h3 class="text-[18px] font-extrabold">Cập nhật dữ liệu quán</h3>
+        <button data-close="ovAdmin" class="flex h-9 w-9 items-center justify-center rounded-full bg-white" id="icX3" aria-label="Đóng"></button>
+      </div>
+      <p id="dStat" class="mb-3 text-[13px] text-[#6D5B51]">Đang đọc data.json…</p>
+      <label class="btn btn-p w-full cursor-pointer">
+        <span id="icUp"></span>Chọn file data.json mới
+        <input id="file" type="file" accept=".json,application/json" class="hidden">
+      </label>
+      <p class="mt-3 text-[11.5px] leading-snug text-[#8B7466]">Nạp file data.json của bất kỳ tỉnh/thành phố nào. Ứng dụng sẽ tự nhận diện tên tỉnh/thành, gom danh sách phường/xã/khu vực và ánh xạ món tương ứng.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Chọn vị trí & bán kính shipper -->
+<div id="ovLoc" class="ov" aria-hidden="true">
+  <div class="bd" data-close="ovLoc"></div>
+  <div class="absolute inset-x-0 bottom-0 mx-auto max-w-[430px]">
+    <div class="sheet max-h-[88vh] overflow-y-auto rounded-t-[28px] bg-cream p-5 pb-7">
+      <div class="mb-3 flex items-center justify-between">
+        <h3 class="text-[18px] font-extrabold">Vị trí & phạm vi giao hàng</h3>
+        <button data-close="ovLoc" class="flex h-9 w-9 items-center justify-center rounded-full bg-white" id="icX1" aria-label="Đóng"></button>
+      </div>
+      <button id="btnGps" class="btn btn-p mb-4 w-full"><span id="icGps"></span>Lấy vị trí GPS cụ thể của tôi</button>
+
+      <div class="mb-4 rounded-2xl bg-[#F6EFE6] p-3">
+        <div class="mb-2 text-[12px] font-bold text-[#6D5B51]">Phạm vi tối đa hiển thị quán (giao hàng)</div>
+        <div class="flex flex-wrap gap-2" id="radiusPills">
+          <button class="r-pill" data-r="3">≤ 3 km</button>
+          <button class="r-pill on" data-r="5">≤ 5 km (Lân cận)</button>
+          <button class="r-pill" data-r="7">≤ 7 km</button>
+          <button class="r-pill" data-r="10">≤ 10 km</button>
+          <button class="r-pill" data-r="0" id="rAll">Toàn khu vực</button>
+        </div>
+      </div>
+
+      <div class="mb-2 text-[12px] font-bold text-[#6D5B51]">Hoặc chọn nhanh khu vực đang đứng</div>
+      <div id="wardList" class="grid gap-2"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Kết quả -->
+<div id="ovRes" class="ov" aria-hidden="true">
+  <div class="bd" data-close="ovRes"></div>
+  <canvas id="cf" class="pointer-events-none fixed inset-0 z-[60]"></canvas>
+  <div class="absolute inset-x-0 bottom-0 mx-auto max-w-[430px]">
+    <div id="resSheet" class="sheet max-h-[94vh] overflow-y-auto rounded-t-[28px] bg-cream p-4 pb-8">
+      <div class="mb-3 flex items-center justify-between px-1">
+        <h3 id="resTitle" class="text-[18px] font-extrabold">Đang quay món…</h3>
+        <button data-close="ovRes" class="flex h-9 w-9 items-center justify-center rounded-full bg-white" id="icX2" aria-label="Đóng"></button>
+      </div>
+      <div class="flip"><div id="flipIn" class="flip-in">
+        <div class="face front">
+          <div id="reelIcon" class="reel-icon"></div>
+          <div id="reelName" class="reel-name">Đang xáo trộn…</div>
+          <div class="text-[12px] text-white/80">Chờ chút, sắp chốt món rồi</div>
+        </div>
+        <div id="backFace" class="face back card"></div>
+      </div></div>
+      <div id="resActions" class="mt-4 grid grid-cols-2 gap-3"></div>
+      <div id="nearWrap" class="mt-6"></div>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+'use strict';
+/* ============ Tiện ích & chuẩn hóa tiếng Việt ============ */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+const nfc = s => String(s || '').normalize('NFC').toLocaleLowerCase('vi').replace(/\s+/g, ' ').trim();
+const escRe = s => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const TOKEN_SPLIT = /[^\p{L}\p{N}]+/u;
+const splitWords = s => nfc(s).split(TOKEN_SPLIT).filter(Boolean);
+const viRe = (...phrases) => new RegExp(
+  `(?<![\\p{L}\\p{N}])(?:${phrases.map(p => escRe(nfc(p))).join('|')})(?![\\p{L}\\p{N}])`,
+  'u'
+);
+const EXCL_ONLY_PHO_GA = /^(?!.*(?<![\p{L}\p{N}])(?:bò|tái|nạm|gân|viên)(?![\p{L}\p{N}])).*?(?<![\p{L}\p{N}])phở gà(?![\p{L}\p{N}])/u;
+const EXCL_ONLY_PHO_BO = /^(?!.*(?<![\p{L}\p{N}])gà(?![\p{L}\p{N}])).*?(?<![\p{L}\p{N}])phở bò(?![\p{L}\p{N}])/u;
+const XIU_BRAND_RE = /(?<![\p{L}\p{N}])xíu(?![\p{L}\p{N}])(?!\s*[-/]?\s*mại)/u;
+const isValidImgUrl = u => {
+  if (!u || typeof u !== 'string') return false;
+  const s = u.trim();
+  return /^https?:\/\//i.test(s) && !/^https?:\/\/(?:www\.)?googleusercontent\.com\/?$/i.test(s);
+};
+
+const fmtNum = n => Number(n).toLocaleString('vi-VN');
+const money = n => fmtNum(n) + 'đ';
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const hav = (a, b) => {
+  const R = 6371, r = x => x * Math.PI / 180, dl = r(b.lat - a.lat), dg = r(b.lng - a.lng);
+  const h = Math.sin(dl / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(dg / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+};
+const kmText = d => d == null ? 'Chưa rõ km' : d.toFixed(1).replace('.', ',') + ' km';
+
+/* ============ Bộ Icon công cụ (SVG mảnh) & Icon Clay 3D SVG đồng bộ ============ */
+const P = {
+  pin:'<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+  chev:'<path d="m6 9 6 6 6-6"/>',
+  vol:'<path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>',
+  mute:'<path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/>',
+  nav:'<polygon points="3 11 22 2 13 21 11 13 3 11"/>',
+  refresh:'<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
+  gps:'<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>',
+  x:'<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+  plus:'<path d="M12 5v14"/><path d="M5 12h14"/>',
+  trash:'<path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>',
+  star:'<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="currentColor"/>',
+  dice:'<rect width="12" height="12" x="2" y="10" rx="2"/><path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6"/>',
+  up:'<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/>',
+  copy:'<rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>',
+  fb:'<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>',
+  bag:'<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>',
+  search:'<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>'
+};
+
+const EMO = {
+  n_sang: '🥖', n_nuoc: '🍜', n_com: '🍛', n_chay: '🥗', n_anvat: '🍢',
+  n_lau: '🍲', n_nhom: '🍻', n_khuya: '🐚', n_che: '🍧',
+  n_trasua: '🧋', n_tra: '🍹', n_cafe: '☕', n_matcha: '🍵', n_mat: '🥥', n_sinhto: '🥤',
+  store: '🏪'
+};
+
+const DISH_EMO = {
+  xoi_man: '🍙', xoi_ga: '🍗', xoi_lap_xuong: '🍚', xoi_xiep: '🍚', xoi_pha_lau: '🥘', xoi_bap: '🌽',
+  bo_ne: '🍳', bo_ne_pate_xuc_xich: '🍳', bo_kho: '🍲',
+  banh_mi_op_la: '🥖', banh_mi_thit: '🥖', banh_mi_xiu_mai: '🥖', banh_mi_heo_quay: '🥖', banh_mi_ga_xe: '🥖', banh_mi_chao: '🍳',
+  banh_cuon: '🥟', banh_uot_thit_nuong: '🥟', chao_long: '🥣',
+  hu_tieu_muc: '🍜', hu_tieu_go: '🍜', hu_tieu_sa_te: '🍜', hu_tieu_nam_vang: '🍜', hu_tieu_bo_vien: '🍜', hu_tieu_gio_heo: '🍜', hu_tieu_mi_xa_xiu: '🍜',
+  bun_bo_hue: '🍜', bun_bo_gio_heo: '🍜', bun_mam: '🍜', bun_rieu: '🍜', bun_thit_nuong: '🥢', bun_ca: '🐟', bun_thai: '🦐', bun_dau_mam_tom: '🍱',
+  sui_cao: '🥟', pho_bo: '🍜', pho_bo_vien: '🍜', pho_ga: '🍜', banh_canh: '🍜', banh_canh_cua: '🦀', mi_hoanh_thanh: '🍜',
+  com_tam_suon: '🍛', com_tam_suon_trung: '🍳', com_tam_ga_nuong: '🍗', com_tam_ba_roi: '🥩', com_tam_lap_xuong: '🍛',
+  com_nieu: '🍲', com_nieu_suon_ram: '🍖', com_nieu_ga_kho_gung: '🍗',
+  com_ga_xoi_mo: '🍗', com_ga_luoc: '🍚', com_ga_nuong_muoi_ot: '🍗',
+  com_phan: '🍱', com_chien_duong_chau: '🍛', com_chien_hai_san: '🍤', com_chien_ca_man: '🍛',
+  com_ca_kho_to: '🐟', com_thit_kho_trung: '🥘', com_suon_xao_chua_ngot: '🍖', com_tep_rang_ba_roi: '🦐', com_bo_luc_lac: '🥩',
+  com_chay: '🥗', com_tam_chay: '🥗', com_chien_chay: '🍚', hu_tieu_chay: '🍜', bun_rieu_chay: '🍜', bun_hue_chay: '🍜',
+  bun_thai_chay: '🍜', lau_nam_chay: '🍲', goi_cuon_chay: '🌯', mi_xao_chay: '🍝', bi_cuon_chay: '🌯', banh_canh_chay: '🍜',
+  banh_trang_top_mo: '🌮', banh_trang_nuong: '🍕', banh_trang_cuon: '🌯', banh_trang_tron: '🥗', banh_trang_phoi_suong: '🌮',
+  cha_lui: '🍢', ca_vien_chien: '🍢', kimbap: '🍣', kimbap_chien: '🍱', ga_ran: '🍗', ga_sot_cay: '🍗',
+  khoai_tay_lac: '🍟', khoai_lang_ken: '🍠', nem_chua_ran: '🍢', xuc_xich_nuong_da: '🌭', chan_ga_sa_tac: '🍗', chan_ga_rut_xuong: '🍗',
+  banh_bong_lan_trung_muoi: '🍰', ho_lo_nuong: '🍢', pho_mai_que: '🧀', bap_xao_bo: '🌽', xoai_lac_muoi_ot: '🥭',
+  lau_ca: '🐟', lau_de: '🍲', lau_bo: '🍲', lau_bo_sa_te: '🍲', lau_thai_hai_san: '🦐', lau_mam: '🍲', lau_ga_la_e: '🍲',
+  lau_nuong: '🔥', ba_roi_nuong_muoi_ot: '🥓', bo_cuon_nam_kim_cham: '🥩', 'vú_heo_nuong': '🔥',
+  tokbokki: '🌶️', mi_cay_cap_do: '🍜', mi_cay_bo_my: '🍜',
+  hai_san: '🦐', mon_nhau: '🍻', ga_nuong_com_lam: '🍗', muc_nuong_muoi_ot: '🦑', muc_hap_hanh_gung: '🦑', tom_nuong_muoi_ot: '🦐',
+  goi_ngo_sen: '🥗', goi_xoai_kho_ca_sac: '🥭', ech_xao_sa_ot: '🥘', ca_loc_nuong_trui: '🐟', luon_um_la_nhau: '🍲',
+  sun_ga_rang_muoi: '🍗', bo_tai_chanh: '🥩', suon_nuong_tang: '🍖',
+  oc_bo_toi: '🐚', oc_len_xao_dua: '🐚', oc_mo_xao_me: '🐚', oc_buou_nuong_tieu: '🐚',
+  so_huyet_nuong: '🦪', so_diep_nuong_mo_hanh: '🦪', ngheu_hap_sa: '🐚',
+  mi_xao_bo: '🍝', mi_xao_hai_san: '🍤', mi_xao_gion_thap_cam: '🍝',
+  chao_ga_xe: '🥣', chao_bo_bam: '🥣', hot_vit_lon: '🥚', 'cút_lon_xao_me': '🥚',
+  che_dau_do: '🍧', che_thai: '🍧', che_buoi: '🍨', che_khuc_bach: '🍨', che_hat_sen: '🥣', che_duong_nhan: '🥣', che_troi_nuoc: '🍡',
+  tau_hu_tran_chau: '🍮', banh_flan: '🍮', sua_chua_deo: '🍨', panna_cotta: '🍮', trai_cay_to: '🍉', banh_crepe_sau_rieng: '🍰', tiramisu: '🍰',
+  ts_truyen_thong: '🧋', ts_thai_xanh: '🧋', ts_thai_do: '🧋', ts_oolong_nuong: '🧋', ts_oolong_cheese: '🧋', ts_lai: '🧋', ts_khoai_mon: '🧋',
+  ts_socola: '🍫', ts_pho_mai: '🧀', ts_pudding: '🍮', ts_full_topping: '🧋', sua_tuoi_tcdd: '🥛', ts_bac_ha: '🧋', ts_caramel: '🧋',
+  tra_dao_cam_sa: '🍑', tra_mang_cau: '🍹', tra_vai: '🍹', tra_dau: '🍓', tra_oi_hong: '🍹', tra_chanh_gia_tay: '🍋', tra_tac_xi_muoi: '🍋',
+  tra_sen_vang: '🍹', tra_nhiet_doi: '🍹', tra_chanh_day: '🍹', tra_dua_luoi: '🍈', tra_me_hat_dac: '🍹', tra_xoai: '🥭', tra_bi_dao: '🧃',
+  cf_sua_da: '☕', cf_den_da: '☕', bac_xiu: '🥛', cf_muoi: '☕', cf_trung: '☕', cf_cot_dua: '🥥', cf_sua_tuoi: '☕',
+  americano: '☕', cf_latte: '☕', cappuccino: '☕', caramel_macchiato: '☕', cf_mocha: '🍫', cold_brew: '🧊', cf_kem_cheese: '☕',
+  matcha_latte: '🍵', matcha_kem_cheese: '🍵', matcha_da_xay: '🍵', matcha_dau: '🍓', matcha_cot_dua: '🥥', matcha_yen_mach: '🍵',
+  cacao_sua: '🍫', cacao_dam: '🍫', cacao_bac_ha: '🍫', socola_da_xay: '🍫', milo_dam: '🍫', hojicha_latte: '🍵',
+  nuoc_dua: '🥥', dua_dam: '🥥', rau_ma: '🥬', rau_ma_nguyen_chat: '🥬', nuoc_sam: '🧃', sam_bo_luong: '🥣',
+  nuoc_mia_tac: '🥤', nha_dam: '🧃', sua_dau_nanh: '🥛', chanh_sa_gung: '🍯', nuoc_sau_mo: '🍹', nuoc_mat_mia_lau: '🥤',
+  sinh_to_bo: '🥑', sinh_to_dau: '🍓', sinh_to_xoai: '🥭', sinh_to_mang_cau: '🥤', sinh_to_sapoche: '🥤', sinh_to_viet_quat: '🍇', sinh_to_sau_rieng: '🥤', sinh_to_chuoi: '🍌',
+  nuoc_ep_cam: '🍊', nuoc_ep_oi: '🥤', nuoc_ep_dua_hau: '🍉', nuoc_ep_thom: '🍍', nuoc_ep_tao_ca_rot: '🥕', nuoc_ep_luu: '🍎'
+};
+
+const SVG3D = {
+  n_sang: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_bm_crust" x1="10" y1="18" x2="54" y2="48" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#F6B97A"/><stop offset="0.55" stop-color="#DE8A42"/><stop offset="1" stop-color="#B86227"/>
+      </linearGradient>
+      <linearGradient id="c_bm_meat" x1="18" y1="24" x2="46" y2="38" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#F28C7D"/><stop offset="1" stop-color="#C84B31"/>
+      </linearGradient>
+    </defs>
+    <g transform="rotate(-12 32 34)">
+      <rect x="7" y="21" width="50" height="24" rx="12" fill="url(#c_bm_crust)" stroke="#5C3A21" stroke-width="2.6"/>
+      <path d="M13 30c6-4 32-4 38 0" stroke="#5C3A21" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M16 30c4-4 10-5 16-3 6-2 12-1 16 3" fill="url(#c_bm_meat)"/>
+      <path d="M18 32c3-2 6 0 9-1s5 1 8 0 6-1 9 1" stroke="#4D9B6A" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="22" cy="24" rx="6" ry="2.2" fill="#FFF3DF" opacity="0.7"/>
+      <path d="M23 39l4-3M33 39l4-3M43 38l3-2" stroke="#9B4D1D" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    </g>
+  </svg>`,
+  n_nuoc: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_nuoc_bowl" x1="10" y1="30" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#E76A4D"/><stop offset="1" stop-color="#B03A21"/>
+      </linearGradient>
+      <linearGradient id="c_nuoc_broth" x1="14" y1="24" x2="50" y2="34" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FFE6A8"/><stop offset="1" stop-color="#F2B35B"/>
+      </linearGradient>
+    </defs>
+    <path d="M22 14c-2-3 2-5 0-8M32 13c-2-3 2-5 0-8M42 14c-2-3 2-5 0-8" stroke="#D9C4B4" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="32" cy="30" rx="22" ry="7.5" fill="#FFFCF8" stroke="#5C3A21" stroke-width="2.6"/>
+    <ellipse cx="32" cy="30.5" rx="18" ry="5.2" fill="url(#c_nuoc_broth)"/>
+    <path d="M18 30c3-3 8-3 11 0s8 3 11 0 5-2 6 0" stroke="#FFF9E8" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="25" cy="29.5" r="2.2" fill="#4D9B6A"/>
+    <circle cx="38" cy="28.8" r="2.4" fill="#D9534F"/>
+    <path d="M10 30c0 14 9 23 22 23s22-9 22-23" fill="url(#c_nuoc_bowl)" stroke="#5C3A21" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M22 52h20" stroke="#5C3A21" stroke-width="3" stroke-linecap="round"/>
+    <path d="M16 37c2 6 7 10 12 11" stroke="#F8A895" stroke-width="2.6" stroke-linecap="round" opacity="0.65"/>
+    <path d="M36 27l18-11M38 30l18-8" stroke="#6E4427" stroke-width="2.6" stroke-linecap="round"/>
+  </svg>`,
+  n_com: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_com_plate" x1="8" y1="30" x2="56" y2="52" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E7D8C9"/>
+      </linearGradient>
+      <linearGradient id="c_com_curry" x1="16" y1="22" x2="48" y2="44" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#F29B4B"/><stop offset="1" stop-color="#C85D26"/>
+      </linearGradient>
+    </defs>
+    <ellipse cx="32" cy="39" rx="25" ry="13" fill="url(#c_com_plate)" stroke="#5C3A21" stroke-width="2.6"/>
+    <path d="M16 36c0-9 8-16 17-16 6 0 11 3 13 8 3 2 5 6 4 10-4 7-13 10-22 9-8-1-12-5-12-11Z" fill="url(#c_com_curry)" stroke="#5C3A21" stroke-width="2.2"/>
+    <path d="M14 35c0-10 8-17 17-17 5 0 10 3 12 8-4 8-12 13-21 13-5 0-8-2-8-4Z" fill="#FFFDF9" stroke="#5C3A21" stroke-width="2.2"/>
+    <ellipse cx="26" cy="24" rx="5" ry="2.2" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="38" cy="36" r="4" fill="#F6C86E" stroke="#5C3A21" stroke-width="1.8"/>
+    <circle cx="44" cy="32" r="2.8" fill="#4D9B6A" stroke="#5C3A21" stroke-width="1.4"/>
+  </svg>`,
+  n_chay: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_chay_bowl" x1="12" y1="32" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#6BBF8E"/><stop offset="1" stop-color="#2D6A4F"/>
+      </linearGradient>
+    </defs>
+    <circle cx="24" cy="26" r="9" fill="#7AD17B" stroke="#5C3A21" stroke-width="2.2"/>
+    <circle cx="39" cy="25" r="8" fill="#52B788" stroke="#5C3A21" stroke-width="2.2"/>
+    <circle cx="32" cy="29" r="5" fill="#FF7B6B" stroke="#5C3A21" stroke-width="2"/>
+    <circle cx="21" cy="31" r="3.5" fill="#FFD166" stroke="#5C3A21" stroke-width="1.8"/>
+    <path d="M10 32c0 13 9 21 22 21s22-8 22-21H10Z" fill="url(#c_chay_bowl)" stroke="#5C3A21" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M16 38c3 6 8 9 13 10" stroke="#B7E4C7" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+  </svg>`,
+  n_anvat: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_av_1" x1="16" y1="12" x2="48" y2="44" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FFD166"/><stop offset="1" stop-color="#E08E2B"/>
+      </linearGradient>
+    </defs>
+    <path d="M16 52l30-38" stroke="#6E4427" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="38" cy="23" r="8.5" fill="url(#c_av_1)" stroke="#5C3A21" stroke-width="2.4"/>
+    <circle cx="30" cy="33" r="8.5" fill="#F28482" stroke="#5C3A21" stroke-width="2.4"/>
+    <circle cx="22" cy="43" r="8" fill="#F6BD60" stroke="#5C3A21" stroke-width="2.4"/>
+    <ellipse cx="35.5" cy="20" rx="2.8" ry="1.6" fill="#FFF7DF" opacity="0.8"/>
+    <ellipse cx="27.5" cy="30" rx="2.8" ry="1.6" fill="#FFE3E1" opacity="0.75"/>
+    <ellipse cx="19.5" cy="40" rx="2.6" ry="1.5" fill="#FFF7DF" opacity="0.8"/>
+  </svg>`,
+  n_lau: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_lau_pot" x1="10" y1="26" x2="54" y2="52" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#E06448"/><stop offset="1" stop-color="#A8361E"/>
+      </linearGradient>
+    </defs>
+    <path d="M24 14c-2-3 2-5 0-8M34 13c-2-3 2-5 0-8M44 14c-2-3 2-5 0-8" stroke="#E0CFC1" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="6" y="30" width="8" height="6" rx="3" fill="#B84329" stroke="#5C3A21" stroke-width="2.2"/>
+    <rect x="50" y="30" width="8" height="6" rx="3" fill="#B84329" stroke="#5C3A21" stroke-width="2.2"/>
+    <path d="M12 29h40v9c0 8-8 14-20 14s-20-6-20-14v-9Z" fill="url(#c_lau_pot)" stroke="#5C3A21" stroke-width="2.6"/>
+    <ellipse cx="32" cy="29" rx="20" ry="6.5" fill="#F26B4E" stroke="#5C3A21" stroke-width="2.4"/>
+    <ellipse cx="32" cy="29.5" rx="15" ry="4" fill="#FFBE6B"/>
+    <circle cx="26" cy="29" r="2.2" fill="#4D9B6A"/>
+    <circle cx="37" cy="29.5" r="2.4" fill="#C84B31"/>
+    <path d="M18 37c2 5 6 8 11 9" stroke="#F8A895" stroke-width="2.4" stroke-linecap="round" opacity="0.6"/>
+  </svg>`,
+  n_nhom: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_beer" x1="18" y1="22" x2="44" y2="52" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FFE066"/><stop offset="1" stop-color="#E59824"/>
+      </linearGradient>
+    </defs>
+    <path d="M44 26h5a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-5" stroke="#5C3A21" stroke-width="3" fill="none"/>
+    <rect x="15" y="21" width="29" height="31" rx="7" fill="url(#c_beer)" stroke="#5C3A21" stroke-width="2.6"/>
+    <path d="M13 21c0-5 5-9 10-8 2-4 8-5 12-2 5-1 10 3 10 9 0 3-2 5-5 5H17c-2.5 0-4-1.5-4-4Z" fill="#FFFDF9" stroke="#5C3A21" stroke-width="2.4"/>
+    <path d="M23 30v14M30 30v14M37 30v14" stroke="#FFF3C4" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+  </svg>`,
+  n_khuya: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_shell" x1="12" y1="16" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#F7C59F"/><stop offset="0.6" stop-color="#E59A6E"/><stop offset="1" stop-color="#B86B43"/>
+      </linearGradient>
+    </defs>
+    <path d="M32 13c13 0 22 10 21 22-1 8-8 14-14 16H25c-6-2-13-8-14-16-1-12 8-22 21-22Z" fill="url(#c_shell)" stroke="#5C3A21" stroke-width="2.6"/>
+    <path d="M32 14v36M22 17l5 33M42 17l-5 33" stroke="#8C4F2F" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <ellipse cx="26" cy="22" rx="6" ry="2.5" fill="#FFF3E6" opacity="0.7"/>
+    <circle cx="46" cy="16" r="3" fill="#FFD166" stroke="#5C3A21" stroke-width="1.6"/>
+  </svg>`,
+  n_che: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_che_ice" x1="14" y1="10" x2="50" y2="34" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FF9FB2"/><stop offset="1" stop-color="#F26B8A"/>
+      </linearGradient>
+    </defs>
+    <path d="M16 32c0-10 7-18 16-18s16 8 16 18H16Z" fill="url(#c_che_ice)" stroke="#5C3A21" stroke-width="2.5"/>
+    <circle cx="32" cy="13" r="4" fill="#D93D59" stroke="#5C3A21" stroke-width="2"/>
+    <ellipse cx="25" cy="22" rx="5" ry="2.2" fill="#FFE6EC" opacity="0.75"/>
+    <path d="M12 32h40c-1 11-9 18-20 18s-19-7-20-18Z" fill="#FFF8F0" stroke="#5C3A21" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M25 50l-3 5h20l-3-5" fill="#E8D7C5" stroke="#5C3A21" stroke-width="2.2" stroke-linejoin="round"/>
+  </svg>`,
+  n_trasua: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_ts_cup" x1="18" y1="18" x2="46" y2="54" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#E7BA8C"/><stop offset="1" stop-color="#B87D4B"/>
+      </linearGradient>
+    </defs>
+    <path d="M35 20l5-12" stroke="#C84B31" stroke-width="5" stroke-linecap="round"/>
+    <path d="M19 20h26l-3.5 31a4 4 0 0 1-4 3.5h-11a4 4 0 0 1-4-3.5L19 20Z" fill="url(#c_ts_cup)" stroke="#5C3A21" stroke-width="2.6" stroke-linejoin="round"/>
+    <ellipse cx="32" cy="20" rx="14.5" ry="4.5" fill="#FFFDF9" stroke="#5C3A21" stroke-width="2.4"/>
+    <circle cx="27" cy="48" r="2.8" fill="#4A2E1B"/>
+    <circle cx="33" cy="49" r="2.8" fill="#4A2E1B"/>
+    <circle cx="38" cy="46.5" r="2.6" fill="#4A2E1B"/>
+    <circle cx="30" cy="43.5" r="2.5" fill="#4A2E1B"/>
+    <path d="M24 27v13" stroke="#FFF4E5" stroke-width="2.6" stroke-linecap="round" opacity="0.6"/>
+  </svg>`,
+  n_tra: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_tra_liq" x1="18" y1="20" x2="46" y2="54" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FFBC61"/><stop offset="1" stop-color="#E36D2B"/>
+      </linearGradient>
+    </defs>
+    <path d="M34 19l6-11" stroke="#2D6A4F" stroke-width="4.2" stroke-linecap="round"/>
+    <circle cx="44" cy="18" r="7" fill="#FF9F43" stroke="#5C3A21" stroke-width="2.2"/>
+    <path d="M19 21h26l-3.5 30a4 4 0 0 1-4 3.5h-11a4 4 0 0 1-4-3.5L19 21Z" fill="url(#c_tra_liq)" stroke="#5C3A21" stroke-width="2.6" stroke-linejoin="round"/>
+    <ellipse cx="32" cy="21" rx="14.5" ry="4.2" fill="#FFFDF9" stroke="#5C3A21" stroke-width="2.4"/>
+    <rect x="25" y="29" width="7" height="7" rx="2" fill="#FFF7EC" opacity="0.7" transform="rotate(14 28.5 32.5)"/>
+    <rect x="33" y="37" width="7" height="7" rx="2" fill="#FFF7EC" opacity="0.65" transform="rotate(-10 36.5 40.5)"/>
+  </svg>`,
+  n_cafe: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_cf_cup" x1="14" y1="24" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6D5C3"/>
+      </linearGradient>
+    </defs>
+    <path d="M24 17c-2-3 2-5 0-8M33 16c-2-3 2-5 0-8" stroke="#D9C4B4" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M44 27h5a5 5 0 0 1 5 5v3a5 5 0 0 1-5 5h-5" stroke="#5C3A21" stroke-width="2.8" fill="none"/>
+    <path d="M14 24h30v14c0 8-6.5 13-15 13s-15-5-15-13V24Z" fill="url(#c_cf_cup)" stroke="#5C3A21" stroke-width="2.6"/>
+    <ellipse cx="29" cy="24" rx="15" ry="4.8" fill="#6F4427" stroke="#5C3A21" stroke-width="2.4"/>
+    <ellipse cx="25" cy="23.5" rx="5" ry="1.8" fill="#A9744F" opacity="0.7"/>
+    <path d="M11 53h36" stroke="#5C3A21" stroke-width="3" stroke-linecap="round"/>
+  </svg>`,
+  n_matcha: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_mt_liq" x1="16" y1="22" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#A8DB8E"/><stop offset="1" stop-color="#4B8B55"/>
+      </linearGradient>
+    </defs>
+    <path d="M16 24h32l-3 25a4.5 4.5 0 0 1-4.5 4h-17a4.5 4.5 0 0 1-4.5-4L16 24Z" fill="url(#c_mt_liq)" stroke="#5C3A21" stroke-width="2.6"/>
+    <path d="M14 24c0-5 5-8 11-7 3-3 11-3 14 0 6-1 11 2 11 7 0 3-2 4.5-5 4.5H19c-3 0-5-1.5-5-4.5Z" fill="#FFFDF9" stroke="#5C3A21" stroke-width="2.4"/>
+    <path d="M23 32v13" stroke="#E4F6D9" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+  </svg>`,
+  n_mat: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_dua" x1="14" y1="18" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#8FD694"/><stop offset="1" stop-color="#3E8E5A"/>
+      </linearGradient>
+    </defs>
+    <path d="M35 23l8-13" stroke="#C84B31" stroke-width="4.2" stroke-linecap="round"/>
+    <circle cx="32" cy="36" r="18" fill="url(#c_dua)" stroke="#5C3A21" stroke-width="2.6"/>
+    <ellipse cx="32" cy="23" rx="11.5" ry="4.5" fill="#FFFDF9" stroke="#5C3A21" stroke-width="2.2"/>
+    <ellipse cx="22" cy="35" rx="3.2" ry="6" fill="#D5F3D7" opacity="0.55" transform="rotate(18 22 35)"/>
+  </svg>`,
+  n_sinhto: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_st_liq" x1="18" y1="20" x2="46" y2="54" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FFB5A7"/><stop offset="1" stop-color="#E56B6F"/>
+      </linearGradient>
+    </defs>
+    <path d="M35 16l6-8" stroke="#2D6A4F" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M19 23h26l-3.5 28a4 4 0 0 1-4 3.5h-11a4 4 0 0 1-4-3.5L19 23Z" fill="url(#c_st_liq)" stroke="#5C3A21" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M17 23c0-6 6-10 15-10s15 4 15 10H17Z" fill="#FFF9F4" stroke="#5C3A21" stroke-width="2.4"/>
+    <path d="M24 30v14" stroke="#FFE5E0" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+  </svg>`,
+  store: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="c_st_wall" x1="14" y1="26" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FFFDF9"/><stop offset="1" stop-color="#F1E1CE"/>
+      </linearGradient>
+    </defs>
+    <rect x="14" y="28" width="36" height="24" rx="4" fill="url(#c_st_wall)" stroke="#5C3A21" stroke-width="2.6"/>
+    <path d="M10 28l5-13h34l5 13c0 4-3.5 6-7 6s-6-2-7-5c-1 3-4 5-8 5s-7-2-8-5c-1 3-4 5-7 5s-7-2-7-6Z" fill="#D9593C" stroke="#5C3A21" stroke-width="2.6" stroke-linejoin="round"/>
+    <rect x="26" y="38" width="12" height="14" rx="2" fill="#E9A08F" stroke="#5C3A21" stroke-width="2.2"/>
+  </svg>`
+};
+
+const ic = (n, s = 18) => SVG3D[n]
+  ? `<span class="inline-flex items-center justify-center shrink-0" style="width:${s}px;height:${s}px" aria-hidden="true">${SVG3D[n]}</span>`
+  : (EMO[n]
+    ? `<span class="emo" style="font-size:${s}px" aria-hidden="true">${EMO[n]}</span>`
+    : `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n] || P.pin}</svg>`);
+
+const dishIc = (d, s = 26) => {
+  const key = d && (SVG3D[d.id] ? d.id : (SVG3D[d.ic] ? d.ic : null));
+  if (key) return `<span class="inline-flex items-center justify-center shrink-0" style="width:${s}px;height:${s}px" aria-hidden="true">${SVG3D[key]}</span>`;
+  return `<span class="emo" style="font-size:${s}px" aria-hidden="true">${(d && (DISH_EMO[d.id] || EMO[d.ic])) || '🍽️'}</span>`;
+};
+
+window.__imgFb = (el, key, s) => {
+  if (!el || !el.parentNode) return;
+  if (key === 'store') { el.parentNode.innerHTML = ic('store', s); return; }
+  const d = S.menu.find(x => x.id === key);
+  el.parentNode.innerHTML = dishIc(d || { id: key, ic: key }, s);
+};
+
+/* ============ Âm thanh & pháo giấy ============ */
+let ac = null;
+function tone(f, d = .09, type = 'triangle', vol = .07, delay = 0) {
+  if (!S.sound) return;
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + delay;
+    o.type = type; o.frequency.value = f;
+    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0001, t + d);
+    o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + d + .02);
+  } catch (e) {}
+}
+const fanfare = () => [523, 659, 784, 1047, 1319].forEach((f, i) => tone(f, .2, 'square', .04, i * .08));
+function confetti() {
+  if (reduced) return;
+  const cv = $('#cf'), cx = cv.getContext('2d'); cv.width = innerWidth; cv.height = innerHeight;
+  const cols = ['#C84B31', '#F0A04B', '#FFD27A', '#2D6A4F', '#fff', '#E9806A'];
+  const ps = Array.from({ length: 100 }, () => ({ x: innerWidth / 2, y: innerHeight * .38, vx: (Math.random() - .5) * 15, vy: -Math.random() * 14 - 4,
+    w: 6 + Math.random() * 5, h: 4 + Math.random() * 4, r: Math.random() * 6, vr: (Math.random() - .5) * .4, c: cols[Math.random() * cols.length | 0] }));
+  let f = 0;
+  (function step() {
+    cx.clearRect(0, 0, cv.width, cv.height);
+    ps.forEach(p => { p.vy += .4; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.vx *= .99;
+      cx.save(); cx.translate(p.x, p.y); cx.rotate(p.r); cx.fillStyle = p.c; cx.globalAlpha = Math.max(0, 1 - f / 105); cx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); cx.restore(); });
+    if (++f < 105) requestAnimationFrame(step); else cx.clearRect(0, 0, cv.width, cv.height);
+  })();
+}
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 3200); }
+
+/* ============ 15 Nhu cầu phân loại kỹ (Đồ ăn riêng, Đồ uống riêng) ============ */
+const NEEDS = [
+  { id: 'sang',       ic: 'n_sang',   label: 'Ăn sáng chắc bụng',  kind: 'food' },
+  { id: 'monnuoc',    ic: 'n_nuoc',   label: 'Bún / Phở / Hủ tiếu', kind: 'food' },
+  { id: 'com',        ic: 'n_com',    label: 'Cơm trưa/tối',       kind: 'food' },
+  { id: 'anvat',      ic: 'n_anvat',  label: 'Ăn vặt xế chiều',    kind: 'food' },
+  { id: 'lau',        ic: 'n_lau',    label: 'Lẩu / Đồ nướng',     kind: 'food' },
+  { id: 'nhom',       ic: 'n_nhom',   label: 'Tụ tập / Nhậu',      kind: 'food' },
+  { id: 'khuya',      ic: 'n_khuya',  label: 'Ăn đêm cứu đói',     kind: 'food' },
+  { id: 'chay',       ic: 'n_chay',   label: 'Món chay',           kind: 'food' },
+  { id: 'trangmieng', ic: 'n_che',    label: 'Chè / Tráng miệng',  kind: 'food' },
+  { id: 'trasua',     ic: 'n_trasua', label: 'Trà sữa',            kind: 'drink' },
+  { id: 'tra',        ic: 'n_tra',    label: 'Trà trái cây',       kind: 'drink' },
+  { id: 'cafe',       ic: 'n_cafe',   label: 'Cà phê',             kind: 'drink' },
+  { id: 'matcha',     ic: 'n_matcha', label: 'Matcha / Cacao',     kind: 'drink' },
+  { id: 'matlanh',    ic: 'n_mat',    label: 'Nước mát / Rau má',  kind: 'drink' },
+  { id: 'sinhto',     ic: 'n_sinhto', label: 'Sinh tố / Nước ép',  kind: 'drink' }
+];
+
+/* ============ KHO MÓN ĂN & ĐỒ UỐNG ============ */
+const TRASUA_MATCH = viRe('trà sữa', 'trà trân châu', 'hồng trà', 'milk tea', 'coffee & tea', 'quán trà', 'tiệm trà', 'đồ uống', 'giải khát');
+const TRASUA_BRAND = /\b(nathai|santhai|kunthai|bentea|lencha|zeze|tapi|olala|cha-ching|bingo|ru-to|gong cha|tocotoco|koi|koi the|phuc long|katina|katinat|mixue|chago|bobapop|ding tea|heekcaa)\b/;
+
+const TRA_MATCH = viRe('trà trái cây', 'trà chanh', 'trà tắc', 'trà đào', 'trà sữa', 'hồng trà', 'coffee & tea', 'tea', 'cafe', 'cà phê', 'coffee', 'quán trà', 'tiệm trà', 'nước ép', 'giải khát', 'đồ uống');
+const TRA_BRAND = /\b(layla|katinat|phuc long|highlands?|tocotoco|bentea|lencha|zeze|mixue)\b/;
+
+const CAFE_MATCH = viRe('cà phê', 'cafe', 'coffee', 'roastery', 'espresso', 'cold brew', 'coffee & tea', 'quán nước', 'đồ uống');
+const CAFE_BRAND = /\b(highlands?|trung nguyen|the coffee house|phuc long|katinat|starbucks|passio|milano|gemini|aha|viva star)\b/;
+
+const MATCHA_MATCH = viRe('matcha', 'cacao', 'socola', 'milo', 'coffee', 'cafe', 'cà phê', 'trà sữa', 'coffee & tea', 'bakery', 'tiệm bánh', 'đồ uống');
+const MATLANH_MATCH = viRe('rau má', 'nước dừa', 'dừa tươi', 'dừa tắc', 'nước mía', 'nước sâm', 'sâm lạnh', 'nước mát', 'nha đam', 'sữa đậu nành', 'sữa bắp', 'trà tắc', 'giải khát', 'nước giải khát', 'đồ uống', 'tiệm chè', 'chè', 'ăn vặt');
+const SINHTO_MATCH = viRe('sinh tố', 'nước ép', 'juice', 'smoothie', 'cafe', 'cà phê', 'coffee', 'coffee & tea', 'giải khát', 'đồ uống', 'ăn vặt');
+
+const MENU_ITEMS = [
+  // 1. ĂN SÁNG CHẮC BỤNG (18 món)
+  { id: 'xoi_man', name: 'Xôi mặn thập cẩm', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 25000, desc: 'Xôi nếp dẻo thơm ăn cùng chả lụa, lạp xưởng, chà bông và mỡ hành.', match: viRe('xôi') },
+  { id: 'xoi_ga', name: 'Xôi gà xé mỡ hành', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 30000, desc: 'Xôi dẻo thơm, gà xé mềm đậm vị và đồ chua giòn.', match: viRe('xôi') },
+  { id: 'xoi_lap_xuong', name: 'Xôi lạp xưởng chà bông', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 25000, desc: 'Béo thơm lạp xưởng chiên và chà bông mặn mà, ăn sáng cực chắc bụng.', match: viRe('xôi') },
+  { id: 'xoi_xiep', name: 'Xôi xéo hành phi đậu xanh', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 20000, desc: 'Nếp vàng dẻo, đậu xanh nghiền mịn rắc hành phi giòn rụm.', match: viRe('xôi') },
+  { id: 'xoi_pha_lau', name: 'Xôi phá lấu trứng cút', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 30000, desc: 'Xôi nóng hổi chan nước sốt phá lấu đậm đà, béo thơm.', match: viRe('xôi') },
+  { id: 'xoi_bap', name: 'Xôi bắp hành phi', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 15000, desc: 'Bắp nếp dẻo ngọt, đậu xanh bùi và muối mè đậu phộng thơm lừng.', match: viRe('xôi') },
+  { id: 'bo_ne', name: 'Bò né chảo gang', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 45000, desc: 'Thịt bò xèo xèo trên chảo nóng kèm trứng ốp la, pate và bánh mì.', match: viRe('bò né') },
+  { id: 'bo_ne_pate_xuc_xich', name: 'Bò né đặc biệt (pate, xúc xích, phô mai)', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 55000, desc: 'Phần ăn sáng đầy đặn trên chảo gang nóng hổi, chấm bánh mì cực đã.', match: viRe('bò né') },
+  { id: 'bo_kho', name: 'Bò kho bánh mì', ic: 'n_sang', kind: 'food', tags: ['sang', 'monnuoc'], price: 40000, desc: 'Nước sốt bò kho thơm ngũ vị hương, thịt bò mềm chấm bánh mì nóng.', match: viRe('bò kho', 'điểm tâm', 'bữa sáng') },
+  { id: 'banh_mi_op_la', name: 'Bánh mì ốp la điểm tâm', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 25000, desc: 'Bữa sáng gọn lẹ, đủ năng lượng cho ngày mới.', match: viRe('điểm tâm', 'bữa sáng', 'bánh mì', 'bánh mỳ') },
+  { id: 'banh_mi_thit', name: 'Bánh mì thịt chả đầy đủ', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 22000, desc: 'Ổ bánh mì giòn rụm kèm pate béo, thịt nguội và dưa leo.', match: viRe('bánh mì', 'bánh mỳ', 'điểm tâm') },
+  { id: 'banh_mi_xiu_mai', name: 'Bánh mì xíu mại chén', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 28000, desc: 'Viên xíu mại nóng hổi, nước súp đậm đà chấm bánh mì giòn.', match: viRe('bánh mì', 'bánh mỳ', 'điểm tâm', 'xíu mại') },
+  { id: 'banh_mi_heo_quay', name: 'Bánh mì heo quay da giòn', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 28000, desc: 'Thịt heo quay giòn bì, chan nước sốt đặc trưng kèm đồ chua.', match: viRe('bánh mì', 'bánh mỳ', 'heo quay') },
+  { id: 'banh_mi_ga_xe', name: 'Bánh mì gà xé sốt bơ', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 25000, desc: 'Thịt gà xé đậm vị hòa cùng sốt bơ béo nhẹ và đồ chua giòn.', match: viRe('bánh mì', 'bánh mỳ', 'điểm tâm') },
+  { id: 'banh_mi_chao', name: 'Bánh mì chảo thập cẩm', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 38000, desc: 'Chảo nóng đầy ắp trứng ốp la, pate, chả, xúc xích và nước sốt.', match: viRe('bánh mì', 'bánh mỳ', 'bò né', 'điểm tâm') },
+  { id: 'banh_cuon', name: 'Bánh cuốn nóng chả lụa', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 30000, desc: 'Bánh tráng mỏng mềm nhân thịt mộc nhĩ, ăn cùng chả lụa và hành phi.', match: viRe('bánh cuốn', 'bánh ướt', 'điểm tâm') },
+  { id: 'banh_uot_thit_nuong', name: 'Bánh ướt thịt nướng chả lụa', ic: 'n_sang', kind: 'food', tags: ['sang'], price: 30000, desc: 'Bánh ướt mềm mịn kèm thịt nướng thơm lừng và nước mắm chua ngọt.', match: viRe('bánh ướt', 'bánh cuốn', 'điểm tâm') },
+  { id: 'chao_long', name: 'Cháo lòng bánh quẩy', ic: 'n_sang', kind: 'food', tags: ['sang', 'khuya'], price: 30000, desc: 'Cháo nóng sánh mịn, lòng sạch giòn ăn kèm tiêu và gừng sợi.', match: viRe('cháo lòng', 'sủi cảo') },
+
+  // 2. BÚN / PHỞ / HỦ TIẾU (22 món)
+  { id: 'hu_tieu_muc', name: 'Hủ tiếu mực thịt bằm', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 35000, desc: 'Nước lèo ngọt thanh từ xương, mực tươi giòn và thịt bằm đầy tô.', match: viRe('hủ tiếu', 'hủ tíu') },
+  { id: 'hu_tieu_go', name: 'Hủ tiếu thịt bằm xương', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 30000, desc: 'Món sáng quốc dân nóng hổi, chắc bụng.', match: viRe('hủ tiếu', 'hủ tíu') },
+  { id: 'hu_tieu_sa_te', name: 'Hủ tiếu sa tế', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 40000, desc: 'Nước súp đậu phộng sa tế béo cay thơm nồng.', match: viRe('hủ tiếu', 'hủ tíu') },
+  { id: 'hu_tieu_nam_vang', name: 'Hủ tiếu Nam Vang (khô/nước)', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 40000, desc: 'Đầy ắp tôm, thịt bằm, gan, trứng cút và nước sốt trộn đậm vị.', match: viRe('hủ tiếu', 'hủ tíu') },
+  { id: 'hu_tieu_bo_vien', name: 'Hủ tiếu bò viên gân', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 35000, desc: 'Bò viên dai giòn, nước lèo hầm xương ngọt tự nhiên.', match: viRe('hủ tiếu', 'hủ tíu', 'bò viên') },
+  { id: 'hu_tieu_gio_heo', name: 'Hủ tiếu giò heo hầm', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 42000, desc: 'Khoanh giò heo mềm béo, nước súp trong ngọt cực chắc bụng.', match: viRe('hủ tiếu', 'hủ tíu') },
+  { id: 'hu_tieu_mi_xa_xiu', name: 'Hủ tiếu mì xá xíu', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 38000, desc: 'Sự kết hợp dai ngon giữa sợi hủ tiếu và mì trứng kèm xá xíu mềm.', match: viRe('hủ tiếu', 'hủ tíu', 'hoành thánh') },
+  { id: 'bun_bo_hue', name: 'Bún bò Huế tái nạm', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 40000, desc: 'Nước dùng thơm lừng mùi sả ớt, chả cua và thịt bò mềm.', match: viRe('bún bò') },
+  { id: 'bun_bo_gio_heo', name: 'Bún bò Huế giò heo chả cua', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 45000, desc: 'Tô đặc biệt đầy ắp giò heo mềm, nạm bò và chả cua dai ngọt.', match: viRe('bún bò') },
+  { id: 'bun_mam', name: 'Bún mắm miền Tây', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc', 'com'], price: 45000, desc: 'Đặc sản đậm chất Tây Nam Bộ với heo quay, tôm và cá lóc.', match: viRe('bún mắm') },
+  { id: 'bun_rieu', name: 'Bún riêu cua đồng', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 35000, desc: 'Nước dùng cà chua thanh ngọt, riêu cua béo và huyết mềm.', match: viRe('bún riêu', 'bún') },
+  { id: 'bun_thit_nuong', name: 'Bún thịt nướng chả giò', ic: 'n_nuoc', kind: 'food', tags: ['monnuoc', 'com'], price: 35000, desc: 'Thịt nướng than thơm lừng, chả giò giòn rụm kèm nước mắm chua ngọt.', match: viRe('bún thịt nướng', 'bún') },
+  { id: 'bun_ca', name: 'Bún cá lóc đồng', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 35000, desc: 'Cá lóc đồng chắc thịt, nước dùng thanh mát ăn kèm rau đắng, giá.', match: viRe('bún cá', 'bún') },
+  { id: 'bun_thai', name: 'Bún Thái hải sản chua cay', ic: 'n_nuoc', kind: 'food', tags: ['monnuoc', 'lau'], price: 45000, desc: 'Tô bún nóng hổi chua cay đậm vị lá chanh sả ớt cùng tôm mực.', match: viRe('bún thái', 'bún', 'lẩu thái') },
+  { id: 'bun_dau_mam_tom', name: 'Bún đậu mắm tôm thập cẩm', ic: 'n_nuoc', kind: 'food', tags: ['com', 'nhom'], price: 45000, desc: 'Đậu rán giòn, chả cốm, thịt luộc, nem rán chấm mắm tôm đánh sủi bọt.', match: viRe('bún đậu', 'bún') },
+  { id: 'sui_cao', name: 'Sủi cảo nước tôm thịt', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc', 'khuya'], price: 35000, desc: 'Sủi cảo nhân tôm thịt béo tròn, nước súp ngọt nhẹ dễ ăn.', match: viRe('sủi cảo', 'cháo lòng') },
+  { id: 'pho_bo', name: 'Phở bò tái chín', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 40000, desc: 'Nước dùng hầm xương thơm quế hồi, bánh phở mềm.', match: viRe('phở'), exclude: EXCL_ONLY_PHO_GA },
+  { id: 'pho_bo_vien', name: 'Phở tái nạm bò viên', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 45000, desc: 'Đủ vị thịt bò tái mềm, nạm giòn và bò viên dai thơm.', match: viRe('phở'), exclude: EXCL_ONLY_PHO_GA },
+  { id: 'pho_ga', name: 'Phở gà ta lá chanh', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 38000, desc: 'Thịt gà ta dai ngọt, nước dùng trong thanh thơm mùi lá chanh.', match: viRe('phở'), exclude: EXCL_ONLY_PHO_BO },
+  { id: 'banh_canh', name: 'Bánh canh thịt heo / chả cá', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc'], price: 30000, desc: 'Sợi bánh canh dai mềm cùng nước lèo sền sệt đậm vị.', match: viRe('bánh canh') },
+  { id: 'banh_canh_cua', name: 'Bánh canh cua đặc biệt', ic: 'n_nuoc', kind: 'food', tags: ['monnuoc', 'sang'], price: 45000, desc: 'Sợi bánh canh trơn mềm ngập trong nước dùng cua sánh đặc đỏ cam.', match: viRe('bánh canh') },
+  { id: 'mi_hoanh_thanh', name: 'Mì hoành thánh xá xíu', ic: 'n_nuoc', kind: 'food', tags: ['sang', 'monnuoc', 'khuya'], price: 38000, desc: 'Sợi mì trứng dai ngon, xá xíu mềm ngọt và viên hoành thánh thơm.', match: viRe('hoành thánh', 'hủ tiếu', 'hủ tíu', 'sủi cảo') },
+
+  // 3. CƠM TRƯA / TỐI (20 món)
+  { id: 'com_tam_suon', name: 'Cơm tấm sườn bì chả', ic: 'n_com', kind: 'food', tags: ['com', 'sang'], price: 35000, desc: 'Sườn nướng thơm lừng, bì thính giòn, chả trứng và nước mắm kẹo.', match: viRe('cơm tấm') },
+  { id: 'com_tam_suon_trung', name: 'Cơm tấm sườn ốp la', ic: 'n_com', kind: 'food', tags: ['com', 'sang'], price: 38000, desc: 'Sườn nướng đậm vị kèm trứng ốp la lòng đào béo ngậy.', match: viRe('cơm tấm') },
+  { id: 'com_tam_ga_nuong', name: 'Cơm tấm đùi gà nướng mật ong', ic: 'n_com', kind: 'food', tags: ['com'], price: 40000, desc: 'Đùi gà ướp mật ong nướng xém cạnh, mềm mọng bên trong.', match: viRe('cơm tấm', 'cơm gà') },
+  { id: 'com_tam_ba_roi', name: 'Cơm tấm ba rọi nướng sả', ic: 'n_com', kind: 'food', tags: ['com'], price: 38000, desc: 'Ba rọi nướng thơm mùi sả ớt, mỡ nạc hài hòa ăn cực bắt cơm.', match: viRe('cơm tấm') },
+  { id: 'com_tam_lap_xuong', name: 'Cơm tấm sườn lạp xưởng chả trứng', ic: 'n_com', kind: 'food', tags: ['com'], price: 42000, desc: 'Phần cơm đầy ắp sườn nướng, lạp xưởng tươi chiên và chả hấp.', match: viRe('cơm tấm') },
+  { id: 'com_nieu', name: 'Cơm niêu cá kho tộ', ic: 'n_com', kind: 'food', tags: ['com', 'nhom'], price: 65000, desc: 'Cơm niêu nóng dẻo ăn kèm cá kho tộ đậm đà vị miền Tây.', match: viRe('cơm niêu', 'nồi gốm') },
+  { id: 'com_nieu_suon_ram', name: 'Cơm niêu sườn non ram mặn', ic: 'n_com', kind: 'food', tags: ['com', 'nhom'], price: 65000, desc: 'Sườn non rim mặn ngọt bóng bẩy, ăn cùng cơm niêu cháy cạnh.', match: viRe('cơm niêu', 'nồi gốm') },
+  { id: 'com_nieu_ga_kho_gung', name: 'Cơm niêu gà kho gừng', ic: 'n_com', kind: 'food', tags: ['com', 'nhom'], price: 60000, desc: 'Thịt gà ta săn chắc kho gừng cay thơm, ấm bụng chuẩn vị nhà.', match: viRe('cơm niêu', 'nồi gốm') },
+  { id: 'com_ga_xoi_mo', name: 'Cơm gà xối mỡ', ic: 'n_com', kind: 'food', tags: ['com'], price: 40000, desc: 'Đùi gà da giòn rụm ăn cùng cơm chiên tỏi thơm lừng.', match: viRe('cơm gà', 'quán cơm', 'tiệm cơm') },
+  { id: 'com_ga_luoc', name: 'Cơm gà ta xé phay', ic: 'n_com', kind: 'food', tags: ['com'], price: 38000, desc: 'Cơm nấu nước luộc gà vàng ươm, gà xé mềm bóp gỏi hành tây rau răm.', match: viRe('cơm gà', 'quán cơm', 'tiệm cơm') },
+  { id: 'com_ga_nuong_muoi_ot', name: 'Cơm đùi gà nướng muối ớt', ic: 'n_com', kind: 'food', tags: ['com'], price: 42000, desc: 'Đùi gà góc tư nướng cay mặn đậm đà kèm dưa leo và canh nóng.', match: viRe('cơm gà', 'quán cơm', 'tiệm cơm') },
+  { id: 'com_phan', name: 'Cơm phần bình dân', ic: 'n_com', kind: 'food', tags: ['com'], price: 35000, desc: 'Bữa cơm trưa/tối đầy đủ món mặn, đồ xào và canh nóng.', match: viRe('quán cơm', 'tiệm cơm', 'cơm trưa', 'cơm văn phòng') },
+  { id: 'com_chien_duong_chau', name: 'Cơm chiên dương châu', ic: 'n_com', kind: 'food', tags: ['com', 'khuya'], price: 40000, desc: 'Hạt cơm tơi vàng ươm, lạp xưởng, đậu Hà Lan và trứng.', match: viRe('cơm chiên', 'quán cơm', 'ẩm thực') },
+  { id: 'com_chien_hai_san', name: 'Cơm chiên hải sản', ic: 'n_com', kind: 'food', tags: ['com', 'khuya'], price: 45000, desc: 'Tôm mực tươi giòn đảo đều cùng cơm nóng thơm mùi hành tỏi.', match: viRe('cơm chiên', 'hải sản', 'quán cơm') },
+  { id: 'com_chien_ca_man', name: 'Cơm chiên cá mặn gà xé', ic: 'n_com', kind: 'food', tags: ['com', 'khuya'], price: 45000, desc: 'Mùi cá mặn thơm nức mũi, hạt cơm tơi ráo ăn hoài không ngán.', match: viRe('cơm chiên', 'quán cơm', 'ẩm thực') },
+  { id: 'com_ca_kho_to', name: 'Cơm cá lóc kho tộ & canh chua', ic: 'n_com', kind: 'food', tags: ['com'], price: 45000, desc: 'Combo chuẩn vị gia đình miền Tây, hao cơm cực kỳ.', match: viRe('quán cơm', 'tiệm cơm', 'cơm niêu', 'ẩm thực') },
+  { id: 'com_thit_kho_trung', name: 'Cơm thịt kho hột vịt', ic: 'n_com', kind: 'food', tags: ['com'], price: 35000, desc: 'Thịt ba rọi mềm rục béo thơm, ăn kèm dưa giá chua ngọt.', match: viRe('quán cơm', 'tiệm cơm', 'cơm trưa') },
+  { id: 'com_suon_xao_chua_ngot', name: 'Cơm sườn xào chua ngọt', ic: 'n_com', kind: 'food', tags: ['com'], price: 38000, desc: 'Sườn non áo sốt cà chua ớt chuông chua ngọt cực dễ ăn.', match: viRe('quán cơm', 'tiệm cơm', 'cơm trưa') },
+  { id: 'com_tep_rang_ba_roi', name: 'Cơm tép đồng rang ba rọi', ic: 'n_com', kind: 'food', tags: ['com'], price: 40000, desc: 'Tép đồng đỏ au rim mặn ngọt cùng thịt ba rọi cháy cạnh.', match: viRe('quán cơm', 'tiệm cơm', 'cơm niêu') },
+  { id: 'com_bo_luc_lac', name: 'Cơm bò lúc lắc khoai tây', ic: 'n_com', kind: 'food', tags: ['com'], price: 50000, desc: 'Thịt bò mềm ngọt áp chảo cùng ớt chuông, hành tây và cơm đỏ.', match: viRe('quán cơm', 'cơm chiên', 'ẩm thực') },
+
+  // 4. MÓN CHAY (12 món)
+  { id: 'com_chay', name: 'Cơm chay thập cẩm', ic: 'n_chay', kind: 'food', tags: ['chay', 'com'], price: 30000, desc: 'Thực đơn chay thanh đạm, nhẹ bụng, đủ chất.', match: viRe('chay', 'ăn chay') },
+  { id: 'com_tam_chay', name: 'Cơm tấm sườn bì chả chay', ic: 'n_chay', kind: 'food', tags: ['chay', 'com'], price: 30000, desc: 'Sườn non chay nướng thơm, bì thính và nước mắm chay chua ngọt.', match: viRe('chay', 'ăn chay') },
+  { id: 'com_chien_chay', name: 'Cơm chiên dương châu chay', ic: 'n_chay', kind: 'food', tags: ['chay', 'com'], price: 30000, desc: 'Cơm chiên tơi hạt cùng chả lụa chay, đậu Hà Lan và cà rốt.', match: viRe('chay', 'ăn chay') },
+  { id: 'hu_tieu_chay', name: 'Hủ tiếu chay nấm', ic: 'n_chay', kind: 'food', tags: ['chay', 'sang', 'monnuoc'], price: 28000, desc: 'Nước lèo rau củ ngọt thanh, nhiều nấm và đậu hũ chiên.', match: viRe('chay', 'ăn chay') },
+  { id: 'bun_rieu_chay', name: 'Bún riêu chay đậu hũ', ic: 'n_chay', kind: 'food', tags: ['chay', 'sang', 'monnuoc'], price: 30000, desc: 'Vị chua thanh từ cà chua, chả lụa chay và đậu hũ mềm.', match: viRe('chay', 'ăn chay') },
+  { id: 'bun_hue_chay', name: 'Bún bò Huế chay', ic: 'n_chay', kind: 'food', tags: ['chay', 'monnuoc'], price: 32000, desc: 'Nước dùng sả ớt thơm lừng, đầy ắp nấm và tàu hũ ky.', match: viRe('chay', 'ăn chay') },
+  { id: 'bun_thai_chay', name: 'Bún Thái chua cay chay', ic: 'n_chay', kind: 'food', tags: ['chay', 'monnuoc'], price: 32000, desc: 'Nước dùng chua cay thơm mùi sả lá chanh ăn kèm nấm rơm.', match: viRe('chay', 'ăn chay') },
+  { id: 'lau_nam_chay', name: 'Lẩu nấm chay thanh đạm', ic: 'n_chay', kind: 'food', tags: ['chay', 'lau', 'nhom'], price: 85000, desc: 'Nồi lẩu đủ loại nấm tươi ngọt nước, ăn kèm bún và rau xanh.', match: viRe('chay', 'ăn chay') },
+  { id: 'goi_cuon_chay', name: 'Gỏi cuốn chay tương đen', ic: 'n_chay', kind: 'food', tags: ['chay', 'anvat'], price: 25000, desc: 'Bún, rau sống, đậu hũ chiên cuộn bánh tráng chấm tương bơ đậu phộng.', match: viRe('chay', 'ăn chay') },
+  { id: 'mi_xao_chay', name: 'Mì xào giòn thập cẩm chay', ic: 'n_chay', kind: 'food', tags: ['chay', 'com'], price: 35000, desc: 'Sợi mì giòn rụm phủ sốt nấm và rau củ xào nóng hổi.', match: viRe('chay', 'ăn chay') },
+  { id: 'bi_cuon_chay', name: 'Bì cuốn chay', ic: 'n_chay', kind: 'food', tags: ['chay', 'anvat'], price: 25000, desc: 'Món cuốn nhẹ bụng thơm mùi thính gạo rang, chấm nước mắm chay.', match: viRe('chay', 'ăn chay') },
+  { id: 'banh_canh_chay', name: 'Bánh canh nấm rơm chay', ic: 'n_chay', kind: 'food', tags: ['chay', 'sang', 'monnuoc'], price: 28000, desc: 'Sợi bánh canh mềm dai trong nước dùng rau củ ngọt nhẹ.', match: viRe('chay', 'ăn chay') },
+
+  // 5. ĂN VẶT XẾ CHIỀU (22 món)
+  { id: 'banh_trang_top_mo', name: 'Bánh tráng tóp mỡ rim', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 25000, desc: 'Chua cay mặn ngọt quyện tóp mỡ giòn rụm, ăn vặt xế chiều cực cuốn.', match: viRe('bánh tráng') },
+  { id: 'banh_trang_nuong', name: 'Bánh tráng nướng Đà Lạt', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 20000, desc: 'Đế bánh giòn rụm phủ trứng, hành lá, xúc xích và phô mai.', match: viRe('bánh tráng', 'ăn vặt') },
+  { id: 'banh_trang_cuon', name: 'Bánh tráng cuốn bơ', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 25000, desc: 'Cuốn dẻo thơm kèm sốt bơ trứng béo ngậy, xoài chua và hành phi.', match: viRe('bánh tráng', 'ăn vặt') },
+  { id: 'banh_trang_tron', name: 'Bánh tráng trộn đầy đủ', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 22000, desc: 'Xoài bào, khô bò, trứng cút, rau răm và muối tắc đậm đà.', match: viRe('bánh tráng', 'ăn vặt') },
+  { id: 'banh_trang_phoi_suong', name: 'Bánh tráng phơi sương muối nhuyễn', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 25000, desc: 'Dẻo mềm tự nhiên, chấm cùng bơ trứng gà và muối tôm Tây Ninh.', match: viRe('bánh tráng', 'ăn vặt') },
+  { id: 'cha_lui', name: 'Chả lụi nướng cuốn rau', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 30000, desc: 'Chả lụi giòn nóng chấm nước mắm me đậu phộng đặc trưng.', match: viRe('chả lụi') },
+  { id: 'ca_vien_chien', name: 'Cá viên chiên nước mắm', ic: 'n_anvat', kind: 'food', tags: ['anvat', 'khuya'], price: 25000, desc: 'Đồ chiên giòn nóng sốt mắm tỏi, món khoái khẩu của hội học sinh – sinh viên.', match: viRe('ăn vặt', 'đồ chiên', 'chợ đêm') },
+  { id: 'kimbap', name: 'Kimbap cuộn truyền thống', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 35000, desc: 'Cuộn cơm chắc tay, tiện lợi cho bữa xế hoặc ăn nhẹ.', match: viRe('kimbap', 'kim bap') },
+  { id: 'kimbap_chien', name: 'Kimbap chiên xù giòn', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 38000, desc: 'Lớp vỏ xù giòn rụm bên ngoài, nhân cơm và xúc xích nóng mềm bên trong.', match: viRe('kimbap', 'kim bap', 'ăn vặt') },
+  { id: 'ga_ran', name: 'Gà rán lắc phô mai', ic: 'n_anvat', kind: 'food', tags: ['anvat', 'khuya'], price: 35000, desc: 'Thịt gà giòn rụm phủ bột phô mai mặn ngọt thơm lừng.', match: viRe('gà rán', 'ăn vặt', 'kfc', 'jollibee', 'lotteria') },
+  { id: 'ga_sot_cay', name: 'Cánh gà sốt cay Hàn Quốc', ic: 'n_anvat', kind: 'food', tags: ['anvat', 'khuya'], price: 45000, desc: 'Cánh gà giòn áo sốt cay ngọt đậm đà kèm mè rang.', match: viRe('gà rán', 'ăn vặt', 'hàn quốc') },
+  { id: 'khoai_tay_lac', name: 'Khoai tây lắc phô mai', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 22000, desc: 'Khoai chiên nóng giòn rụm, nhâm nhi cùng ly trà sữa là hết sẩy.', match: viRe('ăn vặt', 'đồ chiên', 'trà sữa') },
+  { id: 'khoai_lang_ken', name: 'Khoai lang kén chiên giòn', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 20000, desc: 'Ngọt bùi vị khoai lang, béo nhẹ nước cốt dừa, ăn nóng cực ghiền.', match: viRe('ăn vặt', 'đồ chiên') },
+  { id: 'nem_chua_ran', name: 'Nem chua rán giòn', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 28000, desc: 'Chấm tương ớt cay ngọt, món ăn vặt cực bắt miệng.', match: viRe('ăn vặt', 'đồ chiên') },
+  { id: 'xuc_xich_nuong_da', name: 'Xúc xích nướng đá', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 15000, desc: 'Vỏ giòn sần sật, rắc bột ớt cay tê thơm lừng.', match: viRe('ăn vặt', 'đồ chiên', 'chợ đêm') },
+  { id: 'chan_ga_sa_tac', name: 'Chân gà sả tắc ngâm', ic: 'n_anvat', kind: 'food', tags: ['anvat', 'nhom'], price: 40000, desc: 'Giòn sần sật, chua cay thơm mùi sả tắc, ăn hoài không ngán.', match: viRe('ăn vặt', 'chân gà', 'ốc', 'quán nhậu') },
+  { id: 'chan_ga_rut_xuong', name: 'Chân gà rút xương sốt Thái', ic: 'n_anvat', kind: 'food', tags: ['anvat', 'nhom'], price: 45000, desc: 'Đậm vị xoài xanh, sả tắc và sốt Thái chua cay cực cuốn.', match: viRe('ăn vặt', 'chân gà', 'ốc') },
+  { id: 'banh_bong_lan_trung_muoi', name: 'Bánh bông lan trứng muối', ic: 'n_anvat', kind: 'food', tags: ['anvat', 'trangmieng'], price: 35000, desc: 'Cốt bánh mềm mịn, phủ sốt dầu trứng béo ngậy và chà bông.', match: viRe('tiệm bánh', 'bakery', 'ăn vặt') },
+  { id: 'ho_lo_nuong', name: 'Hồ lô nướng mật ong', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 25000, desc: 'Viên hồ lô đỏ au thơm lừng, vị ngọt mặn vừa ăn.', match: viRe('ăn vặt', 'đồ chiên', 'chợ đêm') },
+  { id: 'pho_mai_que', name: 'Phô mai que kéo sợi', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 25000, desc: 'Vỏ chiên vàng giòn, bên trong phô mai mozzarella kéo sợi béo ngậy.', match: viRe('ăn vặt', 'đồ chiên', 'trà sữa') },
+  { id: 'bap_xao_bo', name: 'Bắp xào bơ tép mỡ hành', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 20000, desc: 'Hạt bắp ngọt thơm lừng mùi bơ, mặn mà vị tép khô hành phi.', match: viRe('ăn vặt', 'chợ đêm') },
+  { id: 'xoai_lac_muoi_ot', name: 'Xoài lắc muối ớt', ic: 'n_anvat', kind: 'food', tags: ['anvat'], price: 20000, desc: 'Xoài keo giòn chua ngọt lắc cùng muối tôm ớt cay tê.', match: viRe('ăn vặt', 'chợ đêm') },
+
+  // 6. LẨU / ĐỒ NƯỚNG (14 món)
+  { id: 'lau_ca', name: 'Lẩu cá chua cay', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom'], price: 95000, desc: 'Nồi lẩu cá sôi sục chua cay, ăn kèm bún và rau đồng.', match: viRe('lẩu cá') },
+  { id: 'lau_de', name: 'Lẩu dê thuốc bắc', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom', 'khuya'], price: 110000, desc: 'Nước lẩu thơm mùi thảo mộc, thịt dê mềm ngọt cực ấm bụng.', match: viRe('lẩu dê') },
+  { id: 'lau_bo', name: 'Lẩu bò nhúng dấm', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom'], price: 105000, desc: 'Thịt bò tươi tái mềm cuốn bánh tráng rau sống chấm mắm nêm.', match: viRe('lẩu bò', 'lẩu') },
+  { id: 'lau_bo_sa_te', name: 'Lẩu bò khoai môn sa tế', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom', 'khuya'], price: 110000, desc: 'Nước lẩu béo thơm mùi chao và khoai môn bùi, thịt gân bò mềm ngon.', match: viRe('lẩu bò', 'lẩu') },
+  { id: 'lau_thai_hai_san', name: 'Lẩu Thái hải sản chua cay', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom'], price: 110000, desc: 'Vị lá chanh, sả, ớt cay nồng cùng tôm mực đầy đặn.', match: viRe('lẩu thái', 'lẩu', 'hải sản') },
+  { id: 'lau_mam', name: 'Lẩu mắm miền Tây', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom'], price: 115000, desc: 'Đậm đà hương vị sông nước với bông súng, kèo nèo, cá lóc và tôm.', match: viRe('lẩu mắm', 'lẩu', 'ẩm thực') },
+  { id: 'lau_ga_la_e', name: 'Lẩu gà lá é', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom'], price: 105000, desc: 'Nước dùng ngọt thanh thơm đặc trưng lá é, thịt gà dai ngon.', match: viRe('lẩu gà', 'lẩu') },
+  { id: 'lau_nuong', name: 'Bò nướng & Lẩu BBQ', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom', 'khuya'], price: 115000, desc: 'Vừa nướng xèo xèo vừa xì xụp lẩu nóng cùng hội bạn.', match: viRe('lẩu nướng', 'nướng', 'bbq') },
+  { id: 'ba_roi_nuong_muoi_ot', name: 'Ba rọi nướng muối ớt', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom', 'khuya'], price: 85000, desc: 'Thịt ba rọi cháy cạnh giòn bì, chấm muối ớt xanh cực dính.', match: viRe('nướng', 'bbq', 'quán nhậu') },
+  { id: 'bo_cuon_nam_kim_cham', name: 'Bò cuộn nấm kim châm nướng', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom'], price: 90000, desc: 'Ba chỉ bò mềm cuộn nấm giòn ngọt nướng trên bếp than hoặc vỉ gang.', match: viRe('nướng', 'bbq', 'lẩu nướng') },
+  { id: 'vú_heo_nuong', name: 'Vú heo nướng chao', ic: 'n_lau', kind: 'food', tags: ['lau', 'nhom', 'khuya'], price: 90000, desc: 'Ướp chao đậm đà béo thơm, giòn sần sật kèm đậu bắp nướng.', match: viRe('nướng', 'bbq', 'quán nhậu') },
+  { id: 'tokbokki', name: 'Tokbokki & Mì cay Hàn Quốc', ic: 'n_lau', kind: 'food', tags: ['lau', 'anvat', 'nhom'], price: 55000, desc: 'Vị cay nóng hổi chuẩn Hàn, hợp trời mưa và hội mê ăn cay.', match: viRe('dookki', 'mì cay', 'mỳ cay', 'hàn quốc') },
+  { id: 'mi_cay_cap_do', name: 'Mì cay hải sản 7 cấp độ', ic: 'n_lau', kind: 'food', tags: ['lau', 'monnuoc'], price: 49000, desc: 'Sợi mì dai, nước dùng chua cay tùy chọn cấp độ từ 0 đến 7.', match: viRe('mì cay', 'mỳ cay', 'hàn quốc') },
+  { id: 'mi_cay_bo_my', name: 'Mì cay bò Mỹ kim chi', ic: 'n_lau', kind: 'food', tags: ['lau', 'monnuoc'], price: 52000, desc: 'Ba chỉ bò mềm thơm kết hợp vị chua cay của kim chi Hàn Quốc.', match: viRe('mì cay', 'mỳ cay', 'hàn quốc') },
+
+  // 7. TỤ TẬP / NHẬU (14 món)
+  { id: 'hai_san', name: 'Hải sản hấp sả', ic: 'n_nhom', kind: 'food', tags: ['nhom', 'com'], price: 120000, desc: 'Tôm, mực, nghêu tươi ngon, hợp tụ tập gia đình hoặc bạn bè.', match: viRe('hải sản'), brandMatch: /\b(ba hen)\b/ },
+  { id: 'mon_nhau', name: 'Gỏi & Món nhậu đồng quê', ic: 'n_nhom', kind: 'food', tags: ['nhom', 'khuya'], price: 95000, desc: 'Thực đơn món nhậu đa dạng cho buổi tối lai rai cùng nhóm.',
+    match: viRe('ẩm thực', 'hội quán', 'quán nhậu', 'nhà hàng', 'khu ăn uống'),
+    brandMatch: /\b(thuan phuc|dai bo|ba tam|khoi bep|phong ky|lum quan|song thao)\b/ },
+  { id: 'ga_nuong_com_lam', name: 'Gà nướng muối ớt / cơm lam', ic: 'n_nhom', kind: 'food', tags: ['nhom', 'com'], price: 110000, desc: 'Nguyên con gà ta nướng thơm lừng, da giòn rụm hợp đi nhóm 3–4 người.', match: viRe('gà nướng', 'ẩm thực', 'quán nhậu', 'nhà hàng') },
+  { id: 'muc_nuong_muoi_ot', name: 'Mực nướng muối ớt', ic: 'n_nhom', kind: 'food', tags: ['nhom', 'khuya'], price: 95000, desc: 'Mực tươi dày thịt, nướng than hoa giữ nguyên độ ngọt giòn.', match: viRe('hải sản', 'nướng', 'quán nhậu', 'ẩm thực') },
+  { id: 'muc_hap_hanh_gung', name: 'Mực ống hấp hành gừng', ic: 'n_nhom', kind: 'food', tags: ['nhom'], price: 95000, desc: 'Giữ nguyên vị ngọt thanh tự nhiên của mực tươi, chấm nước mắm gừng.', match: viRe('hải sản', 'quán nhậu', 'ẩm thực') },
+  { id: 'tom_nuong_muoi_ot', name: 'Tôm sú nướng muối ớt', ic: 'n_nhom', kind: 'food', tags: ['nhom', 'khuya'], price: 110000, desc: 'Tôm tươi chắc thịt, vỏ cháy cạnh thơm lừng vị cay mặn.', match: viRe('hải sản', 'nướng', 'quán nhậu', 'ẩm thực') },
+  { id: 'goi_ngo_sen', name: 'Gỏi ngó sen tôm thịt', ic: 'n_nhom', kind: 'food', tags: ['nhom'], price: 75000, desc: 'Món khai vị chua ngọt giòn sần sật, chống ngán khi đi tiệc nhóm.', match: viRe('ẩm thực', 'quán nhậu', 'nhà hàng') },
+  { id: 'goi_xoai_kho_ca_sac', name: 'Gỏi xoài khô cá sặc', ic: 'n_nhom', kind: 'food', tags: ['nhom'], price: 75000, desc: 'Mồi nhậu chuẩn miền Tây, chua giòn của xoài quyện vị mặn béo của khô.', match: viRe('ẩm thực', 'quán nhậu', 'nhà hàng') },
+  { id: 'ech_xao_sa_ot', name: 'Ếch xào sả ớt / chiên bơ', ic: 'n_nhom', kind: 'food', tags: ['nhom', 'khuya'], price: 80000, desc: 'Thịt ếch săn chắc, đậm mùi sả ớt cay thơm chuẩn mồi nhậu.', match: viRe('quán nhậu', 'ẩm thực', 'hội quán') },
+  { id: 'ca_loc_nuong_trui', name: 'Cá lóc nướng trui cuốn bánh tráng', ic: 'n_nhom', kind: 'food', tags: ['nhom', 'com'], price: 115000, desc: 'Đặc sản miền Tây ăn kèm mỡ hành, đậu phộng và nước mắm me.', match: viRe('ẩm thực', 'quán nhậu', 'nhà hàng') },
+  { id: 'luon_um_la_nhau', name: 'Lươn đồng um lá nhàu / sả ớt', ic: 'n_nhom', kind: 'food', tags: ['nhom'], price: 95000, desc: 'Thịt lươn béo mềm, nước cốt dừa thơm lừng chấm bánh mì nóng.', match: viRe('ẩm thực', 'quán nhậu', 'hội quán') },
+  { id: 'sun_ga_rang_muoi', name: 'Sụn gà rang muối ớt', ic: 'n_nhom', kind: 'food', tags: ['nhom', 'khuya'], price: 75000, desc: 'Giòn rụm vui tai, mặn cay vừa vặn cực hợp lai rai cùng bia lạnh.', match: viRe('quán nhậu', 'ẩm thực', 'hội quán') },
+  { id: 'bo_tai_chanh', name: 'Bò tái chanh hành tây', ic: 'n_nhom', kind: 'food', tags: ['nhom'], price: 85000, desc: 'Thịt bò mềm tái chua nhẹ, ăn kèm đậu phộng rang và phồng tôm.', match: viRe('quán nhậu', 'ẩm thực', 'nhà hàng') },
+  { id: 'suon_nuong_tang', name: 'Sườn nướng tảng mật ong', ic: 'n_nhom', kind: 'food', tags: ['nhom', 'lau'], price: 120000, desc: 'Sườn mềm róc xương, thơm lừng vị sốt nướng đậm đà cho cả bàn.', match: viRe('nướng', 'bbq', 'ẩm thực', 'nhà hàng') },
+
+  // 8. ĂN ĐÊM CỨU ĐÓI (14 món)
+  { id: 'oc_bo_toi', name: 'Ốc hương xào bơ tỏi', ic: 'n_khuya', kind: 'food', tags: ['nhom', 'khuya'], price: 50000, desc: 'Món ốc béo thơm bơ tỏi, chấm bánh mì là đúng bài cứu đói đêm.', match: viRe('ốc', 'quán ốc') },
+  { id: 'oc_len_xao_dua', name: 'Ốc len xào dừa', ic: 'n_khuya', kind: 'food', tags: ['nhom', 'khuya'], price: 45000, desc: 'Đặc sản miền Tây béo ngậy nước cốt dừa, thơm mùi rau răm.', match: viRe('ốc', 'quán ốc') },
+  { id: 'oc_mo_xao_me', name: 'Ốc mỡ xào me chua ngọt', ic: 'n_khuya', kind: 'food', tags: ['nhom', 'khuya'], price: 45000, desc: 'Sốt me sánh kẹo, thơm mùi tỏi phi ăn hoài không dừng.', match: viRe('ốc', 'quán ốc') },
+  { id: 'oc_buou_nuong_tieu', name: 'Ốc bươu nướng tiêu xanh', ic: 'n_khuya', kind: 'food', tags: ['nhom', 'khuya'], price: 45000, desc: 'Nước trong con ốc cay nồng tiêu xanh, húp nóng ban đêm rất đã.', match: viRe('ốc', 'quán ốc') },
+  { id: 'so_huyet_nuong', name: 'Sò huyết nướng mọi / cháy tỏi', ic: 'n_khuya', kind: 'food', tags: ['nhom', 'khuya'], price: 55000, desc: 'Sò huyết béo mọng, thêm muối tiêu chanh cực đã.', match: viRe('ốc', 'quán ốc', 'hải sản') },
+  { id: 'so_diep_nuong_mo_hanh', name: 'Sò điệp nướng mỡ hành đậu phộng', ic: 'n_khuya', kind: 'food', tags: ['nhom', 'khuya'], price: 50000, desc: 'Cồi sò ngọt mềm phủ mỡ hành béo ngậy và đậu phộng giòn.', match: viRe('ốc', 'quán ốc', 'hải sản') },
+  { id: 'ngheu_hap_sa', name: 'Nghêu hấp sả ớt', ic: 'n_khuya', kind: 'food', tags: ['nhom', 'khuya'], price: 45000, desc: 'Nước hấp ngọt thanh cay nhẹ, húp nóng buổi tối rất êm bụng.', match: viRe('ốc', 'quán ốc', 'hải sản') },
+  { id: 'mi_xao_bo', name: 'Mì xào bò cải thìa', ic: 'n_khuya', kind: 'food', tags: ['khuya', 'com'], price: 40000, desc: 'Thịt bò mềm thơm, mì gói xào dai nóng hổi cứu đói nửa đêm.', match: viRe('mì xào', 'mỳ xào', 'quán ăn', 'chợ đêm') },
+  { id: 'mi_xao_hai_san', name: 'Mì xào hải sản', ic: 'n_khuya', kind: 'food', tags: ['khuya', 'com'], price: 45000, desc: 'Tôm mực giòn ngọt xào cùng rau cải và sợi mì dai đậm vị.', match: viRe('mì xào', 'mỳ xào', 'hải sản', 'quán ăn', 'chợ đêm') },
+  { id: 'mi_xao_gion_thap_cam', name: 'Mì xào giòn thập cẩm', ic: 'n_khuya', kind: 'food', tags: ['khuya', 'com'], price: 45000, desc: 'Vắt mì chiên phồng giòn rụm, chan sốt sệt tôm thịt rau củ nóng.', match: viRe('mì xào', 'mỳ xào', 'quán ăn', 'chợ đêm') },
+  { id: 'chao_ga_xe', name: 'Cháo gà xé hành phi', ic: 'n_khuya', kind: 'food', tags: ['khuya', 'sang'], price: 35000, desc: 'Tô cháo nóng hổi, nhẹ bụng cho bữa ăn khuya hoặc trời lạnh.', match: viRe('cháo', 'chợ đêm', 'quán ăn') },
+  { id: 'chao_bo_bam', name: 'Cháo bò bằm trứng bắc thảo', ic: 'n_khuya', kind: 'food', tags: ['khuya', 'sang'], price: 38000, desc: 'Bổ dưỡng, thơm mùi tiêu gừng giúp ấm bụng tức thì.', match: viRe('cháo', 'chợ đêm', 'quán ăn') },
+  { id: 'hot_vit_lon', name: 'Hột vịt lộn xào me', ic: 'n_khuya', kind: 'food', tags: ['khuya', 'anvat'], price: 30000, desc: 'Sốt me chua ngọt sánh đặc kèm rau răm và đậu phộng rang.', match: viRe('chợ đêm', 'ăn vặt', 'quán ốc') },
+  { id: 'cút_lon_xao_me', name: 'Trứng cút lộn xào me tóp mỡ', ic: 'n_khuya', kind: 'food', tags: ['khuya', 'anvat'], price: 30000, desc: 'Viên nhỏ dễ ăn, thêm tóp mỡ giòn rụm cực cuốn buổi tối.', match: viRe('chợ đêm', 'ăn vặt', 'quán ốc') },
+
+  // 9. CHÈ / TRÁNG MIỆNG (14 món)
+  { id: 'che_dau_do', name: 'Chè đậu đỏ đá bào', ic: 'n_che', kind: 'food', tags: ['trangmieng'], price: 20000, desc: 'Chè đậu đỏ mềm bùi kèm đá bào mát lạnh, ngọt dịu.', match: viRe('tiệm chè', 'chè') },
+  { id: 'che_thai', name: 'Chè Thái sầu riêng', ic: 'n_che', kind: 'food', tags: ['trangmieng'], price: 25000, desc: 'Thơm béo nước cốt dừa, đầy ắp thạch và trái cây tươi.', match: viRe('tiệm chè', 'chè') },
+  { id: 'che_buoi', name: 'Chè bưởi nước cốt dừa', ic: 'n_che', kind: 'food', tags: ['trangmieng'], price: 20000, desc: 'Cùi bưởi giòn sần sật, đậu xanh bùi và cốt dừa béo ngậy.', match: viRe('tiệm chè', 'chè') },
+  { id: 'che_khuc_bach', name: 'Chè khúc bạch nhãn nhục', ic: 'n_che', kind: 'food', tags: ['trangmieng'], price: 28000, desc: 'Khúc bạch béo mềm, nước đường phèn thanh mát cùng hạnh nhân lát.', match: viRe('tiệm chè', 'chè') },
+  { id: 'che_hat_sen', name: 'Chè hạt sen long nhãn', ic: 'n_che', kind: 'food', tags: ['trangmieng'], price: 25000, desc: 'Ngọt thanh mát lành, hạt sen bùi bùi giúp giải nhiệt nhẹ nhàng.', match: viRe('tiệm chè', 'chè') },
+  { id: 'che_duong_nhan', name: 'Chè dưỡng nhan tuyết yến', ic: 'n_che', kind: 'food', tags: ['trangmieng'], price: 28000, desc: 'Đầy ắp táo đỏ, kỷ tử, nhựa đào thanh mát đẹp da.', match: viRe('tiệm chè', 'chè') },
+  { id: 'che_troi_nuoc', name: 'Chè trôi nước gừng nóng', ic: 'n_che', kind: 'food', tags: ['trangmieng'], price: 20000, desc: 'Viên nếp dẻo mềm nhân đậu xanh, nước đường gừng ấm áp.', match: viRe('tiệm chè', 'chè') },
+  { id: 'tau_hu_tran_chau', name: 'Tàu hũ trân châu đường đen', ic: 'n_che', kind: 'food', tags: ['trangmieng', 'anvat'], price: 22000, desc: 'Tàu hũ mềm tan kết hợp trân châu đường đen ấm nóng.', match: viRe('tàu hũ', 'tàu hủ', 'tiệm chè', 'chè') },
+  { id: 'banh_flan', name: 'Bánh flan caramel cà phê', ic: 'n_che', kind: 'food', tags: ['trangmieng'], price: 20000, desc: 'Mềm mịn béo trứng sữa, rưới thêm nước cốt dừa và cà phê.', match: viRe('flan', 'tiệm chè', 'ăn vặt', 'cafe', 'cà phê') },
+  { id: 'sua_chua_deo', name: 'Sữa chua dẻo trái cây', ic: 'n_che', kind: 'food', tags: ['trangmieng'], price: 28000, desc: 'Vị chua ngọt dễ ăn, phủ nhiều trái cây tươi giải nhiệt.', match: viRe('sữa chua', 'tiệm chè', 'ăn vặt') },
+  { id: 'panna_cotta', name: 'Panna Cotta sốt dâu / chanh dây', ic: 'n_che', kind: 'food', tags: ['trangmieng'], price: 25000, desc: 'Món tráng miệng núng nính, béo thơm mát lạnh.', match: viRe('tiệm bánh', 'bakery', 'cafe', 'cà phê', 'tiệm chè') },
+  { id: 'trai_cay_to', name: 'Trái cây tô sữa chua', ic: 'n_che', kind: 'food', tags: ['trangmieng', 'anvat'], price: 30000, desc: 'Đủ loại trái cây tươi cắt miếng trộn cùng sữa chua đá mát lạnh.', match: viRe('tiệm chè', 'ăn vặt', 'nước ép') },
+  { id: 'banh_crepe_sau_rieng', name: 'Bánh crepe sầu riêng ngàn lớp', ic: 'n_che', kind: 'food', tags: ['trangmieng', 'anvat'], price: 35000, desc: 'Lớp vỏ mềm mỏng, nhân kem tươi và thịt sầu riêng thơm béo.', match: viRe('tiệm bánh', 'bakery', 'tiệm chè') },
+  { id: 'tiramisu', name: 'Bánh Tiramisu mát lạnh', ic: 'n_che', kind: 'food', tags: ['trangmieng', 'anvat'], price: 35000, desc: 'Thơm nhẹ vị cà phê và bột cacao, kem mascarpone tan ngay trong miệng.', match: viRe('tiệm bánh', 'bakery', 'cafe', 'cà phê', 'coffee') },
+
+  // 10. TRÀ SỮA (14 món)
+  { id: 'ts_truyen_thong', name: 'Trà sữa truyền thống trân châu đường đen', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 28000, desc: 'Hồng trà đậm vị quyện sữa béo và trân châu đường đen dẻo mềm.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_thai_xanh', name: 'Trà sữa Thái xanh', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 28000, desc: 'Đậm vị trà Thái xanh thơm béo, thêm thạch dai giòn.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_thai_do', name: 'Trà sữa Thái đỏ', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 28000, desc: 'Hương trà Thái đỏ đặc trưng, béo thơm và dễ uống.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_oolong_nuong', name: 'Trà sữa Oolong nướng', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 32000, desc: 'Vị trà Oolong rang đậm hương khói nhẹ, thơm lừng và không quá ngọt.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_oolong_cheese', name: 'Trà sữa Oolong kem cheese', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 35000, desc: 'Trà Oolong thanh đậm phủ lớp kem phô mai mặn béo mịn màng.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_lai', name: 'Trà sữa Lài (Nhài) kem trứng', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 34000, desc: 'Trà xanh ướp hoa lài thơm thanh, kết hợp lớp kem trứng béo mịn.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_khoai_mon', name: 'Trà sữa Khoai môn tươi', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 32000, desc: 'Sắc tím bắt mắt, vị khoai môn bùi béo quyện cùng trà sữa thơm dịu.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_socola', name: 'Trà sữa Socola / Milo dầm', ic: 'n_trasua', kind: 'drink', tags: ['trasua', 'matcha'], price: 30000, desc: 'Đậm đà vị cacao socola béo ngậy, thêm trân châu hoặc bánh flan.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_pho_mai', name: 'Trà sữa Phô mai tươi', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 32000, desc: 'Ly trà sữa béo mịn kèm lớp topping phô mai tươi tan chảy hấp dẫn.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_pudding', name: 'Trà sữa Pudding trứng / Bánh flan', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 30000, desc: 'Trà sữa thơm béo đi kèm pudding trứng mềm mịn tan ngay đầu lưỡi.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_full_topping', name: 'Trà sữa Full Topping thập cẩm', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 35000, desc: 'Đầy ắp trân châu, thạch phô mai, củ năng, pudding cho tín đồ mê nhai.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'sua_tuoi_tcdd', name: 'Sữa tươi trân châu đường đen', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 32000, desc: 'Sữa tươi thanh trùng béo ngậy hòa cùng sốt đường đen nấu kẹo thơm lừng.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_bac_ha', name: 'Trà sữa Bạc hà mát lạnh', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 28000, desc: 'Vị trà sữa béo nhẹ kết hợp hương bạc hà the mát sảng khoái.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+  { id: 'ts_caramel', name: 'Trà sữa Caramel muối', ic: 'n_trasua', kind: 'drink', tags: ['trasua'], price: 33000, desc: 'Hương caramel cháy thơm quyện chút vị mặn nhẹ chống ngán cực cuốn.', match: TRASUA_MATCH, extraMatch: XIU_BRAND_RE, brandMatch: TRASUA_BRAND },
+
+  // 11. TRÀ TRÁI CÂY (14 món)
+  { id: 'tra_dao_cam_sa', name: 'Trà đào cam sả', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 30000, desc: 'Vị trà thanh thơm mùi sả tươi, chua ngọt đào miếng giòn sần sật.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_mang_cau', name: 'Trà mãng cầu tươi', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 32000, desc: 'Mãng cầu xiêm dầm chua ngọt tự nhiên hòa quyện nước trà mát lạnh.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_vai', name: 'Trà vải hoa hồng', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 30000, desc: 'Trái vải mọng ngọt, thoảng hương hoa hồng nhẹ nhàng thanh mát.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_dau', name: 'Trà dâu tằm / Dâu tây tươi', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 32000, desc: 'Màu đỏ hồng bắt mắt, vị dâu chua ngọt dịu nhẹ giải nhiệt cực đã.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_oi_hong', name: 'Trà ổi hồng xí muội', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 30000, desc: 'Thơm lừng hương ổi hồng ruột đỏ, chua ngọt hài hòa rất dễ uống.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_chanh_gia_tay', name: 'Trà chanh giã tay', ic: 'n_tra', kind: 'drink', tags: ['tra', 'matlanh'], price: 22000, desc: 'Chanh thơm giã tay dậy tinh dầu vỏ chanh tươi mát, sảng khoái tức thì.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_tac_xi_muoi', name: 'Trà tắc xí muội / mật ong', ic: 'n_tra', kind: 'drink', tags: ['tra', 'matlanh'], price: 18000, desc: 'Chua mặn ngọt hài hòa, thức uống giải khát quốc dân giữa trời nắng.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_sen_vang', name: 'Trà sen vàng kem sữa', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 35000, desc: 'Trà Oolong thanh mát kết hợp hạt sen bùi bùi và lớp kem sữa béo nhẹ.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_nhiet_doi', name: 'Trà trái cây nhiệt đới', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 32000, desc: 'Hội tụ chanh dây, xoài, thơm, dưa hấu, táo giòn đầy ắp vitamin.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_chanh_day', name: 'Trà chanh dây kim quất', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 28000, desc: 'Vị chua thơm đặc trưng của chanh dây kết hợp tắc tươi giải ngán cực tốt.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_dua_luoi', name: 'Trà dưa lưới thanh mát', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 30000, desc: 'Hương dưa lưới ngọt dịu thanh khiết trên nền trà lài mát lạnh.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_me_hat_dac', name: 'Trà me hạt đác rim', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 30000, desc: 'Vị me chua ngọt đậm đà kèm hạt đác rim dẻo giòn sần sật.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_xoai', name: 'Trà xoài chanh leo', ic: 'n_tra', kind: 'drink', tags: ['tra'], price: 30000, desc: 'Xoài chín thơm ngọt quyện cùng chút chua thanh của chanh dây.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+  { id: 'tra_bi_dao', name: 'Trà bí đao hạt chia / sương sáo', ic: 'n_tra', kind: 'drink', tags: ['tra', 'matlanh'], price: 20000, desc: 'Vị bí đao thanh ngọt dịu nhẹ kèm hạt chia và sương sáo mát lành.', match: TRA_MATCH, brandMatch: TRA_BRAND },
+
+  // 12. CÀ PHÊ (14 món)
+  { id: 'cf_sua_da', name: 'Cà phê sữa đá truyền thống', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 25000, desc: 'Cà phê pha phin đậm đà quyện sữa đặc béo ngọt, chuẩn gu người Việt.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'cf_den_da', name: 'Cà phê đen đá', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 20000, desc: 'Vị đắng thanh nguyên bản, hậu ngọt nhẹ cho người sành cà phê.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'bac_xiu', name: 'Bạc xỉu đá', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 28000, desc: 'Ít đắng, nhiều sữa thơm béo ngậy, cực dễ uống để ngồi học hoặc làm việc.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'cf_muoi', name: 'Cà phê muối Huế', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 30000, desc: 'Lớp kem muối mặn nhẹ béo mịn cân bằng hoàn hảo vị cà phê đậm.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'cf_trung', name: 'Cà phê trứng đánh kem', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 35000, desc: 'Lớp kem trứng vàng óng béo ngậy thơm lừng phủ trên nền cà phê nóng/đá.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'cf_cot_dua', name: 'Cà phê cốt dừa đá xay', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 35000, desc: 'Cốt dừa xay tuyết mịn béo thơm quyện cùng cà phê đen đậm vị.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'cf_sua_tuoi', name: 'Cà phê sữa tươi', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 28000, desc: 'Cà phê pha cùng sữa tươi thanh mát, nhẹ nhàng không quá ngọt.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'americano', name: 'Americano đá / Cam Americano', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 32000, desc: 'Cà phê máy thanh nhẹ, ít calo, tỉnh táo tức thì mà không ngán.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'cf_latte', name: 'Latte nóng / đá', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 35000, desc: 'Espresso đậm đà hòa quyện sữa tươi đánh bọt mịn màng êm ái.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'cappuccino', name: 'Cappuccino bọt sữa', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 35000, desc: 'Cân bằng tinh tế giữa espresso, sữa nóng và lớp bọt sữa dày bồng bềnh.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'caramel_macchiato', name: 'Caramel Macchiato', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 38000, desc: 'Thơm ngọt sốt caramel quyện cùng sữa tươi và cà phê espresso.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'cf_mocha', name: 'Mocha Socola cà phê', ic: 'n_cafe', kind: 'drink', tags: ['cafe', 'matcha'], price: 38000, desc: 'Sự kết hợp hài hòa giữa vị đắng của espresso và socola ngọt ngào.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'cold_brew', name: 'Cold Brew ủ lạnh trái cây', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 38000, desc: 'Cà phê ủ lạnh suốt nhiều giờ, vị chua thanh mượt mà không gắt.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+  { id: 'cf_kem_cheese', name: 'Cà phê kem cheese', ic: 'n_cafe', kind: 'drink', tags: ['cafe'], price: 34000, desc: 'Cà phê đậm đà phủ lớp kem phô mai mặn béo thơm ngậy.', match: CAFE_MATCH, brandMatch: CAFE_BRAND },
+
+  // 13. MATCHA / CACAO (12 món)
+  { id: 'matcha_latte', name: 'Matcha Latte đá / nóng', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 35000, desc: 'Bột trà xanh Nhật Bản thơm dịu đánh tan cùng sữa tươi thanh mát.', match: MATCHA_MATCH },
+  { id: 'matcha_kem_cheese', name: 'Matcha Kem Cheese / Kem trứng', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 38000, desc: 'Vị trà xanh thanh chát nhẹ quyện cùng lớp kem phô mai mặn béo.', match: MATCHA_MATCH },
+  { id: 'matcha_da_xay', name: 'Matcha Đá xay kem béo', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 38000, desc: 'Xay nhuyễn mát lạnh sảng khoái, phủ lớp kem whipping béo ngậy.', match: MATCHA_MATCH },
+  { id: 'matcha_dau', name: 'Matcha Dâu tây Latte', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 38000, desc: 'Hai tầng xanh đỏ bắt mắt, vị dâu chua ngọt hòa cùng matcha thơm dịu.', match: MATCHA_MATCH },
+  { id: 'matcha_cot_dua', name: 'Matcha Cốt dừa đá xay', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 38000, desc: 'Béo thơm nước cốt dừa xay tuyết kết hợp hậu vị trà xanh thanh mát.', match: MATCHA_MATCH },
+  { id: 'matcha_yen_mach', name: 'Matcha Sữa yến mạch', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 40000, desc: 'Bùi béo tự nhiên từ sữa yến mạch, thức uống trendy cực dễ uống.', match: MATCHA_MATCH },
+  { id: 'cacao_sua', name: 'Cacao sữa đá / nóng truyền thống', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 30000, desc: 'Đậm vị bột cacao nguyên chất đăng đắng hòa cùng sữa đặc béo thơm.', match: MATCHA_MATCH },
+  { id: 'cacao_dam', name: 'Cacao dầm trân châu / Kem trứng', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 34000, desc: 'Cacao sệt đậm đà ăn kèm trân châu dẻo dai hoặc kem trứng béo mịn.', match: MATCHA_MATCH },
+  { id: 'cacao_bac_ha', name: 'Cacao bạc hà mát lạnh', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 32000, desc: 'Vị socola cacao nồng nàn kết hợp hương bạc hà the mát sảng khoái.', match: MATCHA_MATCH },
+  { id: 'socola_da_xay', name: 'Socola đá xay kem tươi', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 38000, desc: 'Socola xay đá mát lạnh phủ kem tươi và sốt socola đậm vị.', match: MATCHA_MATCH },
+  { id: 'milo_dam', name: 'Milo dầm thập cẩm (Bánh flan, trân châu)', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 30000, desc: 'Đá bào ngập sốt Milo đặc kẹo kèm bánh flan, ngũ cốc giòn rụm.', match: MATCHA_MATCH },
+  { id: 'hojicha_latte', name: 'Hojicha Latte (Trà xanh rang)', ic: 'n_matcha', kind: 'drink', tags: ['matcha'], price: 36000, desc: 'Hương trà rang ấm áp, bùi thơm như hạt dẻ kết hợp sữa tươi mịn màng.', match: MATCHA_MATCH },
+
+  // 14. NƯỚC MÁT / RAU MÁ (12 món)
+  { id: 'nuoc_dua', name: 'Nước dừa tươi / Dừa tắc', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 20000, desc: 'Dừa tươi ngọt mát tự nhiên, bù nước và điện giải tức thì.', match: MATLANH_MATCH },
+  { id: 'dua_dam', name: 'Dừa dầm sữa / Dừa non thốt nốt', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 28000, desc: 'Cơm dừa non dẻo mềm quyện sữa béo và trân châu mát lạnh.', match: MATLANH_MATCH },
+  { id: 'rau_ma', name: 'Rau má đậu xanh sữa dừa', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 22000, desc: 'Rau má tươi xay thanh nhiệt, bùi béo vị đậu xanh và nước cốt dừa.', match: MATLANH_MATCH },
+  { id: 'rau_ma_nguyen_chat', name: 'Rau má nguyên chất / mix sầu riêng', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 20000, desc: 'Thức uống giải nhiệt dân dã, thơm mát mùi rau má tươi.', match: MATLANH_MATCH },
+  { id: 'nuoc_sam', name: 'Nước sâm lạnh thảo mộc', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 15000, desc: 'Nấu từ mía lau, rễ tranh, la hán quả giúp mát gan, giải nhiệt cực tốt.', match: MATLANH_MATCH },
+  { id: 'sam_bo_luong', name: 'Sâm bổ lượng mát lạnh', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 25000, desc: 'Đầy ắp nhãn nhục, táo đỏ, phổ tai, hạt sen trong nước đường phèn thanh dịu.', match: MATLANH_MATCH },
+  { id: 'nuoc_mia_tac', name: 'Nước mía tắc / Nước mía sầu riêng', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 15000, desc: 'Ép tươi ngọt mát thơm mùi tắc, thức uống bình dân giải khát tức thì.', match: MATLANH_MATCH },
+  { id: 'nha_dam', name: 'Nước nha đam đường phèn lá dứa', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 18000, desc: 'Nha đam giòn sần sật nấu cùng đường phèn và lá dứa thơm thanh.', match: MATLANH_MATCH },
+  { id: 'sua_dau_nanh', name: 'Sữa đậu nành / Sữa bắp tươi', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 15000, desc: 'Thơm béo tự nhiên từ hạt đậu nành, bắp nếp nấu mới mỗi ngày.', match: MATLANH_MATCH },
+  { id: 'chanh_sa_gung', name: 'Trà chanh sả gừng mật ong', ic: 'n_mat', kind: 'drink', tags: ['matlanh', 'tra'], price: 25000, desc: 'Thanh cổ họng, ấm bụng hoặc thêm đá mát lạnh giải cảm cực tốt.', match: MATLANH_MATCH },
+  { id: 'nuoc_sau_mo', name: 'Nước sấu ngâm / Nước mơ ngâm đá', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 20000, desc: 'Vị chua ngọt thanh tao đặc trưng của sấu/mơ ngâm giòn sần sật.', match: MATLANH_MATCH },
+  { id: 'nuoc_mat_mia_lau', name: 'Nước mát rễ tranh mía lau', ic: 'n_mat', kind: 'drink', tags: ['matlanh'], price: 15000, desc: 'Vị ngọt thanh tự nhiên không gắt, xua tan cái nóng oi bức ngay lập tức.', match: MATLANH_MATCH },
+
+  // 15. SINH TỐ / NƯỚC ÉP (14 món)
+  { id: 'sinh_to_bo', name: 'Sinh tố bơ sáp', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto'], price: 32000, desc: 'Bơ sáp dẻo mịn xay cùng sữa đặc béo ngậy, mát lạnh cực đã.', match: SINHTO_MATCH },
+  { id: 'sinh_to_dau', name: 'Sinh tố dâu tây sữa chua', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto'], price: 32000, desc: 'Chua ngọt thanh mát, giàu vitamin C và đẹp da.', match: SINHTO_MATCH },
+  { id: 'sinh_to_xoai', name: 'Sinh tố xoài chín', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto'], price: 30000, desc: 'Xoài cát thơm lừng xay nhuyễn sánh mịn, ngọt ngào dễ uống.', match: SINHTO_MATCH },
+  { id: 'sinh_to_mang_cau', name: 'Sinh tố mãng cầu xiêm', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto'], price: 30000, desc: 'Vị chua ngọt dịu nhẹ đặc trưng, giải nhiệt cực kỳ hiệu quả.', match: SINHTO_MATCH },
+  { id: 'sinh_to_sapoche', name: 'Sinh tố sapoche (Hồng xiêm) cà phê', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto'], price: 30000, desc: 'Sapoche chín ngọt bùi quyện chút cà phê thơm nồng độc đáo.', match: SINHTO_MATCH },
+  { id: 'sinh_to_viet_quat', name: 'Sinh tố việt quất / Phúc bồn tử', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto'], price: 35000, desc: 'Hương vị quả mọng chua ngọt thanh tao, giàu chất chống oxy hóa.', match: SINHTO_MATCH },
+  { id: 'sinh_to_sau_rieng', name: 'Sinh tố sầu riêng béo ngậy', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto'], price: 38000, desc: 'Dành cho tín đồ sầu riêng với vị béo thơm nức mũi.', match: SINHTO_MATCH },
+  { id: 'sinh_to_chuoi', name: 'Sinh tố chuối yến mạch / Bơ đậu phộng', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto'], price: 32000, desc: 'Bổ dưỡng, no lâu và giàu năng lượng lành mạnh.', match: SINHTO_MATCH },
+  { id: 'nuoc_ep_cam', name: 'Nước ép cam tươi nguyên chất', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto', 'matlanh'], price: 28000, desc: 'Vắt tươi 100%, chua ngọt thanh mát giúp tăng đề kháng cực tốt.', match: SINHTO_MATCH },
+  { id: 'nuoc_ep_oi', name: 'Nước ép ổi hồng', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto', 'matlanh'], price: 25000, desc: 'Thơm lừng mùi ổi ruột đỏ, thêm chút muối xí muội càng cuốn.', match: SINHTO_MATCH },
+  { id: 'nuoc_ep_dua_hau', name: 'Nước ép dưa hấu mát lạnh', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto', 'matlanh'], price: 25000, desc: 'Ngọt thanh tự nhiên, cấp nước tức thì cho ngày nắng nóng.', match: SINHTO_MATCH },
+  { id: 'nuoc_ep_thom', name: 'Nước ép thơm (Dứa) mật ong', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto', 'matlanh'], price: 25000, desc: 'Chua ngọt đậm đà, hỗ trợ tiêu hóa và giải ngán sau bữa ăn.', match: SINHTO_MATCH },
+  { id: 'nuoc_ep_tao_ca_rot', name: 'Nước ép táo / Cà rốt mix', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto', 'matlanh'], price: 28000, desc: 'Thanh mát, ngọt dịu tự nhiên và rất tốt cho sức khỏe.', match: SINHTO_MATCH },
+  { id: 'nuoc_ep_luu', name: 'Nước ép chanh dây / Lựu đỏ', ic: 'n_sinhto', kind: 'drink', tags: ['sinhto', 'matlanh'], price: 30000, desc: 'Vị chua ngọt sảng khoái, màu sắc rực rỡ giàu vitamin.', match: SINHTO_MATCH }
+];
+
+/* ============ Lưu trữ món & quán tự thêm (localStorage) ============ */
+const CUSTOM_DISHES_KEY = 'dutluon_custom_dishes';
+const CUSTOM_PLACES_KEY = 'dutluon_custom_places';
+const loadCustom = key => {
+  try { const arr = JSON.parse(localStorage.getItem(key) || '[]'); return Array.isArray(arr) ? arr : []; }
+  catch { return []; }
+};
+const saveCustom = (key, data) => localStorage.setItem(key, JSON.stringify(data));
+
+function normalizeCustomPlaceRaw(obj) {
+  const title = String(obj.title || obj.name || '').trim();
+  if (!title) throw new Error('Thiếu tên quán (title / name)');
+  const locObj = obj.location && typeof obj.location === 'object' ? obj.location : null;
+  const lat = Number(locObj && locObj.lat != null ? locObj.lat : (obj.lat != null ? obj.lat : obj.latitude));
+  const lng = Number(locObj && locObj.lng != null ? locObj.lng : (obj.lng != null ? obj.lng : obj.longitude));
+  const hasCoords = Number.isFinite(lat) && Number.isFinite(lng) && (locObj || obj.lat != null || obj.latitude != null);
+  return {
+    _customId: obj._customId || ('cp_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6)),
+    title,
+    categoryName: String(obj.categoryName || obj.category || obj.cat || '').trim(),
+    address: String(obj.address || obj.addr || '').trim(),
+    phone: String(obj.phone || '').trim(),
+    totalScore: obj.totalScore != null ? Number(obj.totalScore) : (obj.rating != null ? Number(obj.rating) : null),
+    imageUrl: String(obj.imageUrl || obj.image || obj.img || '').trim(),
+    website: String(obj.website || '').trim(),
+    location: hasCoords ? { lat, lng } : undefined
+  };
+}
+
+function buildCustomDishItem(d) {
+  const need = NEEDS.find(n => n.id === d.tag) || (d.kind === 'drink' ? NEEDS.find(n => n.id === 'trasua') : NEEDS.find(n => n.id === 'com'));
+  const kwList = String(d.keywords || '')
+    .split(',')
+    .map(s => s.trim())
+    .filter(Boolean);
+  const phrases = kwList.length ? kwList : [d.name];
+  return {
+    id: d.id,
+    name: d.name,
+    ic: need ? need.ic : 'n_com',
+    kind: d.kind === 'drink' ? 'drink' : 'food',
+    tags: [need ? need.id : 'com'],
+    price: Number(d.price) > 0 ? Number(d.price) : 35000,
+    desc: d.desc || 'Món ăn/đồ uống do bạn tự thêm.',
+    match: viRe(...phrases),
+    isCustom: true
+  };
+}
+
+/* ============ Trạng thái ============ */
+const S = {
+  baseRaw: [],
+  baseRawObj: null,
+  venues: [],
+  menu: [],
+  wards: [],
+  region: { display: '', short: '', norm: '' },
+  type: 'all',
+  max: null,
+  maxKm: 5,
+  needs: new Set(),
+  loc: { kind: 'ward', name: '', label: 'Đang nhận diện khu vực…' },
+  centers: {},
+  sound: true,
+  seenBySig: {},
+  busy: false,
+  curDish: null
+};
+
+function coords() {
+  if (S.loc.kind === 'gps') return { lat: S.loc.lat, lng: S.loc.lng };
+  return S.centers[S.loc.name] || S.centers._all || null;
+}
+
+/* ============ Tự nhận diện tỉnh/thành & phường/xã/quận/huyện từ JSON ============ */
+const COUNTRY_RE = /^(viet nam|vietnam|vn)$/i;
+const POSTAL_ONLY_RE = /^\d{4,6}$/;
+const POSTAL_TAIL_RE = /\s+\d{4,6}$/;
+const CITY_SUB_RE = /^(tp\.?|thanh pho|thi xa|tx\.?)\s+/i;
+const EXPLICIT_WARD_RE = /^(phuong|p\.|xa|thi tran|tt\.|quan|q\.|huyen|h\.)(\s+|\d)/i;
+const NOISE_WARD_RE = /^(duong|d\.|hem|ngo|so|khom|ap|khu pho|kp\.|to|lo|cho|quoc lo|ql\s*\d|dt\s*\d|tl\s*\d|tinh lo|du an|kdc|kcn|cong|tttm|vincom|coop|co\.op|benh vien|truong|dai hoc|san|toa|mat sau|cu|phuong|p\d+)\b/i;
+const PLUS_CODE_RE = /^[23456789CFGHJMPQRVWX]{4,}\+[23456789CFGHJMPQRVWX]{2,}$/i;
+
+function cleanAddrParts(addr) {
+  const out = [];
+  for (const raw of String(addr || '').split(',')) {
+    let p = raw.trim();
+    if (!p || COUNTRY_RE.test(norm(p)) || POSTAL_ONLY_RE.test(p)) continue;
+    p = p.replace(POSTAL_TAIL_RE, '').trim();
+    if (!p || POSTAL_ONLY_RE.test(p)) continue;
+    out.push(p);
+  }
+  return out;
+}
+
+function normalizeCityLabel(s) {
+  let r = String(s || '').trim().replace(POSTAL_TAIL_RE, '').trim();
+  r = r.replace(/^(tỉnh|tinh)\s+/i, '').trim();
+  r = r.replace(/^(thành phố|thanh pho)\s+/i, 'TP. ').trim();
+  r = r.replace(/^tp\s+/i, 'TP. ').trim();
+  r = r.replace(/^tp\.(?!\s)/i, 'TP. ').trim();
+  r = r.replace(/^(thị xã|thi xa|tx\.?)\s*/i, 'TX. ').trim();
+  return r;
+}
+
+function shortCityName(label) {
+  return String(label || '').replace(/^(tp\.?|tx\.?|thành phố|thị xã|tỉnh)\s*/i, '').trim() || String(label || '');
+}
+
+function detectRegion(items, rawObj) {
+  if (rawObj && !Array.isArray(rawObj)) {
+    const ov = rawObj.region || rawObj.city || rawObj.province;
+    if (ov && String(ov).trim()) {
+      const display = normalizeCityLabel(ov);
+      const short = shortCityName(display);
+      return { display, short, norm: norm(short) };
+    }
+  }
+  const votes = {}, subVotes = {};
+  for (const x of items) {
+    let cand = '';
+    if (x.city || x.state) {
+      cand = String(x.city || x.state).trim();
+    } else {
+      const parts = cleanAddrParts(x.address);
+      if (parts.length) {
+        cand = parts[parts.length - 1];
+        if (parts.length >= 2 && CITY_SUB_RE.test(norm(parts[parts.length - 2]))) {
+          const sc = normalizeCityLabel(parts[parts.length - 2]);
+          const kn = norm(shortCityName(sc));
+          if (kn) {
+            subVotes[kn] = subVotes[kn] || { n: 0, label: sc };
+            subVotes[kn].n++;
+          }
+        }
+      }
+    }
+    if (cand) {
+      const lbl = normalizeCityLabel(cand);
+      if (!lbl || /^\d/.test(lbl)) continue;
+      const kn = norm(shortCityName(lbl));
+      if (!kn || kn.length < 2) continue;
+      votes[kn] = votes[kn] || { n: 0, labels: {} };
+      votes[kn].n++;
+      votes[kn].labels[lbl] = (votes[kn].labels[lbl] || 0) + 1;
+    }
+  }
+  const subKeys = Object.keys(subVotes).sort((a, b) => subVotes[b].n - subVotes[a].n);
+  if (subKeys.length) {
+    const bestSub = subVotes[subKeys[0]];
+    if (bestSub.n >= Math.max(2, items.length * 0.45)) {
+      return { display: bestSub.label, short: shortCityName(bestSub.label), norm: subKeys[0] };
+    }
+  }
+  const keys = Object.keys(votes).sort((a, b) => votes[b].n - votes[a].n);
+  if (!keys.length) return { display: '', short: '', norm: '' };
+  const best = votes[keys[0]];
+  const display = Object.keys(best.labels).sort((a, b) => best.labels[b] - best.labels[a])[0];
+  return { display, short: shortCityName(display), norm: keys[0] };
+}
+
+function formatWardLabel(w) {
+  let r = String(w || '').replace(/\s+/g, ' ').trim();
+  r = r.replace(/^p\.?\s*(\d+)$/i, 'Phường $1');
+  r = r.replace(/^q\.?\s*(\d+)$/i, 'Quận $1');
+  r = r.replace(/^p\.\s+/i, 'Phường ');
+  r = r.replace(/^q\.\s+/i, 'Quận ');
+  r = r.replace(/^tt\.?\s+/i, 'Thị trấn ');
+  r = r.replace(/^tx\.?\s+/i, 'TX. ');
+  return r;
+}
+
+function extractWardInfo(x, region) {
+  if (x.neighborhood || x.ward || x.district) {
+    const w = String(x.neighborhood || x.ward || x.district).trim();
+    if (w) return { label: formatWardLabel(w), explicit: true };
+  }
+  let parts = cleanAddrParts(x.address);
+  if (!parts.length) return null;
+  if (region.norm && norm(shortCityName(parts[parts.length - 1])) === region.norm) parts.pop();
+  if (parts.length && region.norm && norm(shortCityName(parts[parts.length - 1])) === region.norm) parts.pop();
+  if (!parts.length) return null;
+  for (let i = parts.length - 1; i >= 0; i--) {
+    const p = parts[i], np = norm(p);
+    if (EXPLICIT_WARD_RE.test(np) && p.length <= 32 && !p.includes('/') && np !== 'phuong') {
+      return { label: formatWardLabel(p), explicit: true };
+    }
+  }
+  const cand = parts[parts.length - 1];
+  const nc = norm(cand).trim();
+  if (cand.length < 2 || cand.length > 32 || cand.includes('/') || PLUS_CODE_RE.test(cand) || /^\d/.test(cand) || NOISE_WARD_RE.test(nc)) {
+    return null;
+  }
+  return { label: cand, explicit: false };
+}
+
+function applyRegionUI() {
+  const disp = S.region.display;
+  const sub = disp ? `Hôm nay ăn gì ở ${disp}?` : 'Hôm nay ăn gì?';
+  document.title = disp ? `Dứt Luôn - Hôm Nay Ăn Gì? ${disp}` : 'Dứt Luôn - Hôm Nay Ăn Gì?';
+  const elSub = $('#brandSub'); if (elSub) elSub.textContent = sub;
+  const elAll = $('#rAll');
+  if (elAll) {
+    const sh = S.region.short;
+    elAll.textContent = (sh && sh.length <= 12) ? `Toàn ${sh}` : 'Toàn khu vực';
+  }
+}
+
+function buildVenue(x, i, region) {
+  const title = String(x.title || x.name || '').normalize('NFC').trim();
+  if (!title) return null;
+  const cat = String(x.categoryName || '').normalize('NFC').trim();
+  const t = norm(title), c = norm(cat);
+  const tNfc = nfc(title), cNfc = nfc(cat);
+  const isFoodDrinkHint = /\b(cafe|ca phe|coffee|tea|tra|quan|tiem|nha hang|bakery|banh|an|lau|nuong|com|pho|bun|oc)\b/.test(t + ' ' + c);
+  if (/nguyen lieu|nlpc|tram dung chan/.test(t) || /cong vien|tram nghi|cung cap san xuat/.test(c) || (/quang truong/.test(t + ' ' + c) && !isFoodDrinkHint)) return null;
+  const lat = Number(x.location && x.location.lat != null ? x.location.lat : x.latitude);
+  const lng = Number(x.location && x.location.lng != null ? x.location.lng : x.longitude);
+  const addr = String(x.address || '').normalize('NFC').trim();
+  const wi = extractWardInfo(x, region);
+  const web = String(x.website || '').trim();
+  const isShopee = /shopeefood|shopee\.vn/i.test(web);
+  const isFb = /facebook\.com|fb\.com|m\.facebook/i.test(web);
+  const shopeeQ = region.short ? `${title} ${region.short}` : title;
+  const titleWords = splitWords(title);
+  const catWords = splitWords(cat);
+  return {
+    id: i, title, cat,
+    t, c, s: t + ' | ' + c,
+    tNfc, cNfc, sNfc: tNfc + ' | ' + cNfc,
+    titleWords, titleJoined: titleWords.join(' '),
+    catWords, catJoined: catWords.join(' '),
+    addr,
+    ward: wi ? wi.label : null,
+    wardExplicit: wi ? wi.explicit : false,
+    score: x.totalScore != null ? Number(x.totalScore) : null,
+    phone: String(x.phone || '').trim(),
+    fbUrl: isFb ? web : '',
+    shopeeUrl: isShopee ? web : `https://shopeefood.vn/search?q=${encodeURIComponent(shopeeQ)}`,
+    img: isValidImgUrl(x.imageUrl) ? x.imageUrl.trim() : '',
+    lat: isFinite(lat) && (x.location || x.latitude != null) ? lat : null,
+    lng: isFinite(lng) && (x.location || x.longitude != null) ? lng : null
+  };
+}
+
+function computeCentersAndWards() {
+  const acc = {}, all = { s: [0, 0], n: 0 };
+  S.venues.forEach(v => {
+    if (v.lat == null) return;
+    all.s[0] += v.lat; all.s[1] += v.lng; all.n++;
+    if (v.ward) {
+      const k = norm(v.ward);
+      const a = acc[k] = acc[k] || { la: 0, ln: 0, n: 0, labels: {}, explicit: false };
+      a.la += v.lat; a.ln += v.lng; a.n++;
+      a.labels[v.ward] = (a.labels[v.ward] || 0) + 1;
+      if (v.wardExplicit) a.explicit = true;
+    }
+  });
+  const minImplicit = S.venues.length >= 15 ? 2 : 1;
+  let entries = Object.values(acc).filter(a => a.explicit || a.n >= minImplicit);
+  if (!entries.length) entries = Object.values(acc);
+  entries.sort((a, b) => b.n - a.n);
+  S.centers = {};
+  S.wards = [];
+  entries.forEach(a => {
+    const label = Object.keys(a.labels).sort((x, y) => a.labels[y] - a.labels[x])[0];
+    S.wards.push(label);
+    S.centers[label] = { lat: a.la / a.n, lng: a.ln / a.n, n: a.n };
+  });
+  if (all.n) S.centers._all = { lat: all.s[0] / all.n, lng: all.s[1] / all.n };
+  if (S.loc.kind === 'ward') {
+    if (S.wards.length && !S.centers[S.loc.name]) {
+      S.loc.name = S.wards[0];
+      S.loc.label = S.wards[0];
+    } else if (!S.wards.length && S.region.display) {
+      S.loc.name = '';
+      S.loc.label = `Trung tâm ${S.region.display}`;
+    }
+  }
+}
+
+function buildMenuIndex(venues) {
+  const customDishes = loadCustom(CUSTOM_DISHES_KEY).map(buildCustomDishItem);
+  const allItems = [...MENU_ITEMS, ...customDishes];
+  return allItems.map(item => {
+    const nameWords = splitWords(item.name);
+    const matched = venues.filter(v => {
+      const hitPrimary = item.match.test(v.sNfc);
+      const hitExtra = item.extraMatch ? item.extraMatch.test(v.sNfc) : false;
+      const hitBrand = item.brandMatch ? item.brandMatch.test(v.s) : false;
+      if (!(hitPrimary || hitExtra || hitBrand)) return false;
+      if (item.exclude && item.exclude.test(v.sNfc)) return false;
+      return true;
+    });
+    return { ...item, nameWords, nameJoined: nameWords.join(' '), venues: matched };
+  }).filter(item => item.venues.length > 0 || item.isCustom);
+}
+
+/* ============ Lọc quán theo bán kính shipper & lọc món ============ */
+function venuesInRadius(venues) {
+  const loc = coords();
+  if (!loc || !S.maxKm) {
+    return venues.map(v => ({ ...v, dist: loc && v.lat != null ? hav(loc, v) : null }))
+                 .sort((a, b) => (a.dist ?? 1e9) - (b.dist ?? 1e9));
+  }
+  return venues
+    .map(v => ({ ...v, dist: v.lat != null ? hav(loc, v) : null }))
+    .filter(v => v.dist != null && v.dist <= S.maxKm)
+    .sort((a, b) => a.dist - b.dist);
+}
+
+function evaluateDishes() {
+  const sel = [...S.needs];
+  return S.menu.map(d => {
+    if (S.type !== 'all' && d.kind !== S.type) return null;
+    if (S.max != null && d.price > S.max) return null;
+    if (sel.length && !sel.some(g => d.tags.includes(g))) return null;
+    const nearby = venuesInRadius(d.venues);
+    if (!nearby.length && !d.isCustom) return null;
+    return { ...d, nearby };
+  }).filter(Boolean);
+}
+
+/* ============ Random KHÔNG LẶP LẠI ============ */
+function sigNow() {
+  return JSON.stringify([S.type, S.max, S.maxKm, S.loc.kind, S.loc.name || '', [...S.needs].sort()]);
+}
+
+function pickDishNoRepeat(list) {
+  const sig = sigNow();
+  if (!S.seenBySig[sig]) S.seenBySig[sig] = [];
+  let seen = S.seenBySig[sig];
+  let pool = list.filter(d => !seen.includes(d.id));
+  if (!pool.length) {
+    const lastId = seen[seen.length - 1];
+    seen = [];
+    S.seenBySig[sig] = seen;
+    pool = list.length > 1 ? list.filter(d => d.id !== lastId) : list;
+  }
+  const picked = pool[Math.floor(Math.random() * pool.length)];
+  seen.push(picked.id);
+  return picked;
+}
+
+/* ============ Vẽ giao diện chính ============ */
+function visibleNeeds() {
+  return S.type === 'all' ? NEEDS : NEEDS.filter(n => n.kind === S.type);
+}
+
+function renderNeeds() {
+  const list = visibleNeeds();
+  $('#needs').innerHTML = list.map(n => {
+    const on = S.needs.has(n.id);
+    return `
+    <button class="chip ${on ? 'on' : ''}" data-id="${n.id}" style="scroll-snap-align:start" aria-pressed="${on}">
+      <span class="ic-wrap">${ic(n.ic, 34)}</span>
+      <span>${n.label}</span>
+    </button>`;
+  }).join('');
+  const labelMap = { all: '15 nhóm ăn & uống', food: '9 nhóm đồ ăn', drink: '6 nhóm đồ uống' };
+  $('#needHint').textContent = `Hiển thị ${labelMap[S.type]} — chọn được nhiều, vuốt ngang để xem thêm`;
+}
+
+function bindNeedsClick() {
+  $('#needs').addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    const id = b.dataset.id;
+    if (S.needs.has(id)) { S.needs.delete(id); b.classList.remove('on'); }
+    else { S.needs.add(id); b.classList.add('on'); tone(660, .08, 'sine'); }
+    b.setAttribute('aria-pressed', S.needs.has(id));
+    summary();
+  });
+}
+
+function radiusLabel() {
+  if (S.maxKm) return `≤ ${S.maxKm} km`;
+  return (S.region.short && S.region.short.length <= 12) ? `Toàn ${S.region.short}` : 'Toàn khu vực';
+}
+function radiusPhrase() {
+  if (S.maxKm) return `bán kính ${S.maxKm} km`;
+  return S.region.display ? `toàn ${S.region.display}` : 'toàn khu vực';
+}
+
+function summary() {
+  const n = S.needs.size;
+  $('#sumA').textContent = n ? `Đã chọn ${n} nhu cầu` : 'Chưa chọn nhu cầu';
+  $('#sumB').textContent = ({ all: 'Tất cả', food: 'Đồ ăn', drink: 'Đồ uống' })[S.type] + ' · ' + (S.max == null ? 'Thoải mái' : 'Tối đa ' + money(S.max)) + ' · ' + radiusLabel();
+}
+
+function setType(t) {
+  S.type = t;
+  const i = ['all', 'food', 'drink'].indexOf(t);
+  $('#tInd').style.transform = `translateX(${i * 100}%)`;
+  document.querySelectorAll('#seg button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
+  const allowed = new Set(visibleNeeds().map(n => n.id));
+  for (const id of [...S.needs]) {
+    if (!allowed.has(id)) S.needs.delete(id);
+  }
+  renderNeeds();
+  summary();
+}
+
+function setBudgetFree() {
+  S.max = null; $('#bMax').value = ''; $('#bFree').className = 'btn btn-p'; $('#bBox').classList.remove('active');
+  $('#bHint').textContent = 'Không giới hạn giá. Nhập số tiền để lọc các món có giá ước tính phù hợp.';
+  summary();
+}
+
+function onBudgetInput(e) {
+  const raw = e.target.value.replace(/[^\d]/g, '');
+  if (!raw) { setBudgetFree(); return; }
+  const n = parseInt(raw, 10);
+  e.target.value = fmtNum(n);
+  S.max = n < 1000 ? n * 1000 : n;
+  $('#bFree').className = 'btn btn-s'; $('#bBox').classList.add('active');
+  $('#bHint').textContent = `Chỉ lọc các món có giá ước tính từ ${money(S.max)} trở xuống.`;
+  summary();
+}
+
+function renderLoc() {
+  const fallbackName = S.loc.name || (S.region.display ? `Trung tâm ${S.region.display}` : 'Vị trí mặc định');
+  $('#locName').textContent = S.loc.label || (S.loc.kind === 'gps' ? 'Vị trí GPS của bạn' : fallbackName);
+  $('#locSub').textContent = S.maxKm
+    ? `Bán kính ≤ ${S.maxKm} km (khu vực lân cận)`
+    : (S.region.display ? `Hiển thị toàn bộ khu vực tại ${S.region.display}` : 'Hiển thị toàn bộ khu vực');
+  $('#wardList').innerHTML = S.wards.length
+    ? S.wards.map(w => `
+      <button data-w="${esc(w)}" class="card flex items-center justify-between px-4 py-3 text-left font-bold ${S.loc.kind === 'ward' && S.loc.name === w ? 'ring-2 ring-[#C84B31]' : ''}">
+        <span>${esc(w)}</span>
+        <span class="text-[12px] font-medium text-[#8B7466]">${S.centers[w] ? S.centers[w].n + ' quán' : ''}</span>
+      </button>`).join('')
+    : '<div class="p-3 text-center text-[13px] text-[#8B7466]">Chưa tách được danh sách khu vực từ dữ liệu.</div>';
+  document.querySelectorAll('#radiusPills .r-pill').forEach(b => b.classList.toggle('on', Number(b.dataset.r) === S.maxKm));
+  summary();
+  if (typeof window.__refreshSearch === 'function') window.__refreshSearch();
+}
+
+function getGPS() {
+  return new Promise((res, rej) => {
+    if (!navigator.geolocation) return rej(new Error('nogeo'));
+    navigator.geolocation.getCurrentPosition(p => res({ lat: p.coords.latitude, lng: p.coords.longitude }), rej, { enableHighAccuracy: true, timeout: 9000, maximumAge: 60000 });
+  });
+}
+
+async function reverseGeocode(lat, lng) {
+  try {
+    const r = await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${lat}&lon=${lng}&accept-language=vi`);
+    if (!r.ok) return null;
+    const j = await r.json();
+    const a = j.address || {};
+    const parts = [a.road, a.suburb || a.quarter || a.neighbourhood, a.city_district || a.town || a.city].filter(Boolean);
+    return parts.slice(0, 2).join(', ') || null;
+  } catch (e) { return null; }
+}
+
+async function useGPS(silent) {
+  try {
+    const p = await getGPS();
+    S.loc = { kind: 'gps', lat: p.lat, lng: p.lng, label: `Vị trí GPS (${p.lat.toFixed(4)}, ${p.lng.toFixed(4)})` };
+    renderLoc();
+    if (!silent) toast('Đã lấy vị trí GPS cụ thể của bạn');
+    reverseGeocode(p.lat, p.lng).then(name => {
+      if (name && S.loc.kind === 'gps') {
+        S.loc.label = name;
+        renderLoc();
+      }
+    });
+    if (S.curDish) {
+      S.curDish.nearby = venuesInRadius(S.curDish.venues);
+      renderNearbyVenues(S.curDish);
+    }
+    return true;
+  } catch (e) {
+    toast('Không lấy được GPS. Đang dùng ' + (S.loc.label || S.loc.name || 'vị trí mặc định') + '.');
+    return false;
+  }
+}
+
+function openOv(id) { const o = $('#' + id); o.classList.add('open'); o.setAttribute('aria-hidden', 'false'); }
+function closeOv(id) { const o = $('#' + id); o.classList.remove('open'); o.setAttribute('aria-hidden', 'true'); }
+
+const mapsUrl = v => {
+  const o = coords();
+  return `https://www.google.com/maps/dir/?api=1&destination=${v.lat},${v.lng}${o ? `&origin=${o.lat},${o.lng}` : ''}&travelmode=driving`;
+};
+
+function copyText(txt) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(() => toast('Đã chép SĐT: ' + txt)).catch(() => toast('SĐT: ' + txt));
+  } else { toast('SĐT: ' + txt); }
+}
+
+/* ============ Quay ra đúng 1 MÓN CỤ THỂ (không lặp lại) ============ */
+async function spin() {
+  if (S.busy) return;
+  if (!S.menu.length) { toast('Chưa nạp được data.json. Chạm 5 lần vào logo để chọn file.'); return; }
+  const list = evaluateDishes();
+  openOv('ovRes');
+  $('#resSheet').scrollTop = 0;
+  $('#flipIn').classList.remove('flipped');
+  $('#resActions').innerHTML = '';
+  $('#nearWrap').innerHTML = '';
+
+  if (!list.length) {
+    $('#resTitle').textContent = 'Chưa có món phù hợp';
+    $('#reelIcon').innerHTML = ic('n_sang', 44);
+    $('#reelName').textContent = 'Không tìm thấy món khớp bộ lọc';
+    $('#resActions').innerHTML = `<p class="col-span-2 px-1 text-[13px] text-[#8B7466]">Thử mở rộng bán kính giao hàng (ví dụ 7–10 km hoặc Toàn khu vực), nâng ngân sách hoặc chọn thêm nhu cầu.</p><button class="btn btn-p col-span-2" data-close="ovRes">Chỉnh bộ lọc</button>`;
+    return;
+  }
+
+  S.busy = true;
+  $('#resTitle').textContent = 'Đang quay món…';
+  const finalDish = pickDishNoRepeat(list);
+  const iconEl = $('#reelIcon'), nameEl = $('#reelName');
+  const steps = reduced ? 1 : 20;
+  for (let i = 0; i < steps; i++) {
+    const d = list[Math.random() * list.length | 0];
+    iconEl.innerHTML = dishIc(d, 46);
+    nameEl.textContent = d.name;
+    tone(380 + i * 24, .05, 'triangle', .045);
+    await sleep(48 + i * i * 0.42);
+  }
+  iconEl.innerHTML = dishIc(finalDish, 46);
+  nameEl.textContent = finalDish.name;
+  await sleep(reduced ? 0 : 280);
+
+  S.curDish = finalDish;
+  showDishResult(finalDish);
+  S.busy = false;
+}
+
+function showDishResult(d) {
+  const sampleImg = d.nearby.find(v => v.img)?.img || d.venues.find(v => v.img)?.img || '';
+  const imgTag = sampleImg ? `<div class="absolute inset-0"><img src="${esc(sampleImg)}" referrerpolicy="no-referrer" alt="${esc(d.name)}" class="h-full w-full object-cover" onerror="this.parentNode.remove()"></div>` : '';
+  const needLabels = d.tags.map(id => NEEDS.find(n => n.id === id)).filter(Boolean);
+
+  $('#backFace').innerHTML = `
+    <div class="relative flex h-44 items-center justify-center bg-gradient-to-br from-[#FFF2E8] via-[#FBDAC6] to-[#EFA98B]">
+      ${dishIc(d, 74)}${imgTag}
+      <span class="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-white/95 px-3 py-1 text-[12px] font-bold text-[#2D6A4F] shadow-sm">${d.nearby.length} quán trong ${radiusPhrase()}</span>
+    </div>
+    <div class="p-4">
+      <div class="text-[11px] font-bold uppercase tracking-wider text-brick">${d.isCustom ? 'Món tự thêm · Dứt luôn' : 'Dứt luôn món này'}</div>
+      <h4 class="mt-0.5 text-[23px] font-extrabold leading-tight">${esc(d.name)}</h4>
+      <p class="mt-1.5 text-[13px] leading-snug text-[#6D5B51]">${esc(d.desc)}</p>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <span class="tag b">~${money(d.price)}/người</span>
+        ${needLabels.map(n => `<span class="tag">${ic(n.ic, 14)} ${esc(n.label)}</span>`).join('')}
+      </div>
+    </div>`;
+
+  $('#resTitle').textContent = d.name;
+  $('#resActions').innerHTML = `
+    <button class="btn btn-s" id="btnAgain">${ic('refresh')}Đổi món khác</button>
+    <button class="btn btn-p" id="btnShowNear">${ic('gps')}Quán gần nhất</button>`;
+
+  renderNearbyVenues(d);
+  $('#resSheet').scrollTop = 0;
+  requestAnimationFrame(() => $('#flipIn').classList.add('flipped'));
+  setTimeout(() => { fanfare(); confetti(); }, reduced ? 0 : 420);
+}
+
+/* ============ Danh sách quán bán món đó trong bán kính shipper ============ */
+function renderNearbyVenues(d) {
+  const sorted = d.nearby || venuesInRadius(d.venues);
+  const locLabel = S.loc.label || (S.loc.kind === 'gps' ? 'vị trí GPS của bạn' : (S.loc.name || 'vị trí hiện tại'));
+  $('#nearWrap').innerHTML = `
+    <h4 class="mb-1 px-1 text-[16px] font-extrabold">Quán gợi ý bán ${esc(d.name)}</h4>
+    <p class="mb-3 px-1 text-[12px] text-[#8B7466]">Gần nhất từ <b>${esc(locLabel)}</b> · Trong ${radiusPhrase()}.</p>
+    <div class="space-y-3">
+      ${sorted.length ? sorted.map(v => `
+        <div class="card p-3.5">
+          <div class="flex items-start gap-3">
+            <div class="flex h-14 w-14 flex-none items-center justify-center overflow-hidden rounded-2xl border border-[#EFE2D3] bg-[#FFF6EE]">
+              ${v.img ? `<img src="${esc(v.img)}" referrerpolicy="no-referrer" alt="${esc(v.title)}" class="h-full w-full object-cover" onerror="window.__imgFb(this,'${esc(d.id)}',30)">` : dishIc(d, 30)}
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="truncate text-[15px] font-bold">${esc(v.title)}</div>
+              <div class="mt-0.5 line-clamp-1 text-[12px] text-[#8B7466]">${esc(v.addr || v.cat)}</div>
+              <div class="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px]">
+                <span class="font-bold text-brick">${kmText(v.dist)}</span>
+                ${v.ward ? `<span class="tag g !px-2 !py-0.5 !text-[10.5px]">${esc(v.ward)}</span>` : ''}
+                ${v.score != null ? `<span class="inline-flex items-center gap-0.5 text-[#6D5B51]">${ic('star', 12)} ${v.score.toString().replace('.', ',')}</span>` : ''}
+                ${v.phone ? `<button class="inline-flex items-center gap-1 font-semibold text-[#2D6A4F]" data-copy="${esc(v.phone)}">${esc(v.phone)} ${ic('copy', 12)}</button>` : ''}
+              </div>
+            </div>
+          </div>
+          <div class="mt-3 flex flex-wrap gap-2">
+            ${v.fbUrl ? `<a class="btn-sm bg-[#EBF2FF] text-[#1877F2]" target="_blank" rel="noopener" href="${esc(v.fbUrl)}">${ic('fb', 13)}Fanpage</a>` : ''}
+            <a class="btn-sm bg-[#FFF0EA] text-[#EE4D2D]" target="_blank" rel="noopener" href="${esc(v.shopeeUrl)}">${ic('bag', 13)}ShopeeFood</a>
+            ${v.lat != null ? `<a class="btn-sm bg-[#FBE3DB] text-brick ml-auto" target="_blank" rel="noopener" href="${mapsUrl(v)}">${ic('nav', 13)}Chỉ đường</a>` : ''}
+          </div>
+        </div>`).join('') : `<div class="card p-4 text-center text-[13px] text-[#6D5B51]">Chưa có quán bán món này trong ${radiusPhrase()}.<br><button class="btn btn-s mt-3" id="btnExpandAll">Mở rộng ${S.region.display ? 'toàn ' + esc(S.region.display) : 'toàn khu vực'}</button></div>`}
+    </div>`;
+}
+
+/* ============ Dữ liệu & gộp dữ liệu tự thêm ============ */
+function rebuildFromBase(sourceName) {
+  const customPlaces = loadCustom(CUSTOM_PLACES_KEY);
+  const combinedRaw = [...S.baseRaw, ...customPlaces];
+  S.region = detectRegion(combinedRaw, S.baseRawObj);
+  S.venues = combinedRaw.map((x, i) => buildVenue(x, i, S.region)).filter(Boolean);
+  computeCentersAndWards();
+  S.menu = buildMenuIndex(S.venues);
+  S.seenBySig = {};
+  if (S.curDish) {
+    const updated = S.menu.find(m => m.id === S.curDish.id);
+    S.curDish = updated ? { ...updated, nearby: venuesInRadius(updated.venues) } : null;
+  }
+  applyRegionUI();
+  renderLoc();
+  renderCustomList();
+  const ok = S.venues.length > 0;
+  const regTag = S.region.display ? ` · Khu vực: <b>${esc(S.region.display)}</b>` : '';
+  const nameText = sourceName || 'dữ liệu hiện tại';
+  $('#dStat').innerHTML = ok
+    ? `<span class="font-bold text-[#2D6A4F]">✓ Đã nạp ${S.menu.length} món</span> từ ${S.venues.length} quán (${esc(nameText)})${regTag}`
+    : `<span class="font-bold text-brick">Chưa có quán hợp lệ.</span>`;
+}
+
+function ingest(json, name) {
+  S.baseRawObj = json;
+  S.baseRaw = Array.isArray(json) ? json : (json.items || json.data || json.results || []);
+  S.loc = { kind: 'ward', name: '', label: '' };
+  rebuildFromBase(name);
+}
+
+async function loadData() {
+  try {
+    const r = await fetch('data.json', { cache: 'no-store' });
+    if (!r.ok) throw new Error('http');
+    ingest(await r.json(), 'data.json');
+  } catch (e) {
+    rebuildFromBase('chưa đọc được data.json');
+    if (!S.venues.length) {
+      $('#dStat').innerHTML = '<span class="font-bold text-brick">Chưa tự đọc được data.json.</span> Hãy chọn file thủ công.';
+    }
+  }
+}
+
+/* ============ Giao diện Thêm món / Thêm quán ============ */
+function populateTagOptions(kind) {
+  const sel = $('#dishTagInput');
+  const filtered = NEEDS.filter(n => n.kind === kind);
+  sel.innerHTML = filtered.map(n => `<option value="${n.id}">${esc(n.label)}</option>`).join('');
+}
+
+function renderCustomList() {
+  const wrap = $('#customListWrap');
+  if (!wrap) return;
+  const customDishes = loadCustom(CUSTOM_DISHES_KEY);
+  const customPlaces = loadCustom(CUSTOM_PLACES_KEY);
+  if (!customDishes.length && !customPlaces.length) { wrap.innerHTML = ''; return; }
+
+  let html = '<div class="border-t border-[#E5D4C1] pt-4">';
+  html += `<div class="mb-2 text-[12px] font-bold uppercase tracking-wider text-[#8B7466]">Đã tự thêm (${customDishes.length} món · ${customPlaces.length} quán)</div>`;
+  html += '<div class="space-y-2">';
+  customDishes.forEach(d => {
+    html += `
+      <div class="card flex items-center justify-between gap-2 px-3 py-2.5 !rounded-2xl">
+        <div class="min-w-0">
+          <div class="truncate text-[13.5px] font-bold">${esc(d.name)}</div>
+          <div class="text-[11px] text-[#8B7466]">Món · ~${money(d.price || 35000)}</div>
+        </div>
+        <button type="button" class="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-[#FBE3DB] text-brick" data-deldish="${esc(d.id)}" aria-label="Xóa món">${ic('trash', 14)}</button>
+      </div>`;
+  });
+  customPlaces.forEach(p => {
+    html += `
+      <div class="card flex items-center justify-between gap-2 px-3 py-2.5 !rounded-2xl">
+        <div class="min-w-0">
+          <div class="truncate text-[13.5px] font-bold">${esc(p.title || p.name || '')}</div>
+          <div class="truncate text-[11px] text-[#8B7466]">Quán · ${esc(p.address || p.categoryName || 'Chưa rõ địa chỉ')}</div>
+        </div>
+        <button type="button" class="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-[#FBE3DB] text-brick" data-delplace="${esc(p._customId || '')}" aria-label="Xóa quán">${ic('trash', 14)}</button>
+      </div>`;
+  });
+  html += '</div></div>';
+  wrap.innerHTML = html;
+}
+
+function initAddModal() {
+  populateTagOptions('food');
+  $('#dishKindInput').addEventListener('change', e => populateTagOptions(e.target.value));
+
+  $('#btnAddOpen').onclick = () => {
+    renderCustomList();
+    openOv('ovAdd');
+  };
+
+  document.querySelectorAll('.add-tab').forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll('.add-tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const isDish = btn.dataset.addtab === 'dish';
+      $('#addDishForm').hidden = !isDish;
+      $('#addPlaceForm').hidden = isDish;
+    };
+  });
+
+  $('#addDishForm').onsubmit = e => {
+    e.preventDefault();
+    const name = $('#dishNameInput').value.trim();
+    if (!name) return;
+    const newDish = {
+      id: 'cd_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+      name,
+      kind: $('#dishKindInput').value,
+      tag: $('#dishTagInput').value,
+      price: parseInt($('#dishPriceInput').value, 10) || 35000,
+      keywords: $('#dishKeywordsInput').value.trim(),
+      desc: $('#dishDescInput').value.trim()
+    };
+    const list = loadCustom(CUSTOM_DISHES_KEY);
+    list.push(newDish);
+    saveCustom(CUSTOM_DISHES_KEY, list);
+    S.menu = buildMenuIndex(S.venues);
+    S.seenBySig = {};
+    if (typeof window.__refreshSearch === 'function') window.__refreshSearch();
+    renderCustomList();
+    e.target.reset();
+    $('#dishPriceInput').value = '35000';
+    populateTagOptions($('#dishKindInput').value);
+    toast(`Đã thêm món: ${name}`);
+  };
+
+  $('#addPlaceForm').onsubmit = e => {
+    e.preventDefault();
+    const title = $('#placeNameInput').value.trim();
+    const address = $('#placeAddressInput').value.trim();
+    if (!title || !address) return;
+    const coordsText = $('#placeCoordsInput').value.trim();
+    const parts = coordsText ? coordsText.split(',').map(v => parseFloat(v.trim())) : [];
+    const lat = parts.length === 2 && Number.isFinite(parts[0]) ? parts[0] : null;
+    const lng = parts.length === 2 && Number.isFinite(parts[1]) ? parts[1] : null;
+
+    const raw = normalizeCustomPlaceRaw({
+      title,
+      categoryName: $('#placeCatInput').value.trim(),
+      address,
+      phone: $('#placePhoneInput').value.trim(),
+      totalScore: parseFloat($('#placeRatingInput').value) || null,
+      imageUrl: $('#placeImageInput').value.trim(),
+      website: $('#placeWebInput').value.trim(),
+      location: lat != null && lng != null ? { lat, lng } : undefined
+    });
+
+    const list = loadCustom(CUSTOM_PLACES_KEY);
+    list.push(raw);
+    saveCustom(CUSTOM_PLACES_KEY, list);
+    rebuildFromBase();
+    e.target.reset();
+    $('#placeRatingInput').value = '4.5';
+    toast(`Đã thêm quán: ${title}`);
+  };
+
+  $('#importPlaceJsonBtn').onclick = () => {
+    try {
+      const txt = $('#placeJsonInput').value.trim();
+      if (!txt) throw new Error('Chưa dán dữ liệu JSON');
+      const parsed = JSON.parse(txt);
+      const items = Array.isArray(parsed) ? parsed : [parsed];
+      const list = loadCustom(CUSTOM_PLACES_KEY);
+      let added = 0;
+      items.forEach(item => {
+        list.push(normalizeCustomPlaceRaw(item));
+        added++;
+      });
+      saveCustom(CUSTOM_PLACES_KEY, list);
+      rebuildFromBase();
+      $('#placeJsonInput').value = '';
+      toast(`Đã nhập ${added} quán từ JSON!`);
+    } catch (err) {
+      toast('Lỗi JSON: ' + err.message);
+    }
+  };
+
+  $('#customListWrap').addEventListener('click', e => {
+    const bd = e.target.closest('[data-deldish]');
+    if (bd) {
+      const id = bd.dataset.deldish;
+      saveCustom(CUSTOM_DISHES_KEY, loadCustom(CUSTOM_DISHES_KEY).filter(x => x.id !== id));
+      S.menu = buildMenuIndex(S.venues);
+      S.seenBySig = {};
+      if (typeof window.__refreshSearch === 'function') window.__refreshSearch();
+      renderCustomList();
+      toast('Đã xóa món tự thêm');
+      return;
+    }
+    const bp = e.target.closest('[data-delplace]');
+    if (bp) {
+      const id = bp.dataset.delplace;
+      saveCustom(CUSTOM_PLACES_KEY, loadCustom(CUSTOM_PLACES_KEY).filter(x => x._customId !== id));
+      rebuildFromBase();
+      toast('Đã xóa quán tự thêm');
+    }
+  });
+}
+
+/* ============ Khởi tạo & sự kiện ============ */
+function init() {
+  $('#icLoc').innerHTML = ic('pin', 18); $('#icChev').innerHTML = ic('chev', 20);
+  $('#icX1').innerHTML = ic('x', 18); $('#icX2').innerHTML = ic('x', 18); $('#icX3').innerHTML = ic('x', 18); $('#icX4').innerHTML = ic('x', 18);
+  $('#btnAddOpen').innerHTML = ic('plus', 20);
+  $('#icGps').innerHTML = ic('gps', 18); $('#icDice').innerHTML = ic('dice', 20); $('#icUp').innerHTML = ic('up', 16);
+  $('#icSearch').innerHTML = ic('search', 18); $('#searchClear').innerHTML = ic('x', 14);
+  $('#heroArt').innerHTML = `
+    <div class="flex h-full w-full items-center justify-end pr-4">
+      <img src="img/logo.png" alt="Dứt Luôn" class="h-32 w-32 rounded-full object-contain drop-shadow-xl" onerror="this.outerHTML='<span class=\\'emo text-[68px]\\'>🍜</span>'">
+    </div>`;
+  const snd = () => { $('#btnSound').innerHTML = ic(S.sound ? 'vol' : 'mute', 20); };
+  snd(); renderNeeds(); bindNeedsClick(); renderLoc(); summary(); initAddModal();
+
+  let taps = 0, tapTimer;
+  $('#brandTap').onclick = () => {
+    taps++; clearTimeout(tapTimer);
+    if (taps >= 5) { taps = 0; openOv('ovAdmin'); }
+    else tapTimer = setTimeout(() => taps = 0, 1200);
+  };
+  if (new URLSearchParams(location.search).get('admin') === '1') openOv('ovAdmin');
+
+  $('#btnSound').onclick = () => { S.sound = !S.sound; snd(); toast(S.sound ? 'Đã bật âm thanh' : 'Đã tắt âm thanh'); tone(660, .1); };
+  $('#btnLoc').onclick = () => openOv('ovLoc');
+  $('#wardList').onclick = e => {
+    const b = e.target.closest('[data-w]'); if (!b) return;
+    S.loc = { kind: 'ward', name: b.dataset.w, label: b.dataset.w };
+    renderLoc(); closeOv('ovLoc');
+    if (S.curDish) {
+      S.curDish.nearby = venuesInRadius(S.curDish.venues);
+      renderNearbyVenues(S.curDish);
+    }
+    toast('Đã chọn ' + S.loc.label);
+  };
+  $('#radiusPills').onclick = e => {
+    const b = e.target.closest('[data-r]'); if (!b) return;
+    S.maxKm = Number(b.dataset.r);
+    renderLoc();
+    if (S.curDish) {
+      S.curDish.nearby = venuesInRadius(S.curDish.venues);
+      renderNearbyVenues(S.curDish);
+    }
+    toast(S.maxKm ? `Đã đặt phạm vi ≤ ${S.maxKm} km` : `Đã mở ${radiusPhrase()}`);
+  };
+  $('#btnGps').onclick = async () => { const ok = await useGPS(false); if (ok) closeOv('ovLoc'); };
+  $('#seg').onclick = e => { const b = e.target.closest('button'); if (b) setType(b.dataset.t); };
+  $('#bFree').onclick = setBudgetFree;
+  $('#bMax').addEventListener('input', onBudgetInput);
+  $('#btnClear').onclick = () => { S.needs.clear(); document.querySelectorAll('.chip').forEach(c => { c.classList.remove('on'); c.setAttribute('aria-pressed', 'false'); }); summary(); };
+  $('#btnSpin').onclick = spin;
+  $('#btnHero').onclick = spin;
+  $('#file').onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try { ingest(JSON.parse(await f.text()), f.name); closeOv('ovAdmin'); toast('Đã cập nhật dữ liệu mới!'); }
+    catch (err) { toast('File không đúng định dạng JSON.'); }
+    e.target.value = '';
+  };
+  document.addEventListener('click', e => {
+    const c = e.target.closest('[data-close]'); if (c) { closeOv(c.dataset.close); return; }
+    const cp = e.target.closest('[data-copy]'); if (cp) { copyText(cp.dataset.copy); return; }
+    if (e.target.closest('#btnAgain')) spin();
+    if (e.target.closest('#btnExpandAll')) {
+      S.maxKm = 0; renderLoc();
+      if (S.curDish) { S.curDish.nearby = venuesInRadius(S.curDish.venues); showDishResult(S.curDish); }
+      toast(`Đã mở ${radiusPhrase()}`);
+    }
+    if (e.target.closest('#btnShowNear')) {
+      (async () => {
+        if (S.loc.kind === 'ward') await useGPS(true);
+        $('#nearWrap').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      })();
+    }
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeOv('ovRes'); closeOv('ovLoc'); closeOv('ovAdmin'); closeOv('ovAdd'); } });
+
+  /* ============ Tìm kiếm khớp từ chữ cái đầu tiên (giữ nguyên dấu tiếng Việt) ============ */
+  const sWrap = $('#searchWrap'), sInput = $('#searchInput'), sClear = $('#searchClear'), sRes = $('#searchResults'), sBox = $('#searchBox');
+
+  function scoreExactVi(words, joined, qClean, qTokens) {
+    if (!words.length || !qTokens.length) return 0;
+    if (joined === qClean) return 220;
+    if (joined.startsWith(qClean + ' ')) return 180;
+    if (joined.startsWith(qClean)) return 155;
+    if ((' ' + joined + ' ').includes(' ' + qClean + ' ')) return 130;
+    if (qTokens.length >= 2) {
+      const wordSet = new Set(words);
+      if (qTokens.every(tok => wordSet.has(tok))) return 105;
+    }
+    if (qTokens.length === 1 && words.some(w => w.startsWith(qClean))) return 85;
+    if (qTokens.length >= 2 && qTokens.every(tok => words.some(w => w.startsWith(tok)))) {
+      return words[0].startsWith(qTokens[0]) ? 95 : 70;
+    }
+    return 0;
+  }
+
+  function highlightText(raw, qTokens) {
+    const normalized = String(raw || '').normalize('NFC');
+    if (!qTokens.length) return esc(normalized);
+    const sortedTokens = [...new Set(qTokens)].sort((a, b) => b.length - a.length);
+    const re = /([\p{L}\p{N}]+|[^\p{L}\p{N}]+)/gu;
+    const out = [];
+    let m;
+    while ((m = re.exec(normalized)) !== null) {
+      const seg = m[0];
+      if (!TOKEN_SPLIT.test(seg)) {
+        const low = seg.toLocaleLowerCase('vi');
+        const pre = sortedTokens.find(tok => low.startsWith(tok));
+        if (pre) {
+          if (low.length === seg.length) {
+            out.push(`<mark class="hl">${esc(seg.slice(0, pre.length))}</mark>${esc(seg.slice(pre.length))}`);
+          } else {
+            out.push(`<mark class="hl">${esc(seg)}</mark>`);
+          }
+          continue;
+        }
+      }
+      out.push(esc(seg));
+    }
+    return out.join('');
+  }
+
+  function renderSearch() {
+    const rawQ = sInput.value.trim();
+    const qTokens = splitWords(rawQ);
+    const qClean = qTokens.join(' ');
+
+    sClear.classList.toggle('hidden', !rawQ);
+    sClear.classList.toggle('flex', !!rawQ);
+    sBox.classList.toggle('active', !!rawQ);
+    if (!qTokens.length) { sRes.classList.add('hidden'); sRes.innerHTML = ''; return; }
+    if (!S.menu.length && !S.venues.length) {
+      sRes.classList.remove('hidden');
+      sRes.innerHTML = '<div class="p-3 text-center text-[13px] text-[#8B7466]">Chưa có dữ liệu quán.</div>';
+      return;
+    }
+
+    const dishHits = [];
+    for (const d of S.menu) {
+      const score = scoreExactVi(d.nameWords, d.nameJoined, qClean, qTokens);
+      if (score > 0) {
+        const nearCount = venuesInRadius(d.venues).length;
+        dishHits.push({ d, score, nearCount });
+      }
+    }
+    dishHits.sort((a, b) =>
+      ((b.nearCount > 0) - (a.nearCount > 0)) ||
+      (b.score - a.score) ||
+      (b.nearCount - a.nearCount)
+    );
+    const matchedDishes = dishHits.slice(0, 10);
+
+    const inRadiusVenues = venuesInRadius(S.venues);
+    const venueHits = [];
+    for (const v of inRadiusVenues) {
+      const ts = scoreExactVi(v.titleWords, v.titleJoined, qClean, qTokens) * 10;
+      const cs = scoreExactVi(v.catWords, v.catJoined, qClean, qTokens) * 3;
+      const total = ts + cs;
+      if (total > 0) venueHits.push({ v, score: total });
+    }
+    venueHits.sort((a, b) => (b.score - a.score) || ((a.v.dist ?? 1e9) - (b.v.dist ?? 1e9)));
+    const matchedVenues = venueHits.slice(0, 12);
+
+    let outsideCount = 0;
+    if (S.maxKm && !matchedVenues.length) {
+      for (const v of S.venues) {
+        if (scoreExactVi(v.titleWords, v.titleJoined, qClean, qTokens) > 0 || scoreExactVi(v.catWords, v.catJoined, qClean, qTokens) > 0) {
+          outsideCount++;
+        }
+      }
+    }
+
+    if (!matchedDishes.length && !matchedVenues.length) {
+      sRes.classList.remove('hidden');
+      const outsideMsg = outsideCount
+        ? `<br><span class="text-[12px] font-semibold text-leaf">Có ${outsideCount} quán khớp ở ngoài ${radiusPhrase()}.</span>`
+        : '';
+      const expandBtn = S.maxKm
+        ? `<br><button id="sExpandAll" class="btn btn-s mt-2 !px-3.5 !py-2 !text-[12px]">Mở rộng ${S.region.display ? 'toàn ' + esc(S.region.display) : 'toàn khu vực'}</button>`
+        : '';
+      sRes.innerHTML = `<div class="p-3 text-center text-[13px] text-[#8B7466]">Không tìm thấy "<b>${esc(rawQ)}</b>" trong ${radiusPhrase()}.${outsideMsg}${expandBtn}</div>`;
+      return;
+    }
+
+    let html = '';
+    if (matchedDishes.length) {
+      const dLabel = dishHits.length > matchedDishes.length ? `${matchedDishes.length}/${dishHits.length}` : `${dishHits.length}`;
+      html += `<div class="px-2.5 pb-1 pt-1 text-[11px] font-bold uppercase tracking-wider text-[#8B7466]">Món ăn / Đồ uống (${dLabel})</div>`;
+      html += matchedDishes.map(({ d, nearCount }) => `
+        <button data-sdish="${esc(d.id)}" class="flex w-full items-center gap-3 rounded-2xl p-2 text-left transition hover:bg-[#F6EFE6] ${nearCount || d.isCustom ? '' : 'opacity-65'}">
+          <span class="flex h-10 w-10 flex-none items-center justify-center rounded-xl border border-[#F0E1D1] bg-[#FFF5EC]">${dishIc(d, 24)}</span>
+          <span class="min-w-0 flex-1">
+            <span class="block truncate text-[14px] font-bold">${highlightText(d.name, qTokens)}</span>
+            <span class="block truncate text-[11.5px] text-[#8B7466]">~${money(d.price)} · ${nearCount ? `${nearCount} quán trong ${radiusPhrase()}` : `0 quán trong ${radiusPhrase()}`}</span>
+          </span>
+        </button>`).join('');
+    }
+    if (matchedVenues.length) {
+      const vLabel = venueHits.length > matchedVenues.length ? `${matchedVenues.length}/${venueHits.length}` : `${venueHits.length}`;
+      html += `<div class="px-2.5 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wider text-[#8B7466]">Quán gần bạn (${vLabel})</div>`;
+      html += matchedVenues.map(({ v }) => `
+        <div class="flex items-center gap-3 rounded-2xl p-2 transition hover:bg-[#F6EFE6]">
+          <span class="flex h-10 w-10 flex-none items-center justify-center overflow-hidden rounded-xl border border-[#EFE2D3] bg-[#FFF6EE]">
+            ${v.img ? `<img src="${esc(v.img)}" referrerpolicy="no-referrer" alt="${esc(v.title)}" class="h-full w-full object-cover" onerror="window.__imgFb(this,'store',22)">` : ic('store', 22)}
+          </span>
+          <div class="min-w-0 flex-1">
+            <div class="truncate text-[14px] font-bold">${highlightText(v.title, qTokens)}</div>
+            <div class="truncate text-[11.5px] text-[#8B7466]">${kmText(v.dist)}${v.addr ? ' · ' + esc(v.addr) : ''}</div>
+          </div>
+          ${v.lat != null ? `<a class="btn-sm bg-[#FBE3DB] text-brick flex-none" target="_blank" rel="noopener" href="${mapsUrl(v)}">${ic('nav', 12)}Đi</a>` : ''}
+        </div>`).join('');
+    } else if (outsideCount > 0) {
+      html += `<div class="mt-2 rounded-2xl bg-[#F6EFE6] p-2.5 text-center text-[12px] text-[#6D5B51]">Có <b>${outsideCount}</b> quán khớp ở ngoài ${radiusPhrase()}.<br><button id="sExpandAll" class="btn btn-s mt-1.5 !px-3.5 !py-1.5 !text-[12px]">Mở rộng ${S.region.display ? 'toàn ' + esc(S.region.display) : 'toàn khu vực'}</button></div>`;
+    }
+    sRes.innerHTML = html;
+    sRes.classList.remove('hidden');
+  }
+
+  window.__refreshSearch = () => { if (sInput.value.trim()) renderSearch(); };
+  sInput.addEventListener('input', renderSearch);
+  sInput.addEventListener('focus', () => { if (sInput.value.trim()) renderSearch(); });
+  sInput.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { sInput.value = ''; renderSearch(); sInput.blur(); }
+  });
+  sClear.onclick = () => { sInput.value = ''; renderSearch(); sInput.focus(); };
+  sRes.addEventListener('click', e => {
+    if (e.target.closest('#sExpandAll')) {
+      S.maxKm = 0; renderLoc(); toast(`Đã mở ${radiusPhrase()}`); return;
+    }
+    const b = e.target.closest('[data-sdish]'); if (!b) return;
+    const d = S.menu.find(x => x.id === b.dataset.sdish); if (!d) return;
+    const nearby = venuesInRadius(d.venues);
+    S.curDish = { ...d, nearby };
+    openOv('ovRes');
+    $('#flipIn').classList.remove('flipped');
+    showDishResult(S.curDish);
+  });
+  document.addEventListener('click', e => {
+    if (!sWrap.contains(e.target) && !e.target.closest('#ovRes')) {
+      sRes.classList.add('hidden');
+    }
+  });
+
+  loadData();
+}
+init();
+</script>
+</body>
+</html>

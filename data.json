@@ -1,0 +1,1800 @@
+[{
+  "title": "Cafe Ben",
+  "categoryName": "Quán cà phê",
+  "address": "105B Khóm Tân Bình, Tân Ngãi, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2531556,
+    "lng": 105.8950963
+  },
+  "phone": "+84 988 158 549",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wioi7b0Z_vGajZ2bkkZuqo2hYwk3y9FXSheOnj_IbRsB7RWfltKIotl7zDBLQy7vWMd9hQ5ZLBel0pfBXY6Br-TTMkPhOfQ1tx2l4_hRlNNvZHSIb9SIT6rOmXXdVPKJQp0LXxkApPgRDw=w408-h381-k-no"
+},
+{
+  "title": "Quyên coffee house",
+  "categoryName": "Quán cà phê",
+  "address": "168 D10, Long Châu, Vĩnh Long 85100, Việt Nam",
+  "location": {
+    "lat": 10.257744,
+    "lng": 105.9519417
+  },
+  "phone": "+84 270 3602 222",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgew09gGjpONtrKO6tuNncwyv4SVf_lnHgIyvhCiWOSPjVil8-3iFAj3Sx-gOoW66oqGqzDnJQGLOzdsxsAwm4MLlX17M9h-dbrPuvsfVcwoNxVpeTsOOq7IQFv6kskEQfEJ534XA=w408-h544-k-no"
+},
+{
+  "title": "Tiệm Cà Phê Đời Đá Vàng",
+  "categoryName": "Quán cà phê",
+  "address": "191 Hoàng Hoa Thám, Long Châu, Vĩnh Long 85100, Việt Nam",
+  "location": {
+    "lat": 10.2480422,
+    "lng": 105.964215
+  },
+  "phone": "+84 907 555 188",
+  "totalScore": 4.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgHV-V0gdDJdEXJpgEfStmIt4zmYwNbGl9SDB8jPz7hl-d8lGWXpfDHT6E17y7iL6PG5-_Pe08r1aB6NlhbPewAAcEovmEoRe9fixFaJOZASwPLGqzrrx463bx34hFgrQrEmZbG5TOrKt0=w408-h544-k-no"
+},
+{
+  "title": "Lai Coffee",
+  "categoryName": "Quán cà phê",
+  "address": "23 Đinh Tiên Hoàng, Tân Hạnh, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2289922,
+    "lng": 105.9553372
+  },
+  "phone": "+84 967 211 388",
+  "totalScore": 4.5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WibmBXpOSo-6twdeOzv_-BlYj1ktP2IbkSrgikMFl0UXeheVVAdl7LsFD_xUD2feiePCDrzvFHmrH-80ep4XQl7JSlIiXzj-5qhE1swm-yAbOYFnfAZtZUZNQdhCBGtzcKKWQKu=w408-h306-k-no"
+},
+{
+  "title": "64 Daklao Café & Roastery Vĩnh Long",
+  "categoryName": "Quán cà phê",
+  "address": "84/12G Vườn Ổi, Khóm 3, Phước Hậu, Vĩnh Long 85000, Việt Nam",
+  "location": {
+    "lat": 10.2449254,
+    "lng": 105.9682762
+  },
+  "phone": "",
+  "website": "https://www.facebook.com/64cafedaklao.vl/",
+  "totalScore": 4.5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjoTVRuuY31-DR_QTvsJqZ5RzI8nt_G2UQe3mhUOBn0_Hny2Ii2Ohwq8l526gOhGk3ZsUIZi62QhbV7W7m16lUQXS77Z-fZBsT3rbPVsDLnxN0bdl_89Zvyn7rewIQcqCVm6jv3=w408-h306-k-no"
+},
+{
+  "title": "Hoa Sứ Vĩnh Long Coffee",
+  "categoryName": "Quán cà phê",
+  "address": "7W8H+84W, 188B Tân Xuân, Tân Ngãi, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2658125,
+    "lng": 105.9278125
+  },
+  "phone": "+84 943 790 888",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WisPz7X3dreIPTITgSfIkrkX7Q8L1_Z2s3y6IUp88hTZE_XodFIGx2fZT05iZdmQ3JLB7_FD5msNrPQAPsS4r1ry_cbPF4HE8QqYeeaLastfMlFTZ0TGx_36RbOYtxzst0R7K4=w408-h362-k-no"
+},
+{
+  "title": "Thiền cà phê",
+  "categoryName": "Quán cà phê",
+  "address": "6XV3+23G, Tân Hạnh, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2423929,
+    "lng": 105.9526383
+  },
+  "phone": "+84 939 477 669",
+  "totalScore": 4.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhsXefv6e6HVrLTLmTTvbyEbFrhB0ePutEqiE62_PtFd9VpdyAcSXFIqOwoN1tMqmh19E_Np0ux5LXUBRLMVLmeEPAG6N5Xtx0qoPoIHhWjde4Wb7udtL99AbWOVkl-ScOWu2M=w408-h544-k-no"
+},
+{
+  "title": "Mộc Viên Coffee",
+  "categoryName": "Quán cà phê",
+  "address": "Đường D8, Khóm 3, Long Châu, Vĩnh Long 85000, Việt Nam",
+  "location": {
+    "lat": 10.2495812,
+    "lng": 105.9421004
+  },
+  "phone": "+84 907 019 368",
+  "totalScore": 4.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi3WdlElx5ixNIJmKleFusyEc6xJrHZi2eygkqOZ9unKS1bWwxCurTR24yLchyigjD_uTDebLj1VglzJlFilErWTUUJXLUEqB-7lVeDPglqgfmVuap1siXzPLww9VKujfGwGuG-=w408-h306-k-no"
+},
+{
+  "title": "Nờ Coffee & Tea",
+  "categoryName": "Quán cà phê",
+  "address": "32 Tôn Đức Thắng, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2462919,
+    "lng": 105.9718172
+  },
+  "phone": "+84 795 982 233",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3hnoPJH9b20jVVLLp53-Rap01EKhwtbLwoWCQXLlin-I_HX61pCCnIMA0RwCaT5kr8r6U6TNAH-BKHDDKJhXBP2VKvSFCylUk6OfIHQuxQ_4kA3mEFrExLzfS-KTz1TmfJ_LnLuJbOhd9=w408-h544-k-no"
+},
+{
+  "title": "Yên Coffee",
+  "categoryName": "Quán cà phê",
+  "address": "2v Nguyễn Văn Lâu, Tân Hạnh, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2436425,
+    "lng": 105.9575139
+  },
+  "phone": "+84 372 956 761",
+  "totalScore": 4.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhDPvaZ5UEoMSlXpjIzfQR6KX1EjE6Ah2TfH_JIIV-S-O0egrlXVU4HgGWLWeLNEOghIX5RWq1QGg-HPEUmCZnYMiqabkRMeLmd03obOY1aXWc6k0Q3HPAxABIlz1GIOGZ1Epw=w408-h306-k-no"
+},
+{
+  "title": "Brownie tea and coffee",
+  "categoryName": "Quán cà phê",
+  "address": "111 Đường Nguyễn Thị Minh Khai, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2510904,
+    "lng": 105.9723255
+  },
+  "phone": "+84 901 012 466",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgO59fW1i60SayfZ1vo0c989kInsZ5oOok6zTXUiofL10YVjvLkYJ3lqH-NF7OZL3QkxLx5cRVzjOKYIov08CTKMjAtEvf_DN_QfijYpnkLkbLKgSc0Xx1Q0YTw7dhOuewbkJC1Xg=w408-h271-k-no"
+},
+{
+  "title": "Tiệm cà phê và trà Bông",
+  "categoryName": "Quán cà phê",
+  "address": "46/1 Trần Văn Ơn, mặt sau, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2537583,
+    "lng": 105.9687385
+  },
+  "phone": "",
+  "totalScore": 4.9,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgXypvpF_A0xlI4RHR460xQfGMjpKtpXsbpDA6sHqlCqQT180q2EHWjefZtlnNwn-a_6Z6ffmE-iYiLRdA-gDu_qE6Woxn_5pxvIyXPKQE8DoQKP2wzzXg4w88858efl-PaplBvxDZQTiU=w408-h336-k-no"
+},
+{
+  "title": "Điểm Hẹn Cafe",
+  "categoryName": "Quán cà phê",
+  "address": "148 Tân Quới Đông, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2634077,
+    "lng": 105.9344849
+  },
+  "phone": "+84 918 492 839",
+  "website": "https://www.facebook.com/Cafe-%C4%90i%E1%BB%83m-H%E1%BA%B9n-103938428959817/",
+  "totalScore": 4.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg0L3-QCtOjEG3iUeKn0vCFUdozIKpfLk80s0z8nxQ-y4-tXqSTBG8Kx28341-V3qXrShO58TiMaAiWB7vPc1kpIh-ZbJZUYFO0fQQl9KyTlT5KN8mZW7nDP-xWy_GXg7lnEjcbCg=w408-h306-k-no"
+},
+{
+  "title": "Cafe 9H2O",
+  "categoryName": "Quán cà phê",
+  "address": "323 Phạm Thái Bường, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2367987,
+    "lng": 105.983926
+  },
+  "phone": "",
+  "totalScore": 4.6,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhuP1FGoDURaEvVJWWwW3tCJyel6jZkZFoWUan0dAnQtUl8Bka9YB40G3q5SMwHErc1VLO0XI_XAGNrO4gecjojA3GRT5a1P3N_bt8M7j9rO8SRarp1OuGyV_1DIlP6OM9UUoI=w426-h240-k-no"
+},
+{
+  "title": "MinCoffee",
+  "categoryName": "Quán cà phê",
+  "address": "24h Khóm1, Đ.Mậu Thân, phường, p3, cũ, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2464675,
+    "lng": 105.9675894
+  },
+  "phone": "+84 907 701 450",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi0kSQlanGXRZpLATZ8G6w4i9-Fpbd9ueGyHyajEWw-lhS5Ba6iZUFtOEtzsKdIfHeS2p-N1enuPazuA8GSlZ7KDhp7usOSLbzOOJsq-Y8REf_G7QtPTEdbbV4F85iPOEBGpcztwNfVcQXB=w408-h306-k-no"
+},
+{
+  "title": "The 1993's Coffee & Chill",
+  "categoryName": "Quán cà phê",
+  "address": "253 Nguyễn Văn Thiệt, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2413295,
+    "lng": 105.9728318
+  },
+  "phone": "+84 775 330 847",
+  "website": "https://order.ipos.vn/menu?pos_parent=BRAND-6X52&pos_id=52646&source=FB_MESSAGE",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgH2hN_mRgtpOkm-aMdKesZ6OTtQN5a1nev58lp7k57Zskp9W8BxxCiKFU0sHH9dKj8JSsO5wJDYC0pF7YdAHThQpn6UmD8oYrAQ2putRf3aqIhFtUYxLWlYkMqyZ67RDHpGxfB=w408-h306-k-no"
+},
+{
+  "title": "Nhà Hàng Song Thảo",
+  "categoryName": "Nhà hàng châu Á",
+  "address": "Phạm Hùng/252b Tân Quới Hưng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2617267,
+    "lng": 105.938189
+  },
+  "phone": "+84 948 320 409",
+  "totalScore": 4.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-d3R8rMRObg190dkt1tyi98xsRgyeGSsMp-lVfKesfz6XDtdcHjtuZY1nk9FXpgCwrx43g055zHkO3pB6ZpqrJaIwftnMEhE6cU--TMi-W35jOblVBm_95yTuzhAL1cpfKggbGg=w408-h306-k-no"
+},
+{
+  "title": "Quán cơm Tân Tân",
+  "categoryName": "Nhà hàng gia đình",
+  "address": "6 Trưng Nữ Vương, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2559946,
+    "lng": 105.9692242
+  },
+  "phone": "+84 270 3822 950",
+  "totalScore": 4.5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg1oNEzdnTveuy9UMqeGbumnOVNavGu0U3r7xlLFyFSwX6wkEstiCWHwQDFxUHjGe6RyFDi00pKZtuxVLy0_cUJyMtSQwZ5FhMJICIF9_8b1l82ZpVAJj7EBDkPaugHBhNjzBS2Uw=w408-h306-k-no"
+},
+{
+  "title": "LỤM QUÁN",
+  "categoryName": "Nhà hàng gia đình",
+  "address": "4/23 Lê Văn Tám, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2550219,
+    "lng": 105.9685059
+  },
+  "phone": "+84 907 814 455",
+  "totalScore": 4.5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUbdZ3E8hdCL_UdZQMRXhZIiWvc2_EynYxNjSBzO02QK5j8459Y6ZK0Ubt7zXtFJRbbvFuD_TsNIIwWx8lMBI4VVmV39BXx9OQo2Mlo3Q2H1YLlu5LHQ5mvP9y6EETaSqtXYZBDBBzaU0=w408-h544-k-no"
+},
+{
+  "title": "ẨM THỰC HỘI QUÁN 8386",
+  "categoryName": "Nhà hàng ẩm thực đồng quê",
+  "address": "102 Đ. Võ Văn Kiệt, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2530286,
+    "lng": 105.9523865
+  },
+  "phone": "+84 704 666 777",
+  "totalScore": 4.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhbP5pQABwP2CJgVi4bvizznMQSYIIt57krU6AW9ISTYj70VLI9EZTapIi6C0mXuI7dae5jwyX7mnYv9o5PgD-4JJiVuwtt0Zff1PoI0_Dma2658j_UY1zp64YgMj89pKW1DStBsmGR0HCm=w422-h240-k-no"
+},
+{
+  "title": "Quán Nồi Gốm",
+  "categoryName": "Nhà hàng châu Á",
+  "address": "7W5X+CQH, Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2585802,
+    "lng": 105.9495155
+  },
+  "phone": "+84 917 777 267",
+  "totalScore": 4.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfzC9JKqGZI9SATX079Kp7V-Go5zetxcr3141Rr2lEvrlV6p3kHNmfXdaw1nMt5KORa_iKLCX_msVi2ETyzURmmnKRLK4FAoa74sqzaQVn13jUdvgko-EWp9WxXD70H5XZ_mqLeXrnJeFK=w408-h725-k-no"
+},
+{
+  "title": "Ẩm Thực Ao Sen",
+  "categoryName": "Nhà hàng",
+  "address": "100K Đ. Võ Văn Kiệt, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2522725,
+    "lng": 105.9576936
+  },
+  "phone": "+84 918 118 544",
+  "website": "https://amthucaosen.com/",
+  "totalScore": 4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhCMl4ARyXQxX66nTYxyH4XjBrBa9che7FLvzQpZE9ffc34W__ZOMxuB21p2H9BDfH4hAXkRGT7bmMkKJOFmfbQqh-EJwpzMO6wObgWRWiB9ltgVJFDYcGxXj-oeJiIU0RioZP1ibqV1-Y=w408-h544-k-no"
+},
+{
+  "title": "Hủ Tiếu Phượng",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "27 Đường Nguyễn Thị Út, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2546215,
+    "lng": 105.968761
+  },
+  "phone": "",
+  "totalScore": 4.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wii5eQ0MH8usT1BiNIuCvjKgjAyFhS7MBhP9s4QpGkXF2yKPY8Iibmzft0aw2fMJ1VRnc3vUMWALyagn0eGnn0_qeXl9MNeQQJBLXpeaWUI1ghc6YFJ1q8NXdHRYMwipZAM7dKXPuKCNjje=w408-h544-k-no"
+},
+{
+  "title": "Lẩu Cá Nhứt Hồng",
+  "categoryName": "Nhà hàng hải sản",
+  "address": "4/13, Trần Văn Ơn, Long Châu, Vĩnh Long 890000, Việt Nam",
+  "location": {
+    "lat": 10.2541264,
+    "lng": 105.9685804
+  },
+  "phone": "+84 384 134 249",
+  "website": "https://www.facebook.com/laungonnhuthong/",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhUguLwp4HFacgi4xT9sIS__-2Gl3PFEXCIO4e864VzLtgu54XCYkyXX-PHec1quN78Qf6hrJ_YTcaLk45iywNJCtFECdKJaYGTEA_6ZZC80o6wiiTdRk9gSXXpjBHs5xgF84NM89PAfFo=w408-h306-k-no"
+},
+{
+  "title": "CỒN CHIM BBQ",
+  "categoryName": "Nhà hàng",
+  "address": "105c Tân Vĩnh, Long Châu, Vĩnh Long 85000, Việt Nam",
+  "location": {
+    "lat": 10.2617726,
+    "lng": 105.9469082
+  },
+  "phone": "+84 916 441 225",
+  "totalScore": 4.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WisyULVdBtNjYzw0HouO3LnvSVGt6ZZ14_Avi_gvQ1BS3_sgsb3K2aUPs14FbmZOwZskWF5U2LQ_ChSsTB52ETvql6HS9FTzGNPiiC8pKOkF-6VdluUNvsmCYJxEKYKQS1eCdzDXA=w408-h306-k-no"
+},
+{
+  "title": "Quán CÔ BA HIẾU",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "3 Đường Nguyễn Thị Út, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2553226,
+    "lng": 105.9696931
+  },
+  "phone": "+84 931 848 820",
+  "website": "https://www.facebook.com/profile.php?id=100005312761741&mibextid=ZbWKwL",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiB-T2s7EG6uni1QdLKnualF3whtlIFstrREyNZesQxzosFELxwhP7Xagk67UQq8fC9NmaLBRjL5cdlG08X3VT6sfXOKysnNqmNekHJYHrS3OuNnRG2zVOCYPd-rfjBrX0ndVSvcQ=w408-h306-k-no"
+},
+{
+  "title": "Nhà Hàng Tương Lai",
+  "categoryName": "Khu ăn uống",
+  "address": "58 Võ Thị Sáu, Long Châu, Vĩnh Long 847000, Việt Nam",
+  "location": {
+    "lat": 10.2506896,
+    "lng": 105.9706176
+  },
+  "phone": "+84 942 666 603",
+  "website": "https://nhahangtuonglai.com/",
+  "totalScore": 4.1,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhPGwpwyp1a2ysumORNcb3K_0LDNcZEX13hTH42703OoBb6fg_1pO8F8kPG8GYQf6X6vHNr1_1Na3PUxS7W2eCsOiweyzfTNi5uOt0q0wzu6EE52aQq_ftJUr8qpde83KEP4kQP9xLSqcqS=w408-h306-k-no"
+},
+{
+  "title": "Quán Trưng Vương",
+  "categoryName": "Nhà hàng",
+  "address": "289, 290 QL1A, Khóm Tân Thuận An - phường, Tân Ngãi, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2671225,
+    "lng": 105.9286432
+  },
+  "phone": "+84 270 3815 583",
+  "totalScore": 3.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgpfMn9ffsVHKfqGvaacJgXND3O9WkfXNn-t32eELVbk6PX7vnZ35rpxHCmJZbXD9Z5q8Ip0n48JWn3Ui2ZPRqmc6afDhkzZ-4G7ayQ3-5quQ0HbjyCVV6YJn0KxQgKdqh9d7FaEA=w426-h240-k-no"
+},
+{
+  "title": "Lẩu Dê Cầu Lộ Quán",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "Lê Thái Tổ/37 Ngô Quyền, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2524547,
+    "lng": 105.9679853
+  },
+  "phone": "+84 931 071 168",
+  "totalScore": 4.6,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJNZ79kB4Wua2WJf9uDhj_vLZzliph9vC0ewN5aT8RpgQR5BkI-oVTeHXecXnMo3lIyDliB2hdZ7w57iYGgAj4EHEOSBsqtBZiwvZUBhGKgUqrtpNxvbqKj7K-aPyU8I7Tplsge8iHcK4=w408-h306-k-no"
+},
+{
+  "title": "Tiệm ăn Phong Ký - Ngọc Trinh",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "7W7G+QWW, Khóm tân Xuân, Tân Ngãi, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2644916,
+    "lng": 105.9273249
+  },
+  "phone": "+84 989 984 159",
+  "totalScore": 4.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi85AQLOBVCbRTZtvVaSrJnXaKNFWoEeK2NqIz8wMswuO9oa_HBqqUEYRtIDYVC1EkP_ep5qHx2kaRu8sEORb6kSBQNEQ9onnvy9xmiiiN1XhYe8IS04G9Dx5kLA1A5FecIOnDKTl5ogTq0=w408-h306-k-no"
+},
+{
+  "title": "Tàu Nhà Hàng Sông Tiền",
+  "categoryName": "Nhà hàng",
+  "address": "7X49+PHJ, Tô Thị Huỳnh, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2568416,
+    "lng": 105.9688967
+  },
+  "phone": "+84 906 214 642",
+  "totalScore": 3.9,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrTsOop2oQxSIaNclfzh4Inn2Rvu8v716k5V10teCPsAUQIx_Rj7EyxSI3JqHuypezpVOZxzXvZ__IytEwZ_ptdmOR-NkTp74N0UFxeUxt9LBZBD6N9KZKu-5ehlFPXT242g1T=w408-h306-k-no"
+},
+{
+  "title": "Nhà Hàng Thiên Tân",
+  "categoryName": "Nhà hàng",
+  "address": "56E Phạm Thái Bường, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2452975,
+    "lng": 105.9773082
+  },
+  "phone": "+84 270 3824 001",
+  "totalScore": 4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg82xk7uHExtmBBE4IHH4It0BOgmwEw-uEDJRTSnQz-D3dfvJbDpu5Vwv8IAKDqPeCR69Y_xDFyvuo6Mlwok8nVk8IFNOfLCFxgMY8Waervv-csdklbTWWFrCw6vA-1tfmjgIcC=w464-h240-k-no"
+},
+{
+  "title": "Khói Bếp",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "7W5Q+578, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.257976,
+    "lng": 105.938503
+  },
+  "phone": "+84 913 473 768",
+  "website": "https://www.facebook.com/TresChic.Life/",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhR-sRpEAnqYj_C1vZghE4vYoOXHlLZ17OYU5AqpSzbhzuPh3Xo-tbx3EPklUi7lCKRLxraunBB2G47fPZ4v6V3OoGMKvLCL_5Jyqvm-r3xTBZaVligDfWMjRQbaw7D9DOqnU11KzhZqOY=w408-h524-k-no"
+},
+{
+  "title": "Quán cơm văn phòng",
+  "categoryName": "Nhà hàng gia đình",
+  "address": "41 Đường Nguyễn Thị Minh Khai, Long Châu, Vĩnh Long 85000, Việt Nam",
+  "location": {
+    "lat": 10.2530847,
+    "lng": 105.974827
+  },
+  "phone": "",
+  "totalScore": 4.4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1XNgOheif0kcOWxG770CHbsro9miblCDMg1pJROn-l6phg6FPJsdgTRv3q-pjto4KNoYMBUSR2zuYO7C9WUPeedSbroPSGkPwlkTgMOVOoRfJkdLleSgGjsacl2TMgh1ADH_hhg=w408-h544-k-no"
+},
+{
+  "title": "Hủ tiếu Phường 9",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "36B Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2601786,
+    "lng": 105.9426728
+  },
+  "phone": "",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wga1NzdtHefzZ7KP7ED8P3JPYo9OspumqT5CIiHQ3NPyCHZcxv-1OG2830hBPQoekxPFA6swc15nq0CiIMh_JUOKzlPZtA6icO_30CSseg3YMsg5TI3JbMck9ulk3r64AfvUd3zKA=w408-h306-k-no"
+},
+{
+  "title": "Lẩu nướng Đổi Gió",
+  "categoryName": "Quán ăn nhẹ",
+  "address": "105E Tân Vĩnh, Long Châu, Vĩnh Long 00000, Việt Nam",
+  "location": {
+    "lat": 10.2615739,
+    "lng": 105.9470035
+  },
+  "phone": "",
+  "website": "https://www.facebook.com/profile.php?id=61552817619055&mibextid=ZbWKwL",
+  "totalScore": 4.4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNcwem30uisuyT-Xmdc578yaps7Ps9jeO-K9lU62f4fxd5X0JUUgcdO288hhqcZ0g3Y5DOZBehhDtTGMdDlWaRYi9pyAZ1WTaCJ-4nBwOp9V7KaevzwjSqaoqXPXv9t-kqBZJVVw=w408-h544-k-no"
+},
+{
+  "title": "Tiệm cơm Chí Thành",
+  "categoryName": "Nhà hàng gia đình",
+  "address": "64 Lê Thái Tổ, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2531567,
+    "lng": 105.9669927
+  },
+  "phone": "+84 270 3823 457",
+  "totalScore": 4.4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiLRL56ARnRsZyP3HTeKXJQorp7yHBIswiHY_SH6XfyA0sk60TNLVy8qLyrDTDYLhXkH2yDmJ54PiglGAW1pPjV2OUicDlN9u0SXckk04-BjzP7pyHvr2Q35OdtREpkrFbjONRp=w408-h240-k-no"
+},
+{
+  "title": "Bếp Mew Meww Đến Đây",
+  "categoryName": "Nhà hàng",
+  "address": "89B Nguyễn Gia Tân, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.255762,
+    "lng": 105.957288
+  },
+  "phone": "+84 788 888 061",
+  "website": "https://shopeefood.shopee.vn/u/Bkbe34t",
+  "totalScore": 3.4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whdl2QYHKkJlLVUfPi8OD3ExQ3lHhvbu5vYYu8sO_sTXu8IvzkExOxWtd5TV8r_aCGzfiB6vsxbufGOyQLIjEICVU9pujQPQIW-AGiyvN_0e_55-aRQdbqCBxEw-DwV20J5Qd0=w408-h544-k-no"
+},
+{
+  "title": "Quán nhậu Anh Em",
+  "categoryName": "Nhà hàng quán rượu dành cho người sành ăn",
+  "address": "7X33+M95, Đ. Võ Văn Kiệt, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2541861,
+    "lng": 105.9535249
+  },
+  "phone": "+84 907 184 448",
+  "totalScore": 4.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wipwp-szKYQwkGUE43qW4PlBBO4_tB9KtLl5FFQlZOA4F34NVUpHNtSnDfEJkM5ReibJLSSy-vNF7agYYs9K8A12Z0kVLRjDsesj5-IYIWs1pDcOwh0BGAMJXzkqi80e5oxf0gNxA=w408-h544-k-no"
+},
+{
+  "title": "Cơm Tấm Thảo Nguyên 2",
+  "categoryName": "Nhà hàng cơm",
+  "address": "15B Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.25908,
+    "lng": 105.9499258
+  },
+  "phone": "+84 939 015 759",
+  "totalScore": 3,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SUUMTWktShi0kEbryfRWYg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=12.59758&pitch=0&thumbfov=100"
+},
+{
+  "title": "Quán Cơm Xóm Chài",
+  "categoryName": "Nhà hàng gia đình",
+  "address": "1 Xóm Chài, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2551227,
+    "lng": 105.9633876
+  },
+  "phone": "+84 932 198 181",
+  "website": "https://onelink.vill.vn/cFhMcXUrTYSafSAb9",
+  "totalScore": 3.9,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg6xY4V9lRpZcKEujBY6qZ5dSJD7NjEI1kLl2lpEBurQexGgh7sUm4-yS3ZpypYTFaP7INumaLxelQDiTL_4o5LCtZtoV1CylmkqRKvQeSgH3oRZWuR2M5S5qdFchASklHRoXcZvJDP4t4-=w408-h408-k-no"
+},
+{
+  "title": "Quán Ốc Diễm 29K",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "51/8 Mậu Thân, Khom 2, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2418678,
+    "lng": 105.9705393
+  },
+  "phone": "+84 326 037 803",
+  "totalScore": 4.9,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgn1TP__rgfcoyWEK9W7SguUyWd_cYLSreUKhChRTPvIY48qh9a67FlzeGahbsQC5irYG8iu-0mDftw2nVMrlJ2ld4IcH5bJZyNqiQhMnc6mfgGxjrmN_ykjoDPzGkGIqPMnQYgyjflJBiz=w408-h545-k-no"
+},
+{
+  "title": "quán ốc đêm, sinh viên",
+  "categoryName": "Nhà hàng gia đình",
+  "address": "6XR8+8VF, Mậu Thân, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2408132,
+    "lng": 105.9671826
+  },
+  "phone": "",
+  "totalScore": 4,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Wr5G8aHei-MTSiraIrBJaA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=37.59358&pitch=0&thumbfov=100"
+},
+{
+  "title": "Quán Ốc Đêm 49k",
+  "categoryName": "Nhà hàng hải sản",
+  "address": "39 QL1A, Tân Ngãi, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2658036,
+    "lng": 105.9306187
+  },
+  "phone": "+84 917 474 347",
+  "totalScore": null,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjylPYbPkc7VMiLWekodmC-s5lU2SsOYEw9iN_ckpVo-mnQOcHYcGjt_CpNWRs68WrqHzzosEq0mJBKEogIf07-Yo69x0NFOHENyNRF_yKPkb4eausZvTVJ9MMr0vPOl5lJYvZT=w408-h544-k-no"
+},
+{
+  "title": "ỐC GHIỀN",
+  "categoryName": "Nhà hàng",
+  "address": "151 Mậu Thân 2, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2385476,
+    "lng": 105.9650775
+  },
+  "phone": "+84 786 399 090",
+  "totalScore": 4.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhYiNztS_9ooR7sQk6HEvK-5WpUtpgouRr4K8ky40wJjA_lnKNxokRVbr7ySWzs6d63uqB5Iein7ic_br8lOZiYW4U1NZF1RlBfzbrgmjiF-Db7RiT42ViYoIMQYUZi2JlhONdx2T-JFLIe=w408-h544-k-no"
+},
+{
+  "title": "Ốc hè phố 2",
+  "categoryName": "Nhà hàng hải sản",
+  "address": "63 Đ. Võ Văn Kiệt, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2506463,
+    "lng": 105.9575562
+  },
+  "phone": "+84 829 711 317",
+  "totalScore": 3.9,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1yqujgdiULDS-dcJtsbPvdoCFAL273EeNn6EFUhlDY40A7sq49Q91MlHyyjVGKg9aItp6oLHE1masUQFnWG4VU3Ha_AMQRzLs7AU2NtgeNhEM2JCKgCZ9fTWur7db4XN-P6Bfz4uZDhUS=w408-h544-k-no"
+},
+{
+  "title": "Ốc Nguyễn Sài Gòn 2",
+  "categoryName": "Nhà hàng",
+  "address": "6XVF+CMR, Khom 2, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.243695,
+    "lng": 105.973879
+  },
+  "phone": "+84 912 501 010",
+  "totalScore": 4.4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7CC68NmF8xVseoF459cB-kl0ZH6Puq3Ga-9W2oe86EQHTRkKduM3WPkA2hy2BiTpGF_9qx6suHAhdGy40Jb7R3n_2lmLPP-Usb4V_y2DuxoE1MQA1NODNKRufJu9208DPMtY=w408-h306-k-no"
+},
+{
+  "title": "Ốc Đảo Xưa",
+  "categoryName": "Quán bar",
+  "address": "6 Ngô Quyền, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2519185,
+    "lng": 105.9675467
+  },
+  "phone": "+84 948 887 175",
+  "totalScore": 5,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=W68IrZkZpdmBkWpy0wo7fQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=347.9326&pitch=0&thumbfov=100"
+},
+{
+  "title": "Ohi (Quán Nướng)",
+  "categoryName": "Nhà hàng",
+  "address": "11/16e Vườn Ổi, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2451622,
+    "lng": 105.9683393
+  },
+  "phone": "+84 926 164 164",
+  "totalScore": 4.6,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIqmbituuGfHMa94P3daqQ_yfDi6y8s3_hu_h8vPOxhqzonawpe9mA16YJSr4FpmAzNmVqdwepcZmbmJCJjXBNQmfhtLfC21VVJXAwtDHiGYyvOf5LDquU1xAq08wWjEmx6FwhwxlH8mlj=w408-h544-k-no"
+},
+{
+  "title": "Điểm Tâm Sáng Sáu Đẹp",
+  "categoryName": "Khu ăn uống",
+  "address": "6WXQ+3J8, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2476625,
+    "lng": 105.9390781
+  },
+  "phone": "+84 393 400 750",
+  "totalScore": null,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NxvYhP0E0MtjVc14rHP6EA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=96.87367&pitch=0&thumbfov=100"
+},
+{
+  "title": "Quán Bà Tám",
+  "categoryName": "Nhà hàng Việt Nam",
+  "address": "268 Nguyễn Văn Thiệt, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2421885,
+    "lng": 105.9736681
+  },
+  "phone": "+84 907 429 264",
+  "website": "https://www.facebook.com/quanbatamdacsanmientrung/",
+  "totalScore": 4.1,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgh1Jvldvqn_Ysyu7BqWLu_YPV4Cg_-Ef_CcMABWV0JaKPGNDgg8AINWv8l2t1sIbsxGzeR8lQgvi3sssnGQwEDXdJQIe9hNcKCmYm7mUcsbBwkxbNCXomfDiQtqaF5R7-oe2uBf7AbgdbA=w408-h306-k-no"
+},
+{
+  "title": "Cơm Trưa Điểm tâm Ngân Yến 306",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "Đối diện Chi Nhánh đăng kiểm xe cơ giới số 64 - 01VVĩnh Long, Đường Đinh Tiên Hoàng, phường, Tân Hạnh, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2397915,
+    "lng": 105.9562766
+  },
+  "phone": "+84 704 827 998",
+  "totalScore": 4.9,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgmQhijfr9k6la7ynThIczu_4sBKaaTpJo2e-DqPXK6rMSyJPNjmMmV8ZAyrMnG71eIHYQ2zRDI50YY95_qzU8RlHfZA-eTtW0FH9hweKWUWt8bsBszYdGfLwSHUgxlgzpCsXM5kg=w408-h455-k-no"
+},
+{
+  "title": "Trà sữa Ấm",
+  "categoryName": "Quán cà phê",
+  "address": "2a Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2584905,
+    "lng": 105.9523967
+  },
+  "phone": "+84 783 973 778",
+  "website": "https://www.facebook.com/share/1DaUCRrD5R/?mibextid=wwXIfr",
+  "totalScore": 4.6,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiWJSRRqtQAqrM4326oSJADvFcZPQzFEdmseH92XTPiyunysx3k7N4nyPo8O1QRJrXQwdqbBmpPybWQyiSMa_ByPZEnrgU__ehq9eBm-a1Tv1cPEBwV5truKdXpduYBJfUaarlB5L12z8Y_=w408-h544-k-no"
+},
+{
+  "title": "Kimbap Bếp Nhà My",
+  "categoryName": "Nhà hàng Hàn Quốc",
+  "address": "12 Mười Chín Tháng Tám, Long Châu, Vĩnh Long 85000, Việt Nam",
+  "location": {
+    "lat": 10.2524414,
+    "lng": 105.9707014
+  },
+  "phone": "+84 979 090 947",
+  "totalScore": 4.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj7bHAJkub-DP7lOm05P1YU62oCiiRgdpFUH6s4ZAXOI2WNjHdhXahAc-8qm7mGsnjWfVQYsZj-mlP1x64fT9MOAdZyzUVTvShXh0l-r5Dy2mWKzSl1yWMKQrDyCZWi95eocyRJtw=w408-h544-k-no"
+},
+{
+  "title": "Bò né 3 Tâm",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "158D Nguyễn Huệ, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2446492,
+    "lng": 105.958684
+  },
+  "phone": "+84 945 068 690",
+  "website": "https://www.facebook.com/quan3tam/",
+  "totalScore": 4.6,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSTDsRvP9u2faFzeQ4LmbsOFpCT-4qRKbud2RnKhfZsyMG-7pxhWXpPTXPCJuRSMG8SszKvdOfbIVKO-HOZ6RisPl6gA9Mg2kx6ig1-01qzgK0XHt4i5_OpnHbAYGe5bAHoGjq=w408-h306-k-no"
+},
+{
+  "title": "Dookki Coopmart Vĩnh Long 두끼 빈롱 2",
+  "categoryName": "Nhà hàng Hàn Quốc",
+  "address": "26 Đ. 3 Tháng 2, Long Châu, Vĩnh Long 890000, Việt Nam",
+  "location": {
+    "lat": 10.2549765,
+    "lng": 105.9707519
+  },
+  "phone": "",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj62aLLWteSMpRb8g3PGPFpREuaxUEyFnaoXpA3wDCEtc7lH__3vtV8X4ST8G7USyFaMKtN7us4NF9tuGI_KgbkBvrHMA1CpVCW2C7PbgKlmtC9Do6h09SHgTv8UZF7ap0d27-sfySsSWev=w408-h306-k-no"
+},
+{
+  "title": "Quán chay Âu Lạc",
+  "categoryName": "Nhà hàng cho người ăn chay",
+  "address": "35 Trần Văn Ơn, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2541149,
+    "lng": 105.9691033
+  },
+  "phone": "",
+  "totalScore": 4.4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2TUrod5e9NOxROMER7wo3rQh5tnPafUB9HlAjyzxkTf_4MlOxQUadAu63hhp9gime-mBEuW_1qPduZy-mYhsdHDeks0CsYGkch_7ELlnoC26cCXiCz8cFGU_NlAawEau1zxmbC0LacLzD=w408-h544-k-no"
+},
+{
+  "title": "Thôn 64 Matcha & Coffee lab",
+  "categoryName": "Quán cà phê",
+  "address": "41/7A Đ. Võ Văn Kiệt, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2523791,
+    "lng": 105.9550203
+  },
+  "phone": "+84 399 437 453",
+  "totalScore": 4.1,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjojNjD6rgPR_mtxuL3LyW8Rc3eNrPNaVxie9gXmA8kw9cQs9JBdfRKBl7XiAj1Cy-eik4jLdTLmTI_gRpgNicijgmztlvN642Kbp9wuGyMMhfAssXypX1ZR-a4riTGKSoHEQuKioAlYFX-=w408-h408-k-no"
+},
+{
+  "title": "Bò Né 3 Ngon",
+  "categoryName": "Nhà hàng",
+  "address": "64 Trưng Nữ Vương, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2536116,
+    "lng": 105.9710209
+  },
+  "phone": "",
+  "totalScore": 4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgs1gUETuw-Is2EzBaCn_94OPu4FUgIZrh9Rdhqpn8wwHAiZOMn30T3Z1dXga6eYe_VznyganpdS9U6OtTY7Ov03RGFn4WlhU71EL3o8lLzA2RcYFm3i6yvFXUN6HRpxr2Hvo-4=w408-h408-k-no"
+},
+{
+  "title": "Điểm Tâm Sáng Ngọc Nguyễn",
+  "categoryName": "Nhà hàng chuyên phục vụ bữa sáng",
+  "address": "Tân Hạnh, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2412778,
+    "lng": 105.9511843
+  },
+  "phone": "",
+  "totalScore": null,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=835Ht65XwfQO0VP7YPl8rQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=203.62292&pitch=0&thumbfov=100"
+},
+{
+  "title": "Quán Thuận Phúc - Chi nhánh Vĩnh Long",
+  "categoryName": "Nhà hàng",
+  "address": "135 Phạm Thái Bường, Phước Hậu, Vĩnh Long 85000, Việt Nam",
+  "location": {
+    "lat": 10.2429915,
+    "lng": 105.9794323
+  },
+  "phone": "+84 939 099 878",
+  "totalScore": 4.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi48Yn_WOpInNxXZ4uLRuNeLt4J9i9yMFXF2rLMukUk9b1XzLXDXQJe64DBfcLZvTBr9fVZCBA-L3KssefYVVX9HijYbhM4IKdTRLukkEO0z4CmreZgYNzjm8ayp-fzsLjfM8XZ2UxA66FA=w408-h544-k-no"
+},
+{
+  "title": "Cơm Tấm Cô Tuyết Vĩnh Long",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "1/15, Lý Thường Kiệt, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2543229,
+    "lng": 105.9752668
+  },
+  "phone": "+84 270 3827 565",
+  "website": "https://www.facebook.com/comtamcotuyet/",
+  "totalScore": 4.5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whm6kS-sarhjXrgIXX3MfHNY0E3CLy63ZZaZ_rzG2ICwsVLF48mP9Yp3XbmHslMpfgwX6-FRbeqAz_xS-LwhDeJ6vr3_uMW5huVj872xNqwuHBvNCwx2VGKNSs6t7sEhOIe_Zsi=w408-h451-k-no"
+},
+{
+  "title": "Hủ tíu Mực Thịt bằm Miền Tây",
+  "categoryName": "Nhà hàng chuyên phục vụ bữa sáng",
+  "address": "43/6D Nguyễn Văn Thiệt, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2443616,
+    "lng": 105.9765338
+  },
+  "phone": "",
+  "totalScore": 4.5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXas3lTUE2bIA78UvAdfL2oHLIe614brbflduGNKl-go1GSKTlgFLpO7LtJxn-iWCW3Sl6KDZ7W86FXvezvC7JnSUUJR8GO7g8VDcRsEr3n5myUChprqMAM-f7P1vq-4ELcvF-rA=w408-h306-k-no"
+},
+{
+  "title": "Đại Bổ Quán",
+  "categoryName": "Nhà hàng",
+  "address": "Đ. Võ Văn Kiệt, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2475466,
+    "lng": 105.9674582
+  },
+  "phone": "+84 978 989 386",
+  "totalScore": 4.6,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQVcuKq9rxg3p59tLSMWtd4KWGDWXLk9hR2qlwWS5IZ1ueqYCmrnBEhR08pTOWJeBtlT5KkgGamtUhAV9cb4J0r83jNslmBsLuUhoCGipFfKQwwiq1XdoG6vxNBdg8f0-25X7w=w408-h306-k-no"
+},
+{
+  "title": "Bún Bò Huế 259",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "2E Đ. Võ Văn Kiệt, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2533146,
+    "lng": 105.9528378
+  },
+  "phone": "+84 908 067 890",
+  "totalScore": 4.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEjLfnjrvtJO_GRC3WL88pMNjlCHiBXRalEGq324vgKMZ3sfkKQ9M_BaSjbMvRVN-pvBNvh07EugvFy1yV1G5DKa95iMWteFWi1xwoT-li2n6NFqDrK7easxE0kefr79pfKvs2Xu9nJdgT=w408-h544-k-no"
+},
+{
+  "title": "45 Sủi cảo - Cháo lòng - Hủ tiếu (45 nguyễn thái học)",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "45 Nguyễn Thái Học, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2496536,
+    "lng": 105.9726871
+  },
+  "phone": "+84 834 002 772",
+  "totalScore": 4.4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgv3Ba65DufCyFVu_yFvNGTeXiPcJ9tUwM4r_H8bum_kaF9dGDE4COZoWe2rORCi6EDO-AEaqk8D8hq7-1Pjpdj0DgIisMJoJ9K2cGQwX53tDkNTIBnUCWX461rsr0y38WTn0qbSA=w408-h306-k-no"
+},
+{
+  "title": "Tiệm đồ chiên & ăn vặt 10plus",
+  "categoryName": "Quán cà phê",
+  "address": "1 Xóm Chài, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2547715,
+    "lng": 105.9633341
+  },
+  "phone": "+84 762 222 264",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5NvbUrt9qEwurANNr4zkiWfgF8QVd4NYK1GMZqTxqzkvFbm_2_dM2mDvvSRSXqn_XauBd5UfiefHLtGoPsd0ZrPLrpELa7gZezLHavJvn_qAeMfQEurEJz6IN-t6mMKKa-kfBBHFXIX0=w488-h240-k-no"
+},
+{
+  "title": "Tiệm ăn vặt HenHen",
+  "categoryName": "Cửa hàng bán đồ ăn nấu sẵn",
+  "address": "Bở Kè, Gần phà, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2568702,
+    "lng": 105.9638561
+  },
+  "phone": "+84 346 650 006",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WirM-pYFu86yGz9vx1Sulhc2CXkAzFbCypNO7YlZ-Y3YVGLRy1xsjUwazhukNL9xDIUBSVA86DZtVwsw-yg7HdvSTUkX6ynjRVs5F0HMYF-LEtlBw99KYoncENAneg-pb2PEbBYsgBMST1X=w408-h306-k-no"
+},
+{
+  "title": "Ăn Vặt Miền Tây",
+  "categoryName": "Cửa hàng tiện lợi",
+  "address": "50 Trưng Nữ Vương, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2543542,
+    "lng": 105.9704999
+  },
+  "phone": "+84 964 625 209",
+  "website": "https://www.facebook.com/profile.php?id=61590180070737",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjrz07l_mTZqsUqoXVX28NaYLA98NvUgk5Tu6VFTOQjFcYSKQQaoQ5yuGUcPQ2junSr7EZmQnQUzU5iM53RjfZwJXKkbtiMbXEa1Q0JMdEI6cLfAdWRSsr89Rvz9lsX-QMTIJPTYB2iV2mI=w408-h306-k-no"
+},
+{
+  "title": "Ăn vặt hannie",
+  "categoryName": "Nhà hàng",
+  "address": "88tân vĩnh/88 tân vĩnh, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2619255,
+    "lng": 105.9446352
+  },
+  "phone": "+84 976 127 159",
+  "totalScore": 4.5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiBqWbzI1rF9qUSCICOcDT1zsuuQ0X6cFvMhdyNMZgn6l9mgD9CGqbzILYgb-wnbIFxIbLE_gWc3d3k6y5Cs14F2JOgzpNGcgwqzYtql6yOuE3AOqIiftmw3WRSOgixehWIDyTn=w408-h408-k-no"
+},
+{
+  "title": "Ăn vặt Út Ngân",
+  "categoryName": "Quán cà phê",
+  "address": "Công Viên Đài Truyền Hình, 15, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2447848,
+    "lng": 105.9729295
+  },
+  "phone": "",
+  "totalScore": 4.9,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhgNWluhyMTiUiGpTQglFMaSGo5NhlzfQvcyXg8beGJgZVdusdPpu9Y5IHnIRGf21eYOvaxYICbHmdfQ-l6ndqF-9raXu09cDDrE6G_4ef8lvUDYFM2pWmAraJCcaORrF0NzraXAnIKlsI=w408-h408-k-no"
+},
+{
+  "title": "Nguyên Liệu Cô Phượng Vĩnh Long ( Pha Chế -Bánh Tráng Trộn - Ăn Vặt )",
+  "categoryName": "Cung cấp sản xuất thực phẩm",
+  "address": "Chi Lăng, khu A, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2569814,
+    "lng": 105.9729201
+  },
+  "phone": "+84 348 459 793",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WieiOKUBHLJ5Gb05M2MP6FlzbTlOXnJKmAz27ewcoO4ZnbpU1hGca_Hexp5RoLSTfgGG4EQvsUvLQbxeKssPFBM_idYRDqCkq9KvUiYaMGdtBDw3hYssQIf7j_lB2b_Ryk8zTtv5BOCfy0o=w408-h296-k-no"
+},
+{
+  "title": "AP - Ăn vặt đường phố",
+  "categoryName": "Quán cà phê",
+  "address": "7X3G+PP7, Cầu Thiềng Đức, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2542784,
+    "lng": 105.9767842
+  },
+  "phone": "",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjyCLCjxGwWzqnd7u5-FNdjwADl8JG6QWG-wUMOcOXIVhvgnddAaGAp1KjtuWjFWQWVR-YCoRUtnmBUeLRnBPR76lvDDoPPNp2eMon4mBTrQWWkVo21DvKg1fFX3emyWwDOoJY_nz5Kp26B=w408-h544-k-no"
+},
+{
+  "title": "Coffee ăn vặt Anh Vũ",
+  "categoryName": "Quán ăn nhẹ",
+  "address": "163B Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2589825,
+    "lng": 105.9482934
+  },
+  "phone": "",
+  "totalScore": null,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wizk-oVtFQ6Rwz8bMsvEQE8CY8GShPq_94aS7n4WLvo-_jMFMCzttMyoiErTBlMx3-9N-WUydeQLvCit3nNvOfMzjRixrUaNhkTofbizRjby2H4TcMrwbBTM7-yWzDPzOCtLOr9SNbJ4aUt=w408-h277-k-no"
+},
+{
+  "title": "Ăn vặt Min Min",
+  "categoryName": "Khu ăn uống",
+  "address": "31/12u, Khom 2, Phước Hậu, Vĩnh Long 890000, Việt Nam",
+  "location": {
+    "lat": 10.2450892,
+    "lng": 105.969463
+  },
+  "phone": "+84 984 831 200",
+  "website": "https://www.facebook.com/profile.php?id=100055449949680&mibextid=ZbWKwL",
+  "totalScore": 4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgBu7boPt-TuqHGBmBIgm6Adr42ymCp-PsUyZpqa6PIBDYBI9bOnfO5In9SNwPWZVXAG2VtYaZx4_uoph6YaaPlh9dUOm88Nock7JdScALb6SjJ61yfHNCaujsPTDY6fxHuRrOUluHQbEJ1=w408-h342-k-no"
+},
+{
+  "title": "Quán ăn vặt Hunni68",
+  "categoryName": "Quán cà phê",
+  "address": "1 Xóm Chài, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2550657,
+    "lng": 105.9633937
+  },
+  "phone": "",
+  "totalScore": null,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SbxH1PsvOjR_jIvS2Rp04g&cb_client=search.gws-prod.grass&w=408&h=240&yaw=312.3321&pitch=0&thumbfov=100"
+},
+{
+  "title": "Ăn vặt & Chả lụi Bạch Tuyết",
+  "categoryName": "Nhà hàng món nướng",
+  "address": "130 Nguyễn Huệ, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2464997,
+    "lng": 105.9590629
+  },
+  "phone": "",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi2RTRYhse31-8i47XL4u-tB5TJINzSPBxB5WCaXHxrvlLd8eTwEpa2azPF7IQtuaz4GnTBBZ4BqPLGVrouKM6cM8Wi5Z8CgtGuc6b9BCaz2gt5RQY_TL-5JE5UtfqDGqxqz92dXr3cM14=w408-h544-k-no"
+},
+{
+  "title": "Ăn Vặt Cô Diêng",
+  "categoryName": "Khu ăn uống",
+  "address": "100/57/8, Tôn Đức Thắng, khóm 2, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2368373,
+    "lng": 105.9772355
+  },
+  "phone": "+84 968 600 199",
+  "website": "https://www.facebook.com/Dangkieuduyen080392",
+  "totalScore": 4.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg44fQ3adUe7nzc6w60ng97X0TVWGrp34BHO1mzvfFiotdkx449Q-7kdrQNxBmEluWKveDiYx0vs42_dcie3HE8Z0WzqzdZZgGB94biRb4-J1AoKv5vwiNraRMY0rlIAylGjPI=w408-h289-k-no"
+},
+{
+  "title": "Ăn Vặt Nhà Muối",
+  "categoryName": "Quán mì",
+  "address": "52 Trần Đại Nghĩa, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2476364,
+    "lng": 105.9781097
+  },
+  "phone": "+84 396 900 835",
+  "totalScore": 5,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Y1na3V4eSEepHClpS6IQxg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=212.5632&pitch=0&thumbfov=100"
+},
+{
+  "title": "Ăn Vặt Dương Yumi",
+  "categoryName": "Tiệm bánh",
+  "address": "77 Đ. Phó Cơ Điều, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2351636,
+    "lng": 105.965326
+  },
+  "phone": "+84 907 626 322",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgyRDXka1hYciB7B6sOCifQ36tpLTyy807z8Stxrs3TDClv3-Wnq9QX2wtAYLVtSBX49OD45R-yY5wrd8DwmdnworgJ0EOl0J_hohVYX7VgRnJMXKgQj0iBmtQQ8QtZnbZJ91DIERVEkdZV=w408-h544-k-no"
+},
+{
+  "title": "Ăn Vặt Emmy",
+  "categoryName": "Nhà hàng",
+  "address": "201 Trần Đại Nghĩa, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2389889,
+    "lng": 105.984577
+  },
+  "phone": "+84 828 246 664",
+  "website": "https://www.facebook.com/share/1QMJHMpiem/?mibextid=wwXIfr",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgiSx567W1s4beHpFArMG9Wi22WvBIkoYSOOhGzjg5iSCYQVPEZ8G35KQuX2ZALH3DwJ-dyHnXy7Fxq9AvW8GykmSZKXi3GwvLGLymxyhxwHtedg7waWtosqG5cjFkiYKSYJIpMWAGLdBjh=w408-h306-k-no"
+},
+{
+  "title": "Bánh tráng Tóp Mỡ Rim",
+  "categoryName": "Tiệm bánh",
+  "address": "122 Nguyễn Huệ, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2541365,
+    "lng": 105.9627938
+  },
+  "phone": "",
+  "totalScore": 4.5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WipEqeyF3I6jwRK4om-Tt5aQpTAQoxQgQbfFnLy1vTFnbkuzVCfBILFRsDDbWedBSM03mSX_-fEe99Qwa1fzTh5yTky2TSf_zOhOor3R1jqix_fck4lPgWZWeGlop94odoaxEEQ=w408-h544-k-no"
+},
+{
+  "title": "Quảng Trường Thành Phố Vĩnh Long",
+  "categoryName": "Công viên",
+  "address": "7X49+PP4, Tô Thị Huỳnh, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2567581,
+    "lng": 105.9693317
+  },
+  "phone": "+84 961 542 077",
+  "totalScore": 4.5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_xtbdTPIEhOugW4eXAznPq7Xu5EirLOtKQ1XYRl_FuOuTJw6IukjBumSprpzS9xJqRaTzmXRGHgzuWD6WbeMr-tVkfE5uGvBhuMixhpfj4bQ7PtKdBdpHXH3Kavy7knyaL7JLWcli9MAz=w426-h240-k-no"
+},
+{
+  "title": "Ăn vặt 177",
+  "categoryName": "Quán cà phê",
+  "address": "140 Đường 8 Tháng 3, Thanh Đức, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2489497,
+    "lng": 105.9820014
+  },
+  "phone": "",
+  "totalScore": 5,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rELcXwBx_OICURxxnL_zqA&cb_client=search.gws-prod.grass&w=408&h=240&yaw=223.40422&pitch=0&thumbfov=100"
+},
+{
+  "title": "CHA-CHING • Trà Sữa Đài Loan",
+  "categoryName": "Quán cà phê",
+  "address": "39 Nguyễn Huệ, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2534259,
+    "lng": 105.9628642
+  },
+  "phone": "+84 396 297 808",
+  "totalScore": 4.9,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg6l7IoJ6Zsy66kAdLtpDEpHIc5sBGJ4UUOJyCcQmD4RtAAa79o7oD0kT3PZg8yMEOj73RR0Tkq9BidJ9_dJji51OGzndW5CjRn8nDELiFaUvSyUFxiVep-yaHsdKHsJz0xFRUiHB3EAqA=w408-h544-k-no"
+},
+{
+  "title": "Trà Sữa Nathai - Đậm Vị Chuẩn Thái",
+  "categoryName": "Trà trân châu",
+  "address": "43 Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.255366,
+    "lng": 105.9620055
+  },
+  "phone": "+84 939 212 881",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg5ss6XLkhM8MLgq4FVf82aDWnWW4ONCD6y3LL8p1Vf2UIWeKWdCP1pFnmXkbFbdZXLRee-GjiN5eICMVTEIFdAnC9E5Pxq85EuJNdS8rMUm9ps5SvfuVjXSK-3nxONrMQFF6ugXVBOCaE4=w408-h544-k-no"
+},
+{
+  "title": "Tiệm trà và cà phê Layla",
+  "categoryName": "Quán cà phê",
+  "address": "25 Lý Tự Trọng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2535628,
+    "lng": 105.9678647
+  },
+  "phone": "+84 377 192 025",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhCFHCQiJI5r1Dz1bMDASrRIFecZLpmNEIZc2TMeGED8PlpA7Pd1djDE7KlNyMsSKmYHhP7cYEORwW7vKBVI3RXpGOgPRTGwApyNuILQVpVBjIqntPrxd4K5lHcCkr7bKwgVkhd3SRbarDS=w408-h656-k-no"
+},
+{
+  "title": "Hồng Trà Ngô Gia H174",
+  "categoryName": "Trà trân châu",
+  "address": "21 Nguyễn Huệ, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.253751,
+    "lng": 105.9629061
+  },
+  "phone": "+84 343 480 546",
+  "website": "https://wujiateavn.com/",
+  "totalScore": 4.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wia_dh_R-YjVYa3XZiFXGWUH798jb6t0Uo-Lfll0IZS9uGwvVTPNVU4bgj6af1vYjj3swgTnBGiErDP7Vs9_aM6Xn8OdLE_mYT7Pm-m6hcYFYr9QwZWmLRi8sT5SPwT2vcYq6vr9SFPTQya=w408-h544-k-no"
+},
+{
+  "title": "Là Lá Trà & Cà Phê",
+  "categoryName": "Quán cà phê",
+  "address": "11b Lý Tự Trọng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2530649,
+    "lng": 105.9681377
+  },
+  "phone": "+84 345 996 464",
+  "website": "https://www.facebook.com/share/1Ed4gav5SK/?mibextid=wwXIfr",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiVSS36wpvJFtFLwe7tgsCfUBCW4Vg-eQO0A79vLPQSyxYQNI4BeXJPilJsyK7eEZeynF5Z-synMhqDXjC28LkeO3m7dBA5cqruz1xJ1uXBAaxgArEz0hBJmVJVtHC1hrcMdgOj5mktetYo=w408-h408-k-no"
+},
+{
+  "title": "Be House Coffee & Tea - Trà sữa pha máy đậm vị",
+  "categoryName": "Quán cà phê",
+  "address": "14 Lê Thái Tổ, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2525784,
+    "lng": 105.9682219
+  },
+  "phone": "+84 764 366 866",
+  "totalScore": 4.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi0r4adDLvFNNDj5mrC6M89Tu-lOP6etIbbtA7_03h7mWy_y4ibu-Gsll7ChOfta0m98cQ63AOCPTgQdm9XtbZsIZ8Fanvtk7Ml92-3up92XbR7PcHSPdnF9XMbv4aFbYmWOWpbWw=w408-h544-k-no"
+},
+{
+  "title": "Trà Sữa SKY",
+  "categoryName": "Quán cà phê",
+  "address": "6 Đ. Võ Văn Kiệt, Long Châu, Vĩnh Long 85000, Việt Nam",
+  "location": {
+    "lat": 10.2507585,
+    "lng": 105.9586614
+  },
+  "phone": "+84 907 516 574",
+  "totalScore": 4.4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOw1MbZikbvACFpaRejWxQj9OtFcGDcuywhZmjd3jG3ivTVGXE6NQhxJpmPkLfZfFIMgIZ9NmTzBHIp7kQi8qKV0N0Hf_8aoewoC0HoELgBTxd4uW1aJZFuTqCkrl058Wm2FNZJRuXmV5S=w408-h544-k-no"
+},
+{
+  "title": "TRÀ SỮA ZEZE (PHẠM HÙNG)",
+  "categoryName": "Quán cà phê",
+  "address": "230, 2b Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2592018,
+    "lng": 105.9489563
+  },
+  "phone": "+84 936 283 060",
+  "totalScore": 4.3,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZrX-TT0OTcLHvluohMpZbQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=346.18433&pitch=0&thumbfov=100"
+},
+{
+  "title": "Trà Sữa LENCHA",
+  "categoryName": "Quán cà phê",
+  "address": "168/6 Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2580516,
+    "lng": 105.9553262
+  },
+  "phone": "+84 898 096 767",
+  "website": "https://www.facebook.com/profile.php?id=61564549180023&mibextid=LQQJ4d",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhC_oV-1yHmcWNI26vXVJkdYM9XsAqUh10fwtO6hOXGIGIiuX2uc3rRbIYw0em6VTftaJZwFTtpe-YXZWl7srRIzB7O8t_RXINRoHiaIHb5lSZnTv-9UJei5Xk24aH1ULRH-jUBYQ=w408-h528-k-no"
+},
+{
+  "title": "trà sữa hem?",
+  "categoryName": "Quán cà phê",
+  "address": "76 Đường Nguyễn Thị Minh Khai, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.252081,
+    "lng": 105.9732444
+  },
+  "phone": "+84 788 358 727",
+  "totalScore": 4.9,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjK0exWz8ICk94tck4LaRTIGX88d7760UddCLZgYJ7X3M3bp9WonOCSnZav6R3s_slF5Dqok3j5jDW_Ki08r831x0iXzjeZc_3JPqvxzY3bUEzJnF38k8OrEva1gdGLheTYKURS08kti0ru=w408-h882-k-no"
+},
+{
+  "title": "Trà sữa Thu Cúc",
+  "categoryName": "Trà trân châu",
+  "address": "7X38+H5W, 25 Lưu Văn Liệt, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2539875,
+    "lng": 105.9654531
+  },
+  "phone": "+84 270 3830 365",
+  "totalScore": 4.6,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSul-iywBqq4OC_vxZma46HBjn1X7ctbnTfsnoidjJR7aIwv5hahBwVsY37keF5cOd1KA02tJYhaAku3CULGx1JS8OilhVdQm542UZ-Ql1KyF5hV91KkPJpDFtygJC4Ee6gxIlv5Dk_cII=w408-h544-k-no"
+},
+{
+  "title": "TRÀ SỮA ZEZE (NGUYỄN HUỆ)",
+  "categoryName": "Quán cà phê",
+  "address": "67a Nguyễn Huệ, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.252861,
+    "lng": 105.9626262
+  },
+  "phone": "+84 931 883 060",
+  "totalScore": 2.6,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wga5C9bbA7PjqV01EzUJspu12ecYhSXW-toxFHV6xS4XURjwBuS8BJGZXJsBWi3GLbo7Ara1t9wbq90hNNTXAVX6k0d8un72FBJNCnZWGIObhphM7UFJdmfOMOewHEfkUVYWr64WPKU7q3_=w408-h725-k-no"
+},
+{
+  "title": "Ru-Tơ Coffee & Milk Tea",
+  "categoryName": "Trà trân châu",
+  "address": "2a Phạm Hùng, Long Châu, Vĩnh Long 12345, Việt Nam",
+  "location": {
+    "lat": 10.2603656,
+    "lng": 105.9417861
+  },
+  "phone": "+84 342 862 445",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WinL4iF96Qkg1-43cI83hjyF7iZ2jENAGPwK5tAZp45Mi-i0hsp141T235Etm1Ifxb3baMJsRdOZW2wJgWGyxa1QodKvqd7etiW5t1diRJOhK79uARMwWh1dO0WpPGWzr5f7jNLRFQ5-BHL=w408-h408-k-no"
+},
+{
+  "title": "Lai Coffee & Tea",
+  "categoryName": "Quán cà phê",
+  "address": "23 Tô Thị Huỳnh, Long Châu, Vĩnh Long 85000, Việt Nam",
+  "location": {
+    "lat": 10.2561876,
+    "lng": 105.9683009
+  },
+  "phone": "+84 389 646 493",
+  "website": "https://www.tiktok.com/@acousticlaivl",
+  "totalScore": 4.4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-DPWqqb8NvF4VFS736Wzpi4T7Jwb6-CJF8R3XQGSbLlfGwQ93jbR1D7BfXP47uc5utU_fakwMHzTGVSKaSML9iOrYQbFLsQRY4czgvqSH75bdEars3pQ2RlMbGvf1tXpPjmmugWmUE3Ff=w408-h544-k-no"
+},
+{
+  "title": "BINGO - Trà sữa & Mì cay khô",
+  "categoryName": "Quán cà phê",
+  "address": "1/a12, 1 Lưu Văn Liệt, Long Châu, Vĩnh Long 85110, Việt Nam",
+  "location": {
+    "lat": 10.2547202,
+    "lng": 105.9664763
+  },
+  "phone": "+84 933 599 500",
+  "website": "https://facebook.com/bingotrasuasanthuong",
+  "totalScore": 3.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJDL9IQSwkfaSefYML_vXxEng_FFzj2ExYDOveLnPJaz-8xfzzw6QYpb--2k1AFJHZV2J55v_ac374_pYXHYl2LImkIMwW33tJHvQ_g_5hhDOr_lapUuVhb7Z0MOlEmD9IkPzvLLSd_NE=w408-h544-k-no"
+},
+{
+  "title": "Trà Sữa Olala 2",
+  "categoryName": "Tiệm bánh",
+  "address": "87 Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2598639,
+    "lng": 105.9439239
+  },
+  "phone": "",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgf3nfFWNPrlGnZ_LV1Rl8U-FtK19q66lKrQB2ml6yA0VixwZIcCi5ho89yMGZLS22OL5IUX0CJv0-Z0QtgF5rYj-sZsWPWrdRFMDOBaBz5iKu76QvVXViKsuOryX1DAi1-3CLK=w408-h544-k-no"
+},
+{
+  "title": "Trà sữa SanThai - Đậm vị chuẩn Thái - Trưng Nữ Vương - Vĩnh Long",
+  "categoryName": "Trà trân châu",
+  "address": "65 Trưng Nữ Vương, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2538515,
+    "lng": 105.9712747
+  },
+  "phone": "+84 939 071 869",
+  "totalScore": 3.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgB8q2y2VPj1zT1a-QC9j0s2uD3hrorxsKp1j4_bxzsM1Fc0KmgzglxKWwP91G2ITX7w8YsVnaPMwV0Oy-Qqi1HdPlpE44ynBttbeMIOz7a6r7IwkW3Qozvf8St8USoFAAFRo6aRg=w408-h408-k-no"
+},
+{
+  "title": "Trà sữa Tý",
+  "categoryName": "Quán cà phê",
+  "address": "137 Đường Nguyễn Thị Minh Khai, Vĩnh Long, 85118, Việt Nam",
+  "location": {
+    "lat": 10.2507682,
+    "lng": 105.9718467
+  },
+  "phone": "+84 343 360 560",
+  "totalScore": 4.5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WijqzRhO0qXfxRFH9T_DVBZkwYQMjj32kN65WGSkLY4fHhOQdQ9Ejx8bgxercg5PZ_uqdLdZ-eQLqUqT_NtNqWJKzfR_rKvFpx1sq7Oar07ZszkjWBdr3bmBXjHLqqH7ZqgDyXObYerNH_l=w408-h543-k-no"
+},
+{
+  "title": "OLIVE CAFE",
+  "categoryName": "Quán cà phê",
+  "address": "1 Lý Tự Trọng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.25267,
+    "lng": 105.9683884
+  },
+  "phone": "",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbZ-QFjptAonyqduz8uaagl-l57BbLf2V4YTUof9QEo7QZ54lhwNtHQDAiJcEeov-b-RdbYd8EPee-ULuocltSbJvK2aeZtEr8qLbhOcdPJ_uPKscDUG5XMpgOfuZDgx9l8OzrfmCPo2PW=w426-h240-k-no"
+},
+{
+  "title": "Tiệm Cafe Ba Xê",
+  "categoryName": "Quán cà phê",
+  "address": "15 Xóm Chài, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2552687,
+    "lng": 105.9634487
+  },
+  "phone": "",
+  "totalScore": 4.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXwrCXj_OGhh2joej4PJhfsQi9-hA4KHpzFq66n298wGjdMIe02Sg6paBbwHZTdOD1UIbDEInXAWShjEjFjSKzkCllv3_eNl5u32JOnZlmNscmxCcdOuojpI4adyAZJqM-Lm0dGdvZ3iM=w408-h306-k-no"
+},
+{
+  "title": "Café Lê Vy",
+  "categoryName": "Quán cà phê",
+  "address": "79e Đ. Võ Văn Kiệt, Khóm 3, Long Châu, Vĩnh Long 85100, Việt Nam",
+  "location": {
+    "lat": 10.2528551,
+    "lng": 105.9526609
+  },
+  "phone": "+84 973 333 119",
+  "totalScore": 4.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wig5Eg3gD8jX1NwK7E9laos7D4ILrrEXDjN2j3-bS4Q3GNdAqRKzuQjAzAkXnmKk9Dfk8nB3Kq6A1R5V-KTjPwSxbXvMpKQpoWHEPFTJkilrZtx3gY1mNwzFfb7MYyQwL3dOkNTmlk3R5k8=w408-h306-k-no"
+},
+{
+  "title": "Càphê Bon Bến Tàu",
+  "categoryName": "Quán cà phê",
+  "address": "3B Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2582305,
+    "lng": 105.9583467
+  },
+  "phone": "+84 907 970 115",
+  "totalScore": 4.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi2q1omWq9p3XGpKr9ghJABmD1Ho4Mv7r485sX0HVQIl_qp-jun7TuCzVua04-doJ9u0uH0WlXZvtMAv3eUG6nZuvqETdNfiUVKpJwpdgX-qGSy7CHp0MmzStKIDnMOfdbfdFSE=w426-h240-k-no"
+},
+{
+  "title": "Hẻm Coffee & Tea",
+  "categoryName": "Quán cà phê",
+  "address": "18/3 Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2554278,
+    "lng": 105.9630325
+  },
+  "phone": "+84 785 753 604",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wixa74JVUjYgmQO-RDsNZSTQMvrC0guXhVb0Q5JhIQonWiZoTmskcCUkKEz3LStgYxDF3Cd8bFaqzrD-LzaegijbXe25eHZeZyT3macphEzPN146AJA4jvvkdvGHJTdylMj0uzCemOxWic=w408-h544-k-no"
+},
+{
+  "title": "mê café - lê quý đôn",
+  "categoryName": "Quán cà phê",
+  "address": "1A Mười Chín Tháng Tám, Long Châu, Vĩnh Long 75000, Việt Nam",
+  "location": {
+    "lat": 10.2531065,
+    "lng": 105.9707023
+  },
+  "phone": "+84 964 318 446",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgQG1I1HhN7kcJS3YTqVuYCYmlrZqvVBJCV3oRKGl43iqfUptVEBpE8y2hyrEepmniIuAjMLUTLb2u-CWxq_LhaBK7f9UOvdVa5TMz818B8Zr58Sd_Plknyf2zhfVizKnYBiwbAKxgHQmTa=w408-h544-k-no"
+},
+{
+  "title": "Tiệm cà phê Cô Khịa",
+  "categoryName": "Quán cà phê",
+  "address": "31 Lý Tự Trọng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2537704,
+    "lng": 105.9678648
+  },
+  "phone": "",
+  "totalScore": 4.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhRVAe2i98IffBvNC2XXtHQ42M6dwlRLyTUt4nbqO-aeC7D5Z9no9lNby7nJavuCCkfDteb4j6fPUcXqsMx2wIKVrvx-DA_K6DQvK5B5CTMItUhHc_-n_HwPW0Ep_MXgn6RbmhTGg=w408-h306-k-no"
+},
+{
+  "title": "Si Café",
+  "categoryName": "Quán cà phê",
+  "address": "09 Tô Thị Huỳnh, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2563384,
+    "lng": 105.9684908
+  },
+  "phone": "+84 385 692 354",
+  "totalScore": 3.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WirvlhDzbKWrNv09fIk5qQQEORRNPEXIoZxue1YkcL8Yw14a0PvZw08NWJcI1gSY8EzXRTN0cVMHnQpv8Ewhaq1rPi0W9BNv7eMzCmr6TthqU4TVqq_XR7XITsgyHgk4Ov749hN-8AqgVLc=w408-h306-k-no"
+},
+{
+  "title": "Coffee Ngẫm",
+  "categoryName": "Quán cà phê",
+  "address": "7W5X+CQH, Phạm Hùng, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2581988,
+    "lng": 105.9495299
+  },
+  "phone": "+84 971 617 778",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whv6Ii7ji4WBOjuety7X_lhOXxdQzNahz1KL23-Hca8-t91heu1x5aLFOyY_axir-xRFxWaxTa_hVrZVi50YKadyiJfwcbBYpyu69gRuLHBvqRrOIcQXVnSy8XTl4UrmOchq8-ge0BeJmP5=w408-h306-k-no"
+},
+{
+  "title": "NLPC - NGUYÊN LIỆU PHA CHẾ - BÁNH TRÁNG CÔ PHƯỢNG VĨNH LONG",
+  "categoryName": "Cửa hàng bánh",
+  "address": "52 Đường Nguyễn Thị Minh Khai, Vĩnh Long, 85000, Việt Nam",
+  "location": {
+    "lat": 10.2525544,
+    "lng": 105.973945
+  },
+  "phone": "+84 932 756 489",
+  "website": "http://nguyenlieucophuongvinhlong.com/",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgzd2gJ4NDcDJhk0nJVk-H9HOfX7_LPX7NCAB6mOzC2TPqSyp9ynBEzaO499lhBtBOel7lGtKLKiU5GRdndPvR76qlIPlK3xjAIxx3awes1EK06Pl_QDf9oL2ChKDaoXfEEY9nRxm0ZwQ_a=w408-h306-k-no"
+},
+{
+  "title": "Tiệm Ăn Vặt",
+  "categoryName": "Cửa hàng tạp phẩm",
+  "address": "50 Đường Nguyễn Thị Minh Khai, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2526768,
+    "lng": 105.9740615
+  },
+  "phone": "+84 706 669 454",
+  "totalScore": null,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgxnlcpPHEr2q2zOwZBk3PauWTVN24PsrrbvQUyNhMZ5_2qjMg83vqniORLzQYoxvKGPUW9Cskf7ILd5C8GU7zcQju1uIOT3IrhlbgELqzE5VRUBm3fk2uhkfx7jy-M6rwSdOpi9FIrxJc2=w408-h544-k-no"
+},
+{
+  "title": "Tiệm Chè Cô Múi",
+  "categoryName": "Nhà hàng gia đình",
+  "address": "2a Hoàng Thái Hiếu, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.255827,
+    "lng": 105.974285
+  },
+  "phone": "+84 270 3820 301",
+  "totalScore": 4.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhNBRlQN2vCzJBU8QQABUlDGVEND2mfMDvbN_Rd0hRpntfkbkPOaaKbm2WlnA_2l5ddyDiiWWH726qxVIIaXB0U6JKC3x71jp9RwpsLyl6RNQqZjl7ldldbGaTZp7nf7jW7nVy3yw=w408-h725-k-no"
+},
+{
+  "title": "Trà sữa ăn vặt nhà heo peppa",
+  "categoryName": "Cơ sở ăn uống lưu động",
+  "address": "89/51 Tám Tháng Ba, Thanh Đức, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2521794,
+    "lng": 105.9856184
+  },
+  "phone": "+84 587 413 744",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg24hKsbOIKvV3WmQg7bWhtRnDNsrzauiQ5ZbPbxmRCdXa4U537Kd1Ki-Dhy0bNwar_oY9U0KSaUn03nrLfrtz0LgZJsUDpBT9fAAA5FwHxsxZqhubHzr0EHll4a2Ssx_IIsmSpfZ2m12I=w408-h905-k-no"
+},
+{
+  "title": "Ăn vặt Huỳnh titi",
+  "categoryName": "Cửa hàng tạp phẩm",
+  "address": "306 Mười Bốn Tháng Chín, Thanh Đức, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2586223,
+    "lng": 105.9951149
+  },
+  "phone": "",
+  "totalScore": null,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=T36qLMpMPoUCMgeds4Y1pg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=182.66063&pitch=0&thumbfov=100"
+},
+{
+  "title": "Bánh Tráng Nguyễn Mân",
+  "categoryName": "Quán ăn nhẹ",
+  "address": "85 Đ. 2 Tháng 9, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2505486,
+    "lng": 105.9745281
+  },
+  "phone": "+84 938 803 180",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKgNch6EvyoXJ-hOiRjhQO9QuQZunz2KAF8S9btDTtnd1qMkKCXM_FNlJ1dbj3yot-4bBrAt0hpxjKYcUp0WSAZQFxG7tDWd4oww9mYGDr3yczJEqe8iNHbvQ-wQ4NdGBpkf8RPjRi_7Qc=w408-h408-k-no"
+},
+{
+  "title": "Xôi Mặn 69",
+  "categoryName": "Khu ăn uống",
+  "address": "69 Hùng Vương, Long Châu, Vĩnh Long 85000, Việt Nam",
+  "location": {
+    "lat": 10.2530833,
+    "lng": 105.9756479
+  },
+  "phone": "+84 270 3822 024",
+  "totalScore": 4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoQBPAS_qRLM4E8ySCA0kXaD_coVx71JPsuXDfsU1hZIHKt1wICJdk69GKfKodAez9cnswRQgpOJi-MlIIHRq3GMXWK-2iWJ6o-DkFnGDVm8zOIkKIlEBg0LNyjL2dQHs1NLMG=w408-h478-k-no"
+},
+{
+  "title": "BenTea 2 - Trà Sữa Đậm Vị .",
+  "categoryName": "Cửa hàng trà truyền thống",
+  "address": "17 Đường Hưng Đạo Vương, Long Châu, Vĩnh Long 85000, Việt Nam",
+  "location": {
+    "lat": 10.2524419,
+    "lng": 105.9746928
+  },
+  "phone": "+84 939 844 824",
+  "website": "https://www.facebook.com/share/8CWn7N2qyo7SUpFe/?mibextid=LQQJ4d",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgL-a8g-sGcOdvf_9rNHWMWj7OGNZjHZyn9h79zKxKsp8nrjuf1BC5JRgJi-sWUSR1-3vscISXcQupq4GpHLmEYf_t5tVEC-HCFTIyetoppNZkNZ0sVLhgsdOFH-lq2mhHcrnci8h1_4dk=w408-h306-k-no"
+},
+{
+  "title": "Hồng Trà Ngô Gia H178",
+  "categoryName": "Trà trân châu",
+  "address": "41a Đ. 2 Tháng 9, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2519728,
+    "lng": 105.9764371
+  },
+  "phone": "+84 886 956 662",
+  "totalScore": 3.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg_AC7vLNYhwu0bSEteCn5-YvxhRfiYiEdE-83JKMJtSMj0d-e4EFqUjjdLV-oxODk3xnX4gB4XuGFZ4X3I11b3FkXUGmKnkDUqRCL3mU6BRyKar7ej_-Lmhb5OTsIeRXou-yEkqSWcctIc=w408-h544-k-no"
+},
+{
+  "title": "Trà sữa Tapi",
+  "categoryName": "Trà trân châu",
+  "address": "156/1 Trưng Nữ Vương, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2507311,
+    "lng": 105.9734013
+  },
+  "phone": "+84 945 196 898",
+  "totalScore": 3.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgmw_Xjd4-RZqoa9S_wEatAYTyqZOLtBVkmxSC5dD2zSZXodEU-Bl-0rB-P-N88SqbjYHg-6Lywxsfvg0Ki576vx2DMg16WmmH91mjDODCntJYd8a-gr_HHV9rD-6IfVA18hRbWgsIc9Nc=w408-h544-k-no"
+},
+{
+  "title": "Trà Sữa Ốp La",
+  "categoryName": "Trà trân châu",
+  "address": "89 Đ. 2 Tháng 9, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2503977,
+    "lng": 105.974335
+  },
+  "phone": "+84 353 647 979",
+  "website": "https://www.facebook.com/profile.php?id=61562587352762",
+  "totalScore": 4.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiC24tnx_caNJuwLHdoAEI-tQA1RvA0eUggY5Dhv8Y9ao23wSbfNg06vpUVvWKbSCqnww7opB5ehFmQZGWePVcJDnJ2-HMhzHz8cYKEEjAhu28Iz6qu1nZanF7VyounAeZX-NVkBCIiab0j=w408-h544-k-no"
+},
+{
+  "title": "Trà sữa Xíu - Trà Sữa Phô Mai Tươi - Vĩnh Long",
+  "categoryName": "Trà trân châu",
+  "address": "56 Đường Hưng Đạo Vương, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2516126,
+    "lng": 105.9748111
+  },
+  "phone": "+84 849 893 189",
+  "website": "https://m.facebook.com/xiu.trasua",
+  "totalScore": 2.7,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgwhDKSfJwmvOiJiPzHtBHIGnBnkhztb_xtTowzDFOLlZVCb66aq0IC94j1xiiBcrJ22RGPbNGm7hnfl0NU05Y-fWrqnUQ9V-_pKmFOSwKFXZksyrpDghOc10DK8QnylpxaM-p3=w408-h544-k-no"
+},
+{
+  "title": "KunThai - Trà sữa Thái đậm vị | Trưng Nữ Vương",
+  "categoryName": "Trà trân châu",
+  "address": "37 Trưng Nữ Vương, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2523095,
+    "lng": 105.9723229
+  },
+  "phone": "+84 342 680 117",
+  "totalScore": 4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgptwbn7EtzF8tiGM0tiC3wpmcXYRabwWfZLwjgowB2tQ_mmgdU_0tvp2mnUptMg2P2C90_X-4sQ1vSVJUAWvfpgWa6Yjjc_ichVw-aCMjdO3mwfTg0bK6MQGqMcmIDEIVsO299CX1_XsUh=w408-h408-k-no"
+},
+{
+  "title": "L'amour Coffee",
+  "categoryName": "Quán cà phê",
+  "address": "12a Hoàng Thái Hiếu, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2553895,
+    "lng": 105.9735952
+  },
+  "phone": "+84 939 092 588",
+  "website": "https://www.facebook.com/profile.php?id=61578273032757",
+  "totalScore": 4.1,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WibmgVPMl5H0F_-cAtVdDNuPvpuH2X9-hkP5riacPtfvdaVDOuAhjtQq7Ne-dfNdh3wLJXvVCoEH56cOGhL49tSCBITcuHJ3HTnDppfC8sGa5XxDVhb9hOawwdKfHUJ6xpqwd_QQBLXeR1g=w408-h408-k-no"
+},
+{
+  "title": "Quán cơm Tám Ri 1",
+  "categoryName": "Nhà hàng",
+  "address": "QL80, Tân Ngãi, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2672096,
+    "lng": 105.9038123
+  },
+  "phone": "+84 270 3914 777",
+  "totalScore": 3.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjsWXWzogQ_lpouRkv-fh_Lh26WLfqiRGPheldzu8DPfhIqUc9BrTKpAfIDkRpHJGRBCqSyhAS8dqJx95MABx-paRNOz7FGwUATi8lkeKSgXulfBz48SV5CR80u9QuXEx7HxUz1=w426-h240-k-no"
+},
+{
+  "title": "Trạm dừng chân quán cơm Tám Ri I",
+  "categoryName": "Trạm nghỉ",
+  "address": "7W93+5FH, Tân Ngãi, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2679256,
+    "lng": 105.9037258
+  },
+  "phone": "",
+  "totalScore": 3.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNUsB9NO1FmJX3WRt44zJIN59C4fjQs1iUoOC2WjpcPJiASyWQnMSrsjvvWIUPSnWjB-unhWT5G1UIkI-iizto79ahjoeEPbgR0tIsUkA1EJdmII2TG2ZtGlNj4Kp6FLutQWib=w408-h281-k-no"
+},
+{
+  "title": "Quán cơm Phần Bình dân Tài-Lộc",
+  "categoryName": "Nhà hàng gia đình",
+  "address": "7W3H+P88, QL1A, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.254506,
+    "lng": 105.928459
+  },
+  "phone": "+84 909 586 664",
+  "totalScore": 4.8,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgOJFNB3WL0hNKu3LsZh-3A7Fu4C1zy1RXH58hNhpLGLbD0gAVkZz61hPJKoh671LJ5Rcf0bkDi5TGIxzZCgr-MVUshKmSMhgexwz8rHYuI_AaU33CLvOgmkGGuyNuYf83Q-q9rCr3sTftn=w408-h306-k-no"
+},
+{
+  "title": "Cơm Niêu Thanh Vy ( Cây Xăng Đầy )",
+  "categoryName": "Nhà hàng",
+  "address": "211, QL1A Tân Quới Tây, Long Châu, Vĩnh Long 02703, Việt Nam",
+  "location": {
+    "lat": 10.2544429,
+    "lng": 105.9285558
+  },
+  "phone": "+84 918 330 471",
+  "totalScore": 4.9,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiNv9abzz2JHImtGplVyXRc0_vtU3ojYM5qhhRqDCyahuY89DgT5hWtRZzW-0ZEdB2qrj7LvezG_Wocu0o0A0MxaAEi-FEcrAEfDK-ilyal7_agQoNZB-wZqckQfMp6b5HC8p7ILfr-1qaf=w408-h306-k-no"
+},
+{
+  "title": "Cơm tấm Thảo Nguyên",
+  "categoryName": "Nhà hàng",
+  "address": "7V8W+63C, Tân Ngãi, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.265525,
+    "lng": 105.8945764
+  },
+  "phone": "",
+  "totalScore": 4.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whj-2YnA6PadHn9pFdygrBHXiPAr_hMcTu6NNjtRXvr539TjmORBZnZ3_G-oKZRLcjD9Y8M_P7UTjSjEmTrXJsUtXBS20QrXaNdGDYsb0r5IJNUE10jULFWdUqX_Kww8X5u6JtMObqm9bL1=w408-h544-k-no"
+},
+{
+  "title": "Quán Ốc Hoàng Kim",
+  "categoryName": "Quán bia",
+  "address": "28 Tân Xuân, Tân Ngãi, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2662666,
+    "lng": 105.9295596
+  },
+  "phone": "",
+  "totalScore": null,
+  "imageUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=YSE2oyEqEUCUgoJRrtoiUQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=186.01028&pitch=0&thumbfov=100"
+},
+{
+  "title": "Bún mắm Cô Ba",
+  "categoryName": "Quán ăn nhỏ",
+  "address": "54 Đ. 2 Tháng 9, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2508706,
+    "lng": 105.9745811
+  },
+  "phone": "+84 919 113 520",
+  "totalScore": 4.2,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj_0lQfGw40kvPDrrf2fulWktSWKaan_z5TwwxNVvSJiPJLAeuepGiVIGqF8HTv5asSMXln-l7muNrHMr1cNErNo-gPO-yZVEAiOytemBUvo1rEtGTt63kFEV8zCOownRGFxnVepmMKwT41=w426-h240-k-no"
+},
+{
+  "title": "Cơm tấm An Bình",
+  "categoryName": "Nhà hàng",
+  "address": "42 Đ. 2 Tháng 9, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.251192,
+    "lng": 105.9750223
+  },
+  "phone": "+84 919 236 326",
+  "totalScore": 4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgrSbi1Gk3ESEzPs8rqy_keQ3jhe67J9v_U7wuxAKY7QBewJjW50J-hZjvThxQrbt-6dj6KKy-T0AEpQs9J7ygRCSf5ujk0bYdSUh0YGrh9Erd2DOQHRFnCPgHKhSNxMhjpC6iR=w408-h306-k-no"
+},
+{
+  "title": "Quán Chay Bồ Đề",
+  "categoryName": "Nhà hàng cho người ăn chay",
+  "address": "70/18 Lý Thường Kiệt, Vĩnh Long, 02703, Việt Nam",
+  "location": {
+    "lat": 10.2524796,
+    "lng": 105.9761929
+  },
+  "phone": "+84 849 097 499",
+  "website": "https://bit.ly/quanchaybode",
+  "totalScore": 5,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXyA_uZmgD3qW7qPlufJlvM-S0o-qX_PsXK9mS1BZ8XmwkJjPp1mqxVFVHZo6qMhEcUHQLFMA6JAdkZqIuFAbEkNxseTzBU75gySIbQcGXsYA3PCYSfuZOsfEX_z2yRBbQsn0=w408-h258-k-no"
+},
+{
+  "title": "Quán hải sản Chèo Bẻo Phong",
+  "categoryName": "Nhà hàng",
+  "address": "Đối diện cây xăng Thu Hồng, Đ. Phó Cơ Điều, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.230995,
+    "lng": 105.9766316
+  },
+  "phone": "+84 796 622 262",
+  "totalScore": 4.4,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg701E9qOj3ipZpMumCW-BJ_cLCJPfOkJiRe9Ldk_ismBE0MLxCxvX84SNMr1Ixv7EyDKJussX7jTGOIUNYMHPBR_cqyjmTV6Z6MtQptaHq4s0oUSFGrYF0efdJaflKBbHDD5w=w408-h544-k-no"
+},
+{
+  "title": "Quán Bà Hến",
+  "categoryName": "Nhà hàng",
+  "address": "6XP8+VGP, Phước Hậu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.23721,
+    "lng": 105.9663208
+  },
+  "phone": "+84 939 999 720",
+  "totalScore": 4.3,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjPO8u3lXPJ8d67QNWLmd9zSmoHv5xTz1tOBRb8J2KIdOtMqk4T0ASGlZNoLONSlvl_MfKo52WvUVQFUWIuC-f8FQBK-wxXZV_noS0o5I08USi4FlceQzmqyutiz_QKPEjUsXGzAFpF9amt=w408-h306-k-no"
+},
+{
+  "title": "HẢI SẢN 79",
+  "categoryName": "Nhà hàng",
+  "address": "60A/60D Mậu Thân 2, Phước Hậu, Vĩnh Long 890000, Việt Nam",
+  "location": {
+    "lat": 10.2397734,
+    "lng": 105.9664701
+  },
+  "phone": "+84 832 499 238",
+  "totalScore": 4.1,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiKC60yaeZeWtvEgIDDsG27X5UJtjqIlD9rEiZBLJzp2JCObaHdVRVLfCXZKsXsh8wwGkOBn-0jlkma_3qSKh3NPAaYQOg9SJ1lJlXg6ReecPi7z8EQsuvDUPf5YkCI8UvNb1-H=w408-h306-k-no"
+},
+{
+  "title": "Chợ Đêm Vĩnh Long",
+  "categoryName": "Chợ đêm",
+  "address": "7X2C+XF2, Mười Chín Tháng Tám, Long Châu, Vĩnh Long, Việt Nam",
+  "location": {
+    "lat": 10.2523956,
+    "lng": 105.9711303
+  },
+  "phone": "",
+  "website": "https://www.facebook.com/groups/chovinhlongvl",
+  "totalScore": 4.1,
+  "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AL4_8WglXIQcH0NRMDJCt1tP7eapdhe3cIeFa659GcV-OTJe7hWGAmuzlKajwpzR7qfLHHePgr0vg5qzJu3RaKeoe4d0kVQvuWb0GoM567RWpGi0OY0uEbsUvWa8GkZWNwCFhcmmZpM=w408-h725-k-no"
+},
+
+{
+    "title": "Highlands Coffee Nguyễn Huệ - Vĩnh Long",
+    "categoryName": "Quán cà phê",
+    "address": "82A Nguyễn Huệ, Long Châu, Vĩnh Long 85000, Việt Nam",
+    "location": {
+      "lat": 10.251982,
+      "lng": 105.975621
+    },
+    "phone": "+84 270 7301 315",
+    "website": "https://highlandscoffee.com.vn",
+    "totalScore": 3.6,
+    "imageUrl": ""
+  },
+  {
+    "title": "Highlands Coffee Vincom Vĩnh Long",
+    "categoryName": "Quán cà phê",
+    "address": "6XWG+FW, 55c1 Phạm Thái Bường, Phước Hậu, Vĩnh Long 85108, Việt Nam",
+    "location": {
+      "lat": 10.246185,
+      "lng": 105.977328
+    },
+    "phone": "+84 270 7302 021",
+    "website": "https://highlandscoffee.com.vn",
+    "totalScore": 3.9,
+    "imageUrl": "https://googleusercontent.com"
+  },
+  {
+    "title": "Highlands Coffee CoopMart Vĩnh Long",
+    "categoryName": "Quán cà phê",
+    "address": "34 Đ. 3 Tháng 2, Long Châu, Vĩnh Long, Việt Nam",
+    "location": {
+      "lat": 10.254112,
+      "lng": 105.972145
+    },
+    "phone": "+84 270 7303 031",
+    "website": "https://highlandscoffee.com.vn",
+    "totalScore": 4.1,
+    "imageUrl": ""
+  },
+  {
+    "title": "SÂM HÀ (Chi nhánh Đường 2/9)",
+    "categoryName": "Quán nước giải khát",
+    "address": "87 Đ. 2 Tháng 9, Long Châu, Vĩnh Long, Việt Nam",
+    "location": {
+      "lat": 10.253521,
+      "lng": 105.973412
+    },
+    "phone": "+84 949 890 601",
+    "website": "https://facebook.com",
+    "totalScore": 3.7,
+    "imageUrl": ""
+  },
+  {
+    "title": "SÂM HÀ HOÀ PHÚ",
+    "categoryName": "Quán nước giải khát",
+    "address": "194/17 Phước Yên A, Phú Quới, Long Hồ, Vĩnh Long, Việt Nam",
+    "location": {
+      "lat": 10.181245,
+      "lng": 105.948312
+    },
+    "phone": "+84 949 891 323",
+    "website": "https://facebook.com",
+    "totalScore": 3.4,
+    "imageUrl": ""
+  },
+  
+  {
+    "title": "SÂM HÀ (Chi nhánh Phó Cơ Điều)",
+    "categoryName": "Quán nước giải khát",
+    "address": "78/5E Khóm 4, Phó Cơ Điều, Phước Hậu, Vĩnh Long, Việt Nam",
+    "location": {
+      "lat": 10.238914,
+      "lng": 105.961825
+    },
+    "phone": "+84 939 296 165",
+    "website": "https://facebook.com",
+    "totalScore": 4.0,
+    "imageUrl": ""
+  },
+  {
+    "title": "NUTEA (Sữa Hạt - Trà Sữa - Trà Trái Cây)",
+    "categoryName": "Quán trà sữa",
+    "address": "55/5 Đường Mậu Thân, Phường Phước Hậu, Vĩnh Long, Việt Nam",
+    "location": {
+      "lat": 10.244812,
+      "lng": 105.966945
+    },
+    "phone": "+84 852 713 551",
+    "website": "",
+    "totalScore": 5.0,
+    "imageUrl": ""
+  },
+  {
+    "title": "Ăn Vặt Nhà Bo",
+    "categoryName": "Quán ăn vặt",
+    "address": "61/2a Mậu Thân, Phước Hậu, Vĩnh Long 85000, Việt Nam",
+    "location": {
+      "lat": 10.244320,
+      "lng": 105.966510
+    },
+    "phone": "",
+    "website": "",
+    "totalScore": 1.0,
+    "imageUrl": ""
+  }
+
+
+
+
+
+
+]
